@@ -77,7 +77,7 @@
 [ol] q=rock paintings Tamil Nadu: page 1 docs 4
 [ol] q=prehistoric rock art South India: page 1 docs 5
 [ol] q=excavations Tamil Nadu: page 1 docs 43
-[ol] q=archaeology Tamil Nadu: page 1 docs 167
+[ol] q=archaeology Tamil Nadu: page 1 docs 166
 [ol] q=archaeology Tamilnadu: page 1 docs 43
 [ol] q=Tamil Nadu archaeology department: page 1 docs 33
 [ol] q=megalithic Tamil Nadu: page 1 docs 4
@@ -89,7 +89,7 @@
 [ol] q=Arikamedu: page 1 docs 11
 [ol] q=Kodumanal: page 1 docs 4
 [ol] q=Porunthal: page 1 docs 1
-[ol] q=Alagankulam: page 1 docs 2
+[ol] q=Alagankulam: page 1 docs 1
 [ol] q=Kaveripattinam excavation: page 1 docs 1
 [ol] q=Poompuhar archaeology: page 1 docs 2
 [ol] q=Sivagalai: page 1 docs 1
@@ -320,7 +320,7 @@
 [ol] subject=Inscriptions: page 3 docs 1000
 [ol] subject=Inscriptions: page 4 docs 1000
 [ol] subject=Inscriptions: page 5 docs 1000
-[ol] subject=Tamil Nadu (India): page 1 docs 127
+[ol] subject=Tamil Nadu (India): page 1 docs 126
 [ol] subject=Excavations (Archaeology): page 1 docs 1000
 [ol] subject=Excavations (Archaeology): page 2 docs 1000
 [ol] subject=Excavations (Archaeology): page 3 docs 1000
@@ -329,10 +329,10 @@
 [ol] subject=Hero stones: page 1 docs 8
 [ol] subject=Memorial stones: page 1 docs 42
 [ol] subject=Rock paintings: page 1 docs 1000
-[ol] subject=Rock paintings: page 2 docs 712
+[ol] subject=Rock paintings: page 2 docs 711
 [ol] subject=Petroglyphs: page 1 docs 1000
 [ol] subject=Petroglyphs: page 2 docs 1000
-[ol] subject=Petroglyphs: page 3 docs 415
+[ol] subject=Petroglyphs: page 3 docs 414
 [ol] subject=Copper plates: page 1 docs 31
 [ol] subject=Brahmi inscriptions: page 1 docs 24
 [ol] subject=Coins, Tamil: page 1 docs 4
@@ -651,6 +651,6 @@
 [ol] q=தமிழக சமூக வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] saved 1213 records
-[ol] took 1273s
-total 1273s
+[ol] saved 1212 records
+[ol] took 1526s
+total 1526s
