@@ -181,13 +181,13 @@
 [ol] q=Tamil inscriptions translation: page 1 docs 7
 [ol] q=Grantha inscriptions: page 1 docs 7
 [ol] q=bilingual inscriptions Tamil Sanskrit: page 1 docs 0
-[ol] q=history of Tamil Nadu: page 1 docs 340
-[ol] q=history of the Tamils: page 1 docs 464
+[ol] q=history of Tamil Nadu: page 1 docs 339
+[ol] q=history of the Tamils: page 1 docs 463
 [ol] q=Tamil history: page 1 docs 1000
 [ol] q=Tamil history: page 2 docs 1000
 [ol] q=Tamil history: page 3 docs 1000
 [ol] q=Tamil history: page 4 docs 1000
-[ol] q=Tamil history: page 5 docs 544
+[ol] q=Tamil history: page 5 docs 543
 [ol] q=Chola history: page 1 docs 98
 [ol] q=the Cholas: page 1 docs 113
 [ol] q=Pandyan kingdom: page 1 docs 5
@@ -314,13 +314,13 @@
 [ol] q=கடல் வணிகம்: page 1 docs 0
 [ol] subject=Inscriptions, Tamil: page 1 docs 192
 [ol] subject=Tamil language: page 1 docs 1000
-[ol] subject=Tamil language: page 2 docs 677
+[ol] subject=Tamil language: page 2 docs 676
 [ol] subject=Inscriptions: page 1 docs 1000
 [ol] subject=Inscriptions: page 2 docs 1000
 [ol] subject=Inscriptions: page 3 docs 1000
 [ol] subject=Inscriptions: page 4 docs 1000
 [ol] subject=Inscriptions: page 5 docs 1000
-[ol] subject=Tamil Nadu (India): page 1 docs 126
+[ol] subject=Tamil Nadu (India): page 1 docs 124
 [ol] subject=Excavations (Archaeology): page 1 docs 1000
 [ol] subject=Excavations (Archaeology): page 2 docs 1000
 [ol] subject=Excavations (Archaeology): page 3 docs 1000
@@ -329,15 +329,15 @@
 [ol] subject=Hero stones: page 1 docs 8
 [ol] subject=Memorial stones: page 1 docs 42
 [ol] subject=Rock paintings: page 1 docs 1000
-[ol] subject=Rock paintings: page 2 docs 711
+[ol] subject=Rock paintings: page 2 docs 708
 [ol] subject=Petroglyphs: page 1 docs 1000
 [ol] subject=Petroglyphs: page 2 docs 1000
-[ol] subject=Petroglyphs: page 3 docs 414
+[ol] subject=Petroglyphs: page 3 docs 411
 [ol] subject=Copper plates: page 1 docs 31
 [ol] subject=Brahmi inscriptions: page 1 docs 24
 [ol] subject=Coins, Tamil: page 1 docs 4
 [ol] subject=Megalithic monuments: page 1 docs 1000
-[ol] subject=Megalithic monuments: page 2 docs 316
+[ol] subject=Megalithic monuments: page 2 docs 315
 [ol] subject=Inscriptions, Dravidian: page 1 docs 2
 [ol] subject=Inscriptions: page 1 docs 1000
 [ol] subject=Inscriptions: page 2 docs 1000
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1212 records
-[ol] took 1526s
-total 1526s
+[ol] took 1103s
+total 1103s
