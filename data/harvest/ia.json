@@ -93457,7 +93457,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/20250804_20250804_1149",
 "download_url": "https://archive.org/download/20250804_20250804_1149/%E0%AE%AE%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80%20%E0%AE%AE%E0%AF%80%E0%AE%A9%E0%AE%BE%E0%AE%9F%E0%AF%8D%E0%AE%9A%E0%AE%BF%20%E0%AE%9A%E0%AF%81%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%B0%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D%20%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D%20%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81.pdf",
-"collection": "opensource; fav-palanipriya; fav-rakku; fav-sanjeevramanathan; fav-sivaselvisivaselvan",
+"collection": "opensource; fav-sivaselvisivaselvan; fav-sanjeevramanathan; fav-rakku; fav-palanipriya; fav-harsh_se7en99",
 "description": "This document presents a detailed history of the Madurai Meenakshi Sundareswarar Temple, one of the most renowned and sacred temples in South India. It explores the temple’s mythological origins, architectural significance, dynastic contributions, festivals, and spiritual legacy. Located in Tamil Nadu, the temple is dedicated to Goddess Meenakshi (a form of Parvati) and Lord Sundareswarar (Shiva). A masterpiece of Dravidian architecture, it continues to be a center of devotion, art, and culture.",
 "enriched": true
 },
@@ -100621,7 +100621,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.104274",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.104274/2015.104274.South-Indian-Inscriptions-Texts-Vol9-Pt1.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-hetish_umashankar; fav-kalanidhi_nidhi; fav-rakku; fav-tirumala_reddy",
+"collection": "digitallibraryindia; JaiGyan; fav-rakku; fav-b_gavisiddappa; fav-tirumala_reddy; fav-kalanidhi_nidhi; fav-hetish_umashankar",
 "description": "Book Source: Digital Library of India Item 2015.104274 dc.contributor.author: Sastri, R.shama dc.date.accessioned: 2015-07-01T18:33:47Z dc.date.available: 2015-07-01T18:33:47Z dc.date.digitalpublicationdate: 0000-00-00 dc.date.citation: 1939 dc.identifier.barcode: 99999990037357 dc.identifier.origpath: /data8/upload/0234/640 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/104274 dc.description.scanningcentre: IGNCA, Delhi dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 412 dc.format.mimetype: application/pdf dc.language.iso: English",
 "enriched": true
 },
@@ -101305,7 +101305,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.gov.ignca.34763",
 "download_url": "https://archive.org/download/in.gov.ignca.34763/34763.pdf",
-"collection": "digitallibraryindia; JaiGyan",
+"collection": "digitallibraryindia; JaiGyan; fav-kalanidhi_nidhi; fav-b_gavisiddappa",
 "description": "From the collection of the esteemed Archaeological Survey of India as maintained at the Indira Gandhi National Centre for the Arts. Place of publication of this book: Delhi",
 "enriched": true
 },
@@ -127490,8 +127490,7 @@
 "download_url": "https://archive.org/download/mpl.411.75482.mad.1314/mpl.411.75482.mad.1314.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "670"
+"enriched": true
 },
 {
 "source": "Internet Archive",

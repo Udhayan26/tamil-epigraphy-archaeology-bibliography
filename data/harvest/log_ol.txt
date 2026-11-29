@@ -208,7 +208,7 @@
 [ol] q=South Indian history: page 3 docs 1000
 [ol] q=South Indian history: page 4 docs 1000
 [ol] q=South Indian history: page 5 docs 1000
-[ol] q=medieval South India: page 1 docs 132
+[ol] q=medieval South India: page 1 docs 133
 [ol] q=Tamil country Vijayanagar: page 1 docs 1
 [ol] q=temple history Tamil Nadu: page 1 docs 46
 [ol] q=social history Tamil Nadu: page 1 docs 109
@@ -329,10 +329,10 @@
 [ol] subject=Hero stones: page 1 docs 8
 [ol] subject=Memorial stones: page 1 docs 42
 [ol] subject=Rock paintings: page 1 docs 1000
-[ol] subject=Rock paintings: page 2 docs 708
+[ol] subject=Rock paintings: page 2 docs 706
 [ol] subject=Petroglyphs: page 1 docs 1000
 [ol] subject=Petroglyphs: page 2 docs 1000
-[ol] subject=Petroglyphs: page 3 docs 411
+[ol] subject=Petroglyphs: page 3 docs 408
 [ol] subject=Copper plates: page 1 docs 31
 [ol] subject=Brahmi inscriptions: page 1 docs 24
 [ol] subject=Coins, Tamil: page 1 docs 4
@@ -547,7 +547,7 @@
 [ol] q=Kongu country history first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Polygars Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=South Indian history first_publish_year:[2024 TO 2026]: page 1 docs 4
-[ol] q=medieval South India first_publish_year:[2024 TO 2026]: page 1 docs 2
+[ol] q=medieval South India first_publish_year:[2024 TO 2026]: page 1 docs 3
 [ol] q=Tamil country Vijayanagar first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=temple history Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=social history Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 1
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1212 records
-[ol] took 1103s
-total 1103s
+[ol] took 1246s
+total 1246s
