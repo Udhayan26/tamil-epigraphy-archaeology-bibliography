@@ -1,18 +1,18 @@
 {
-"generated": "2026-11-29",
-"count": 4663,
-"with_author": 3154,
-"with_publisher": 2890,
-"with_year": 3240,
-"open_access": 2835,
+"generated": "2026-11-30",
+"count": 4674,
+"with_author": 3165,
+"with_publisher": 2892,
+"with_year": 3250,
+"open_access": 2837,
 "with_download": 2375,
 "heritage_records": 4263,
 "with_buy": 0,
 "access": {
-"open": 2835,
-"catalogue": 1639,
-"": 47,
-"open-us": 99,
+"open": 2837,
+"catalogue": 1648,
+"": 46,
+"open-us": 100,
 "borrow": 43
 },
 "sources": {
@@ -20,7 +20,7 @@
 "Noolaham": 193,
 "Open Library": 1233,
 "Curated": 206,
-"OpenAlex": 355,
+"OpenAlex": 370,
 "HathiTrust": 1221,
 "Wikimedia Commons": 225,
 "Tamil Wikisource": 106,
@@ -42,7 +42,7 @@
 "TNS": {
 "en": "Inscription Corpora: Tamil Nadu State, District & Temple",
 "ta": "தமிழ்நாட்டுக் கல்வெட்டுத் தொகுதிகள்",
-"count": 315
+"count": 316
 },
 "CPP": {
 "en": "Copper Plates & Charters",
@@ -82,7 +82,7 @@
 "DYN": {
 "en": "Tamil Dynasties & Political History",
 "ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
-"count": 312
+"count": 314
 },
 "LOC": {
 "en": "Local, District & Temple History",
@@ -92,17 +92,17 @@
 "HIS": {
 "en": "Tamil History: General, Society & Economy",
 "ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"count": 1095
+"count": 1099
 },
 "NUM": {
 "en": "Numismatics (Coins)",
 "ta": "நாணயவியல்",
-"count": 104
+"count": 105
 },
 "PLM": {
 "en": "Palm-leaf Manuscripts & Manuscriptology",
 "ta": "ஓலைச்சுவடிகள், சுவடியியல்",
-"count": 247
+"count": 248
 },
 "SEA": {
 "en": "Seals, Rock-cut Caves & Jain Beds",
@@ -117,7 +117,7 @@
 "JOU": {
 "en": "Journals & Periodicals",
 "ta": "இதழ்கள்",
-"count": 645
+"count": 647
 },
 "ONL": {
 "en": "Online Resources & Digital Libraries",
@@ -14383,16 +14383,17 @@
 "isbn": "",
 "pages": "",
 "notes": "English translations of the Pudukkottai corpus.",
-"subjects": "",
-"access": "",
+"subjects": "Linguistics; State (computer science); History; Computer science; Philosophy; Algorithm",
+"access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA57196573?l=en",
 "copies": [],
 "other_source_urls": [],
 "sources": [
-"Curated"
+"Curated",
+"OpenAlex"
 ],
 "curated": true,
 "scholar": "",
@@ -31739,8 +31740,8 @@
 "other_source_urls": [
 "https://archive.org/details/elementssouthin05burngoog",
 "https://archive.org/details/elementssouthin06burngoog",
-"https://doi.org/10.1017/cbo9781139192187",
-"http://ci.nii.ac.jp/ncid/BA57095689"
+"http://ci.nii.ac.jp/ncid/BA57095689",
+"https://doi.org/10.1017/cbo9781139192187"
 ],
 "sources": [
 "Internet Archive",
@@ -37689,6 +37690,45 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011052",
+"category": "TNS",
+"category_name": "Inscription Corpora: Tamil Nadu State, District & Temple",
+"category_name_ta": "தமிழ்நாட்டுக் கல்வெட்டுத் தொகுதிகள்",
+"title": "Rashtrakuta inscriptions in the Tamil country",
+"title_ta": "",
+"title_en": "Rashtrakuta inscriptions in the Tamil country",
+"title_en_note": "",
+"alt_title": "",
+"authors": "S. Swaminathan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2000",
+"period": "1991–2010",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; History; Linguistics; Philosophy",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BB10550031",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-000615",
 "category": "TNS",
 "category_name": "Inscription Corpora: Tamil Nadu State, District & Temple",
@@ -38491,8 +38531,8 @@
 "other_source_urls": [
 "https://archive.org/details/tdl.10761-nuul-tnycaavuur-vttttk-klvettttukll-tokuti-1",
 "https://openlibrary.org/works/OL18670247W",
-"https://catalog.hathitrust.org/Record/005676050",
-"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL"
+"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL",
+"https://catalog.hathitrust.org/Record/005676050"
 ],
 "sources": [
 "Curated",
@@ -38762,7 +38802,7 @@
 "isbn": "",
 "pages": "",
 "notes": "Coimbatore Mavatta Kalvettugal Thogudi 1",
-"subjects": "Coimbatore; Kalvettugal",
+"subjects": "Tamil Inscriptions; Sources; History",
 "access": "open",
 "read_url": "https://tamildigitallibrary.in/Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-10643-%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%A4%E0%AF%8A%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%BF%20-%201",
 "download_url": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf",
@@ -38778,19 +38818,19 @@
 "pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf"
 },
 {
-"read": "https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
-"pdf": "https://archive.org/download/coimbatore-mavatta-kalvettugal-thogudi-1/Coimbatore%20Mavatta%20Kalvettugal%20-%20Thogudi%201.pdf"
-},
-{
 "read": "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
 "pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D.pdf"
+},
+{
+"read": "https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
+"pdf": "https://archive.org/download/coimbatore-mavatta-kalvettugal-thogudi-1/Coimbatore%20Mavatta%20Kalvettugal%20-%20Thogudi%201.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1",
-"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
-"https://openlibrary.org/works/OL18734808W"
+"https://openlibrary.org/works/OL18734808W",
+"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1"
 ],
 "sources": [
 "Curated",
@@ -49250,14 +49290,14 @@
 "source_url": "https://iberlibro.com/9780674012271/Early-Tamil-Epigraphy-Earlist-Times-0674012275/plp",
 "copies": [],
 "other_source_urls": [
-"https://openlibrary.org/works/OL6791052W",
 "https://catalog.hathitrust.org/Record/003868649",
-"https://openlibrary.org/works/OL6791053W"
+"https://openlibrary.org/works/OL6791053W",
+"https://openlibrary.org/works/OL6791052W"
 ],
 "sources": [
 "Curated",
-"Open Library",
-"HathiTrust"
+"HathiTrust",
+"Open Library"
 ],
 "curated": true,
 "scholar": "Iravatham Mahadevan",
@@ -64728,16 +64768,19 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "",
+"subjects": "Geology",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/001250580",
 "copies": [],
-"other_source_urls": [],
+"other_source_urls": [
+"http://ci.nii.ac.jp/ncid/BA39425362"
+],
 "sources": [
-"HathiTrust"
+"HathiTrust",
+"OpenAlex"
 ],
 "curated": false,
 "scholar": "",
@@ -67765,8 +67808,8 @@
 "notes": "",
 "subjects": "Fishery; Dozen; Bay; Sea cucumber; Tamil; Geography; Crore; Mangrove; Oceanography; Archaeology",
 "access": "open",
-"read_url": "http://eprints.cmfri.org.in/8217/1/Bulletin_No_46.pdf",
-"download_url": "http://eprints.cmfri.org.in/8217/1/Bulletin_No_46.pdf",
+"read_url": "https://eprints.cmfri.org.in/8217/1/Bulletin_No_46.pdf",
+"download_url": "https://eprints.cmfri.org.in/8217/1/Bulletin_No_46.pdf",
 "buy_url": "",
 "source_url": "http://eprints.cmfri.org.in/8217/1/Bulletin_No_46.pdf",
 "copies": [],
@@ -68324,9 +68367,9 @@
 "subjects": "Forced migration; Refugee; Politics; Internally displaced person; Geography; Context (archaeology); Relocation; Political science; Displaced person; Tamil",
 "access": "open",
 "read_url": "https://hdl.handle.net/11250/2671202",
-"download_url": "https://hdl.handle.net/11250/2671202",
+"download_url": "",
 "buy_url": "",
-"source_url": "https://hdl.handle.net/11250/2671202",
+"source_url": "https://hdl.handle.net/11250/4090417",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -70374,8 +70417,8 @@
 "notes": "",
 "subjects": "Fishing; Fishery; Lakh; Geography; Marine conservation; Tamil; Agriculture; Biology; Archaeology; Philosophy",
 "access": "open",
-"read_url": "http://eprints.cmfri.org.in/9253/1/35.pdf",
-"download_url": "http://eprints.cmfri.org.in/9253/1/35.pdf",
+"read_url": "https://eprints.cmfri.org.in/9253/1/35.pdf",
+"download_url": "https://eprints.cmfri.org.in/9253/1/35.pdf",
 "buy_url": "",
 "source_url": "http://eprints.cmfri.org.in/9253/1/35.pdf",
 "copies": [],
@@ -77986,6 +78029,45 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-011053",
+"category": "DYN",
+"category_name": "Tamil Dynasties & Political History",
+"category_name_ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
+"title": "Pallava architecture, Part II : (Intermediate or Māmalla period)",
+"title_ta": "",
+"title_en": "Pallava architecture, Part II : (Intermediate or Māmalla period)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "A. H. Longhurst",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1928",
+"period": "1900–1946 (Colonial, late)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Period (music); Architecture; History; Philosophy; Aesthetics; Archaeology",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA18298187",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-003217",
 "category": "DYN",
 "category_name": "Tamil Dynasties & Political History",
@@ -81870,6 +81952,45 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-011054",
+"category": "DYN",
+"category_name": "Tamil Dynasties & Political History",
+"category_name_ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
+"title": "History of Thirumalai Nayak",
+"title_ta": "",
+"title_en": "History of Thirumalai Nayak",
+"title_en_note": "",
+"alt_title": "",
+"authors": "K. Rajaram",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1982",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "History",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA15095536",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-007487",
 "category": "DYN",
 "category_name": "Tamil Dynasties & Political History",
@@ -83296,16 +83417,19 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "",
+"subjects": "Ancient history; Art; History",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/002938295",
 "copies": [],
-"other_source_urls": [],
+"other_source_urls": [
+"http://ci.nii.ac.jp/ncid/BA26060034?l=en"
+],
 "sources": [
-"HathiTrust"
+"HathiTrust",
+"OpenAlex"
 ],
 "curated": false,
 "scholar": "",
@@ -107028,6 +107152,45 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-011055",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "A Short History of Ceylon",
+"title_ta": "",
+"title_en": "A Short History of Ceylon",
+"title_en_note": "",
+"alt_title": "",
+"authors": "H. W. Codrington; Arthur Maurice Hocart",
+"authors_roman": "",
+"publisher": "European Organization for Nuclear Research",
+"publisher_roman": "",
+"place": "",
+"year": "1926",
+"period": "1900–1946 (Colonial, late)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Ceylon; Buddhism; Governor; Power (physics); History; Ancient history; Genealogy; Art; Engineering; Archaeology",
+"access": "open",
+"read_url": "https://zenodo.org/record/2629592",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://doi.org/10.5281/zenodo.2629591",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-003204",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -111189,13 +111352,13 @@
 "added": "2026-10-29"
 },
 {
-"id": "TB-009056",
+"id": "TB-009055",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
 "category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
-"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
-"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 2 '''",
+"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
+"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
+"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 1 '''",
 "title_en_note": "romanised from Tamil",
 "alt_title": "",
 "authors": "[[:பகுப்பு:திரவெலியன், யோ. ம.",
@@ -111209,22 +111372,22 @@
 "type": "Book",
 "series": "",
 "isbn": "",
-"pages": "554",
+"pages": "556",
 "notes": "",
 "subjects": "வரலாறு",
 "access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
-"download_url": "http://noolaham.net/project/38/3722/3722.pdf",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
+"download_url": "http://noolaham.net/project/38/3721/3721.pdf",
 "buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
 "copies": [
 {
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
-"pdf": "http://noolaham.net/project/38/3721/3721.pdf"
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
+"pdf": "http://noolaham.net/project/38/3722/3722.pdf"
 }
 ],
 "other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1"
+"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2"
 ],
 "sources": [
 "Noolaham"
@@ -112930,54 +113093,6 @@
 ],
 "sources": [
 "Wikimedia Commons",
-"Open Library"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-29"
-},
-{
-"id": "TB-009093",
-"category": "HIS",
-"category_name": "Tamil History: General, Society & Economy",
-"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "'''ஸ்ரீ முன்னேஸ்வர வரலாறு'''",
-"title_ta": "'''ஸ்ரீ முன்னேஸ்வர வரலாறு'''",
-"title_en": "Śrī Munnēsvara varalāru",
-"title_en_note": "",
-"alt_title": "",
-"authors": "[[:பகுப்பு:சிவராமகிருஷ்ண சர்மா, பா.",
-"authors_roman": "[[:Pakuppu:Civarāmakiruṣṇa Carmā, Pā.",
-"publisher": "-",
-"publisher_roman": "",
-"place": "Colombo",
-"year": "1968",
-"period": "1947–1990 (Post-independence)",
-"language": "Tamil",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "x + 74",
-"notes": "",
-"subjects": "இந்து சமயம்",
-"access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"download_url": "http://noolaham.net/project/20/1998/1998.pdf",
-"buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"copies": [
-{
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"pdf": "http://noolaham.net/project/781/78073/78073.pdf"
-}
-],
-"other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"https://openlibrary.org/works/OL6548191W"
-],
-"sources": [
-"Noolaham",
 "Open Library"
 ],
 "curated": false,
@@ -118464,6 +118579,45 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-011056",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "The history of the growth of Tamil during the Indian war of independence",
+"title_ta": "",
+"title_en": "The history of the growth of Tamil during the Indian war of independence",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Marimuthu Sivagnanam; Kalaivani Chellappan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1980",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Independence (probability theory); Political science; History; Development economics; Economics; Philosophy; Mathematics; Statistics; Linguistics",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA75923410",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-003556",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -119557,11 +119711,13 @@
 "copies": [],
 "other_source_urls": [
 "https://archive.org/details/tva-bok-0019563-history-of-tamil-nadu-1565-1982",
+"http://ci.nii.ac.jp/ncid/BA8674987X",
 "https://catalog.hathitrust.org/Record/000606614"
 ],
 "sources": [
 "Open Library",
 "Internet Archive",
+"OpenAlex",
 "HathiTrust"
 ],
 "curated": false,
@@ -133873,8 +134029,8 @@
 "notes": "",
 "subjects": "Tamil; Fertigation; Agriculture; Context (archaeology); Extension (predicate logic); Emerging technologies; Business; Economic growth; Geography; Economics",
 "access": "open",
-"read_url": "http://eprints.lse.ac.uk/22492/1/3508VelkarHowlett.pdf",
-"download_url": "http://eprints.lse.ac.uk/22492/1/3508VelkarHowlett.pdf",
+"read_url": "https://eprints.lse.ac.uk/22492/1/3508VelkarHowlett.pdf",
+"download_url": "https://eprints.lse.ac.uk/22492/1/3508VelkarHowlett.pdf",
 "buy_url": "",
 "source_url": "http://eprints.lse.ac.uk/22492/1/3508VelkarHowlett.pdf",
 "copies": [],
@@ -133964,6 +134120,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-29"
+},
+{
+"id": "TB-011057",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "History of education in Tamil Nadu 1953-1962",
+"title_ta": "",
+"title_en": "History of education in Tamil Nadu 1953-1962",
+"title_en_note": "",
+"alt_title": "",
+"authors": "V. P. Asokan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2008",
+"period": "1991–2010",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Geography; Socioeconomics; Sociology; Linguistics; Philosophy",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BB17187144?l=en",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
 },
 {
 "id": "TB-010012",
@@ -135953,7 +136148,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=024418332&amp;sequence=000001&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=024418332&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -137099,7 +137294,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=027219488&amp;sequence=000001&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=027219488&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -137391,8 +137586,8 @@
 ],
 "other_source_urls": [
 "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=027614751&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
-"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201",
-"https://openlibrary.org/works/OL21087579W"
+"https://openlibrary.org/works/OL21087579W",
+"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201"
 ],
 "sources": [
 "Curated",
@@ -139032,6 +139227,54 @@
 "other_source_urls": [],
 "sources": [
 "Noolaham"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-29"
+},
+{
+"id": "TB-009093",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "ஶ்ரீ முன்னேஸ்வர வரலாறு",
+"title_ta": "ஶ்ரீ முன்னேஸ்வர வரலாறு",
+"title_en": "Śrī Munnēsvara varalāru",
+"title_en_note": "",
+"alt_title": "",
+"authors": "[[:பகுப்பு:பத்மநாபன், ச.",
+"authors_roman": "[[:Pakuppu:Patmanāpaṉ, Ca.",
+"publisher": "[[:பகுப்பு:ஶ்ரீ முன்னேஸ்வரம் தேவஸ்தானம்",
+"publisher_roman": "[[:Pakuppu:Śrī Muṉṉēsvaram Tēvastāṉam",
+"place": "Colombo",
+"year": "2017",
+"period": "2011–2026 (Recent)",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "118",
+"notes": "",
+"subjects": "கோயில் மலர்",
+"access": "open",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"download_url": "http://noolaham.net/project/781/78073/78073.pdf",
+"buy_url": "",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"copies": [
+{
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"pdf": "http://noolaham.net/project/20/1998/1998.pdf"
+}
+],
+"other_source_urls": [
+"https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"https://openlibrary.org/works/OL6548191W"
+],
+"sources": [
+"Noolaham",
+"Open Library"
 ],
 "curated": false,
 "scholar": "",
@@ -141783,6 +142026,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-30"
+},
+{
+"id": "TB-011058",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "The Impact of British Repressive Laws And Administrative Practices on Tamil Society (1857–1920): a Historical Perspective",
+"title_ta": "",
+"title_en": "The Impact of British Repressive Laws And Administrative Practices on Tamil Society (1857–1920): a Historical Perspective",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Keerthiraj. K; Elamaran. R",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2026",
+"period": "2011–2026 (Recent)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Sedition; Colonialism; Law; Presidency; Legislation; Politics; Argument (complex analysis); Sociology; Political science; Vernacular",
+"access": "open",
+"read_url": "https://revistadecineforum.com/index.php/cf/article/download/2367/1745",
+"download_url": "https://revistadecineforum.com/index.php/cf/article/download/2367/1745",
+"buy_url": "",
+"source_url": "https://doi.org/10.66669/cineforum.v66is8.2367",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
 },
 {
 "id": "TB-010967",
@@ -151430,6 +151712,45 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011059",
+"category": "NUM",
+"category_name": "Numismatics (Coins)",
+"category_name_ta": "நாணயவியல்",
+"title": "Beauty in money : numismatic art and technology of early South India : up to and including the Pallava Period",
+"title_ta": "",
+"title_en": "Beauty in money : numismatic art and technology of early South India : up to and including the Pallava Period",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Swastik Suresh",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2011",
+"period": "2011–2026 (Recent)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Beauty; Prologue; Index (typography); Ancient history; Numismatics; Art; History; Literature; Computer science; Aesthetics",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BB09919167",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-005740",
 "category": "NUM",
 "category_name": "Numismatics (Coins)",
@@ -153829,12 +154150,12 @@
 "category": "PLM",
 "category_name": "Palm-leaf Manuscripts & Manuscriptology",
 "category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
-"title": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental manuscripts library, Madras /",
+"title": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental Manuscripts Library, Madras",
 "title_ta": "",
-"title_en": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental manuscripts library, Madras /",
+"title_en": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental Manuscripts Library, Madras",
 "title_en_note": "",
 "alt_title": "",
-"authors": "India) Government Oriental Manuscripts Library (Tamil Nadu; P. P. Subrahmanya Sastri; S. Kuppuswami Sastri",
+"authors": "M. Raṅgācārya; S. Kuppuswami Sastri; P. P. Subrahmanya Sastri; A. Sankaran; Syed Muhammad Fazlullah; T. Chandrasekharan",
 "authors_roman": "",
 "publisher": "National Institute of Informatics",
 "publisher_roman": "",
@@ -153847,34 +154168,19 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Telugu; Government (linguistics); History; Library science; Classics; Medicine; Ancient history; History of medicine; Media studies; Art",
+"subjects": "Telugu; Government (linguistics); History; Library science; Classics; Media studies; Ridiculous; Political science; Descriptive research; Ancient history",
 "access": "open",
 "read_url": "http://hdl.handle.net/2027/umn.31951d00194440i",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://hdl.handle.net/2027/umn.31951d00194440i",
-"copies": [
-{
-"read": "https://babel.hathitrust.org/cgi/pt?id=umn.31951d00194440i",
-"pdf": ""
-},
-{
-"read": "https://babel.hathitrust.org/cgi/pt?id=umn.31951002312283m",
-"pdf": ""
-},
-{
-"read": "https://babel.hathitrust.org/cgi/pt?id=umn.31951002312288c",
-"pdf": ""
-}
-],
+"source_url": "https://tufs.repo.nii.ac.jp/records/28416",
+"copies": [],
 "other_source_urls": [
 "http://ci.nii.ac.jp/ncid/BA65717911",
-"https://tufs.repo.nii.ac.jp/records/28416",
-"https://catalog.hathitrust.org/Record/101721535"
+"http://hdl.handle.net/2027/umn.31951d00194440i"
 ],
 "sources": [
-"OpenAlex",
-"HathiTrust"
+"OpenAlex"
 ],
 "curated": false,
 "scholar": "",
@@ -157169,7 +157475,7 @@
 "title_en": "Catalogue of Tamil palmleaf manuscripts in the Tamil University",
 "title_en_note": "",
 "alt_title": "",
-"authors": "Tañcai Tamil̲p Palkalaik Kal̲akam.",
+"authors": "Tañcai Tamiḻp Palkalaik Kaḻakam; K. C. Chellamuthu; T. Padmanaban; Pa. Ve. Nākarācan̲",
 "authors_roman": "",
 "publisher": "The University",
 "publisher_roman": "",
@@ -157182,17 +157488,19 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Catalogs; Palm-leaf manuscripts; Tamil Manuscripts; Tañcai Tamil̲p Palkalaik Kal̲akam; Tañcai Tamiḻp Palkalaik Kaḻakam",
+"subjects": "Tamil; History; Art; Literature",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL4757666W",
+"source_url": "http://ci.nii.ac.jp/ncid/BA03893766",
 "copies": [],
 "other_source_urls": [
+"https://openlibrary.org/works/OL4757666W",
 "https://catalog.hathitrust.org/Record/000912684"
 ],
 "sources": [
+"OpenAlex",
 "Open Library",
 "HathiTrust"
 ],
@@ -159728,6 +160036,54 @@
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/001173551",
 "copies": [],
+"other_source_urls": [],
+"sources": [
+"HathiTrust"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-28"
+},
+{
+"id": "TB-006125",
+"category": "PLM",
+"category_name": "Palm-leaf Manuscripts & Manuscriptology",
+"category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
+"title": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental manuscripts library, Madras / prepared under the orders of the government of Madras — v.3",
+"title_ta": "",
+"title_en": "A descriptive catalogue of the Telugu manuscripts in the Government Oriental manuscripts library, Madras / prepared under the orders of the government of Madras — v.3",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Government Oriental Manuscripts Library (Tamil Nadu, India)",
+"authors_roman": "",
+"publisher": "Printed by the superintendent, Government press",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "English",
+"type": "Book",
+"series": "v.3",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "open-us",
+"read_url": "https://babel.hathitrust.org/cgi/pt?id=umn.31951d00194440i",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://catalog.hathitrust.org/Record/101721535",
+"copies": [
+{
+"read": "https://babel.hathitrust.org/cgi/pt?id=umn.31951002312283m",
+"pdf": ""
+},
+{
+"read": "https://babel.hathitrust.org/cgi/pt?id=umn.31951002312288c",
+"pdf": ""
+}
+],
 "other_source_urls": [],
 "sources": [
 "HathiTrust"
@@ -164444,34 +164800,34 @@
 "added": "2026-10-20"
 },
 {
-"id": "TB-001427",
+"id": "TB-004236",
 "category": "REF",
 "category_name": "Reference: Catalogues, Lists & Glossaries",
 "category_name_ta": "பட்டியல்கள், சொல்லகராதிகள்",
-"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_ta": "",
-"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_en_note": "",
 "alt_title": "",
-"authors": "V. Rangacharya",
+"authors": "Rangacharya, V",
 "authors_roman": "",
-"publisher": "Supt., Govt. Press; Asian Educational Services",
+"publisher": "Govt. Press",
 "publisher_roman": "",
-"place": "Madras; New Delhi",
+"place": "Supt.",
 "year": "1919",
 "period": "1900–1946 (Colonial, late)",
 "language": "English",
 "type": "Book",
-"series": "",
+"series": "v.1",
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Sources; History; Inscriptions",
+"subjects": "History; Archaeology; Geography; Period (music); Cartography; Feature (linguistics); Ancient history; Legibility; Visual arts; Line drawings",
 "access": "open-us",
 "read_url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626733",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL1771999W",
+"source_url": "https://catalog.hathitrust.org/Record/101683630",
 "copies": [
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626576",
@@ -164483,13 +164839,13 @@
 }
 ],
 "other_source_urls": [
-"https://catalog.hathitrust.org/Record/101683630",
-"https://tufs.repo.nii.ac.jp/records/29025"
+"https://tufs.repo.nii.ac.jp/records/29025",
+"https://openlibrary.org/works/OL1771999W"
 ],
 "sources": [
-"Open Library",
 "HathiTrust",
-"OpenAlex"
+"OpenAlex",
+"Open Library"
 ],
 "curated": false,
 "scholar": "V. Rangacharya",
@@ -177465,6 +177821,45 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011060",
+"category": "JOU",
+"category_name": "Journals & Periodicals",
+"category_name_ta": "இதழ்கள்",
+"title": "Descriptive index to The Indian Antiquary: bombay vol. 1. to vol.62, 1872-1933",
+"title_ta": "",
+"title_en": "Descriptive index to The Indian Antiquary: bombay vol. 1. to vol.62, 1872-1933",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Sibadas Chaudhuri",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1978",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Journal issue",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Index (typography); Computer science; World Wide Web",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA39704242",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
+},
+{
 "id": "TB-010974",
 "category": "JOU",
 "category_name": "Journals & Periodicals",
@@ -180003,6 +180398,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-20"
+},
+{
+"id": "TB-011061",
+"category": "JOU",
+"category_name": "Journals & Periodicals",
+"category_name_ta": "இதழ்கள்",
+"title": "Glimpses of Buddhist literature, philosophy and thought : collection of articles from The Indian antiquary",
+"title_ta": "",
+"title_en": "Glimpses of Buddhist literature, philosophy and thought : collection of articles from The Indian antiquary",
+"title_en_note": "",
+"alt_title": "",
+"authors": "P. Mittal; Geeta Dua; S. R. Bhatt",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2008",
+"period": "1991–2010",
+"language": "English",
+"type": "Journal issue",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Buddhism; History; Archaeology",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BB05039580?l=en",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-11-30"
 },
 {
 "id": "TB-004850",

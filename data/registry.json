@@ -6315,6 +6315,10 @@
 "added": "2026-10-20",
 "id": "TB-001294"
 },
+"crtctrpcln": {
+"added": "2026-11-30",
+"id": "TB-011055"
+},
 "crtctrpclnpvctrntnvtcptrnrclkpmcrt": {
 "added": "2026-10-20",
 "id": "TB-003204"
@@ -9395,6 +9399,10 @@
 "added": "2026-10-29",
 "id": "TB-010456"
 },
+"ctrptctntmlnt19531962": {
+"added": "2026-11-30",
+"id": "TB-011057"
+},
 "ctrptctntmtrcprctncpctntn": {
 "added": "2026-10-29",
 "id": "TB-008922"
@@ -9542,6 +9550,10 @@
 "ctrptrcptmtnpvrntltrt1612tvctncntptcnkctptkncptrptptcprtcptmtrcprvnctnmntctctrctcntnrtrncrcrctrncltp": {
 "added": "2026-11-21",
 "id": "TB-011036"
+},
+"ctrptrmlnk": {
+"added": "2026-11-30",
+"id": "TB-011054"
 },
 "ctrptrntptrcncntcrclm": {
 "added": "2026-10-20",
@@ -10226,6 +10238,10 @@
 "klmpcprlprntntplcnt": {
 "added": "2026-10-29",
 "id": "TB-009427"
+},
+"klmpcptctltrtrplcpntktclctnprtclcprmtntntkr|OpenAlex|https://openalex.org/W638564186": {
+"added": "2026-11-30",
+"id": "TB-011061"
 },
 "klmpcptmlcvltnrtclcprmtnvrctkrtrltmlcvltn|OpenAlex|https://openalex.org/W621067552": {
 "added": "2026-11-05",
@@ -26251,6 +26267,10 @@
 "added": "2026-11-20",
 "id": "TB-011016"
 },
+"plvrctctr2ntrmtrmlprt": {
+"added": "2026-11-30",
+"id": "TB-011053"
+},
 "plvrctctr3tltrcmprt": {
 "added": "2026-11-20",
 "id": "TB-011013"
@@ -28315,6 +28335,10 @@
 "added": "2026-10-20",
 "id": "TB-004094"
 },
+"ptnmnmcmtcrtntcnlkprlctntptntncltntplvprt": {
+"added": "2026-11-30",
+"id": "TB-011059"
+},
 "ptnpklm|Open Library|/works/OL23606808W": {
 "added": "2026-10-29",
 "id": "TB-009547"
@@ -29170,6 +29194,10 @@
 "rctrcp5prpkrn": {
 "added": "2026-10-29",
 "id": "TB-010059"
+},
+"rctrktncrptncntmlcntr": {
+"added": "2026-11-30",
+"id": "TB-011052"
 },
 "rctrnm|Open Library|/works/OL6320270W": {
 "added": "2026-10-28",
@@ -32279,6 +32307,10 @@
 "added": "2026-10-29",
 "id": "TB-008910"
 },
+"tcrptvntxtntntkrpmp1t621872193|OpenAlex|https://openalex.org/W605467200": {
+"added": "2026-11-30",
+"id": "TB-011060"
+},
 "tcrtcncprcnmxcntncrctnclc": {
 "added": "2026-10-29",
 "id": "TB-007478"
@@ -32562,6 +32594,10 @@
 "tctrptctrklprclntcmnlctcntmlnt": {
 "added": "2026-10-29",
 "id": "TB-009262"
+},
+"tctrptkrvtptmltrntntnvrpntpntnc": {
+"added": "2026-11-30",
+"id": "TB-011056"
 },
 "tctrptlntnmcnrctntrvncr18061908prnctc": {
 "added": "2026-10-29",
@@ -36326,6 +36362,10 @@
 "tmpctnprmtnprmcrlnkcmtrc204prtcln": {
 "added": "2026-10-20",
 "id": "TB-000633"
+},
+"tmpctprtcrprcvlvcntmnctrtvprctcntmlct18571920ctrclprcpctv": {
+"added": "2026-11-30",
+"id": "TB-011058"
 },
 "tmpctptrlctrctvlpmntpnrtrnmntpntvcmnt": {
 "added": "2026-10-20",
