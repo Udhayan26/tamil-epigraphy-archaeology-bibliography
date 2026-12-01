@@ -6,7 +6,7 @@
  },
  "query": {
   "searchinfo": {
-   "totalhits": 20188
+   "totalhits": 20486
   },
   "search": [
    {
@@ -50,9 +50,9 @@
     "title": "File:Studies in South Indian Jainism (IA studiesinsouthin00ramarich).pdf",
     "pageid": 96624340,
     "size": 797,
-    "wordcount": 0,
+    "wordcount": 7,
     "snippet": "Studies in <span class=\"searchmatch\">South</span> <span class=\"searchmatch\">Indian</span> Jainism   (  ) Author Ramaswami Ayyangar, M. S Seshagiri Rao, B Title Studies in <span class=\"searchmatch\">South</span> <span class=\"searchmatch\">Indian</span> Jainism Publisher Madras Description",
-    "timestamp": "2021-03-26T03:09:08Z"
+    "timestamp": "2026-11-11T14:32:17Z"
    },
    {
     "ns": 6,
@@ -200,6 +200,15 @@
    },
    {
     "ns": 6,
+    "title": "File:Indian Myth and Legend.djvu",
+    "pageid": 57731716,
+    "size": 880,
+    "wordcount": 0,
+    "snippet": "<span class=\"searchmatch\">Indian</span> myth and legend    (  ) Author Mackenzie, Donald Alexander, 1873-1936 Title <span class=\"searchmatch\">Indian</span> myth and legend Publisher London, Gresham Description xlviii",
+    "timestamp": "2026-07-18T12:02:57Z"
+   },
+   {
+    "ns": 6,
     "title": "File:A comparative grammar of the Dravidian or South-Indian family of languages (IA dli.CiXIV42).pdf",
     "pageid": 103000550,
     "size": 1065,
@@ -215,15 +224,6 @@
     "wordcount": 21,
     "snippet": "Dravidian; or, <span class=\"searchmatch\">South</span> <span class=\"searchmatch\">Indian</span> Family of Languages   (  ) Author Caldwell, R. Rev. Title A Comparative Grammar of the Dravidian; or, <span class=\"searchmatch\">South</span> <span class=\"searchmatch\">Indian</span> Family of Languages",
     "timestamp": "2025-02-08T15:25:25Z"
-   },
-   {
-    "ns": 6,
-    "title": "File:Indian Myth and Legend.djvu",
-    "pageid": 57731716,
-    "size": 880,
-    "wordcount": 0,
-    "snippet": "<span class=\"searchmatch\">Indian</span> myth and legend    (  ) Author Mackenzie, Donald Alexander, 1873-1936 Title <span class=\"searchmatch\">Indian</span> myth and legend Publisher London, Gresham Description xlviii",
-    "timestamp": "2026-07-18T12:02:57Z"
    },
    {
     "ns": 6,
@@ -281,21 +281,21 @@
    },
    {
     "ns": 6,
-    "title": "File:The Indian Christians of St. Thomas.pdf",
-    "pageid": 47330091,
-    "size": 682,
-    "wordcount": 1,
-    "snippet": "DescriptionThe <span class=\"searchmatch\">Indian</span> Christians of St. Thomas.pdf English: THE <span class=\"searchmatch\">INDIAN</span> CHRISTIANS OF ST. THOMAS OTHERWISE CALLED &quot;The Syrian Christians of Malabar&quot; A",
-    "timestamp": "2025-08-29T09:31:39Z"
-   },
-   {
-    "ns": 6,
     "title": "File:The Indian Listener Vol. XXII No. 21.pdf",
     "pageid": 149214405,
     "size": 348,
     "wordcount": 14,
     "snippet": "English The <span class=\"searchmatch\">Indian</span> Listener Vol. XXII No. 21 determination method or standard: SHA-1",
     "timestamp": "2026-04-29T04:02:24Z"
+   },
+   {
+    "ns": 6,
+    "title": "File:The Indian Christians of St. Thomas.pdf",
+    "pageid": 47330091,
+    "size": 682,
+    "wordcount": 1,
+    "snippet": "DescriptionThe <span class=\"searchmatch\">Indian</span> Christians of St. Thomas.pdf English: THE <span class=\"searchmatch\">INDIAN</span> CHRISTIANS OF ST. THOMAS OTHERWISE CALLED &quot;The Syrian Christians of Malabar&quot; A",
+    "timestamp": "2025-08-29T09:31:39Z"
    },
    {
     "ns": 6,
@@ -317,15 +317,6 @@
    },
    {
     "ns": 6,
-    "title": "File:Narrative of a voyage to the Ethiopic and South Atlantic Ocean, Indian Ocean, Chinese Sea, North and South Pacific Ocean, in the years 1829, 1830, 1831.djvu",
-    "pageid": 83405490,
-    "size": 1020,
-    "wordcount": 7,
-    "snippet": "Narrative of a voyage to the Ethiopic and <span class=\"searchmatch\">South</span> Atlantic Ocean, <span class=\"searchmatch\">Indian</span> Ocean, Chinese Sea, North and <span class=\"searchmatch\">South</span> Pacific Ocean, in the years 1829, 1830, 1831",
-    "timestamp": "2026-01-06T18:15:53Z"
-   },
-   {
-    "ns": 6,
     "title": "File:The Mythology of All Races Vol 6 (Indian and Iranian).djvu",
     "pageid": 41821410,
     "size": 1580,
@@ -341,6 +332,15 @@
     "wordcount": 7,
     "snippet": "Dirom Grey Crawford: A history of the <span class=\"searchmatch\">Indian</span> Medical Service, 1600-1913 [electronic resource]    (  ) Author Dirom Grey Crawford (1857–1942)      Alternative",
     "timestamp": "2025-10-23T20:34:09Z"
+   },
+   {
+    "ns": 6,
+    "title": "File:Narrative of a voyage to the Ethiopic and South Atlantic Ocean, Indian Ocean, Chinese Sea, North and South Pacific Ocean, in the years 1829, 1830, 1831.djvu",
+    "pageid": 83405490,
+    "size": 1020,
+    "wordcount": 7,
+    "snippet": "Narrative of a voyage to the Ethiopic and <span class=\"searchmatch\">South</span> Atlantic Ocean, <span class=\"searchmatch\">Indian</span> Ocean, Chinese Sea, North and <span class=\"searchmatch\">South</span> Pacific Ocean, in the years 1829, 1830, 1831",
+    "timestamp": "2026-01-06T18:15:53Z"
    },
    {
     "ns": 6,
@@ -362,12 +362,12 @@
    },
    {
     "ns": 6,
-    "title": "File:THE INDIAN ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22 (IA indianantiquarya014360mbp).pdf",
-    "pageid": 97699133,
-    "size": 768,
-    "wordcount": 14,
-    "snippet": "THE <span class=\"searchmatch\">INDIAN</span> ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22   (  ) Title THE <span class=\"searchmatch\">INDIAN</span> ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22 Publisher ORIENTAL RESEARCH",
-    "timestamp": "2021-03-27T14:38:18Z"
+    "title": "File:History of the Indian Archipelago, in Three Volumes, Vol. I (IA dli.granth.17582).pdf",
+    "pageid": 103768371,
+    "size": 1078,
+    "wordcount": 21,
+    "snippet": "History of the <span class=\"searchmatch\">Indian</span> Archipelago, in Three Volumes, Vol. I   (  ) Author Crawfurd, John Title History of the <span class=\"searchmatch\">Indian</span> Archipelago, in Three Volumes, Vol",
+    "timestamp": "2026-11-12T16:22:20Z"
    },
    {
     "ns": 6,
@@ -380,12 +380,21 @@
    },
    {
     "ns": 6,
+    "title": "File:THE INDIAN ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22 (IA indianantiquarya014360mbp).pdf",
+    "pageid": 97699133,
+    "size": 768,
+    "wordcount": 14,
+    "snippet": "THE <span class=\"searchmatch\">INDIAN</span> ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22   (  ) Title THE <span class=\"searchmatch\">INDIAN</span> ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22 Publisher ORIENTAL RESEARCH",
+    "timestamp": "2021-03-27T14:38:18Z"
+   },
+   {
+    "ns": 6,
     "title": "File:The inscriptions at Copan (IA inscriptionsatco00morl).pdf",
     "pageid": 93273189,
     "size": 1013,
-    "wordcount": 0,
+    "wordcount": 7,
     "snippet": "The <span class=\"searchmatch\">inscriptions</span> at Copan   (  ) Author Morley, Sylvanus Griswold, 1883-1948 Title The <span class=\"searchmatch\">inscriptions</span> at Copan Publisher Washington, D.C. : The Carnegie",
-    "timestamp": "2021-03-07T08:03:05Z"
+    "timestamp": "2026-11-12T04:16:45Z"
    },
    {
     "ns": 6,
@@ -395,15 +404,6 @@
     "wordcount": 1,
     "snippet": "Narrative of a voyage to the Ethiopic and <span class=\"searchmatch\">South</span> Atlantic Ocean, <span class=\"searchmatch\">Indian</span> Ocean, Chinese Sea, North and <span class=\"searchmatch\">South</span> Pacific Ocean, in the years 1829, 1830, 1831",
     "timestamp": "2024-04-27T02:33:48Z"
-   },
-   {
-    "ns": 6,
-    "title": "File:On the Ancient Indian Tombs of Chiriqui in Veraguas (South-West of Panama), on the Isthmus of Darien (IA jstor-3014313).pdf",
-    "pageid": 102550567,
-    "size": 1867,
-    "wordcount": 14,
-    "snippet": "Ancient <span class=\"searchmatch\">Indian</span> Tombs of Chiriqui in Veraguas (<span class=\"searchmatch\">South</span>-West of Panama), on the Isthmus of Darien   (  ) Author Wm. Bollaert Title On the Ancient <span class=\"searchmatch\">Indian</span> Tombs",
-    "timestamp": "2025-07-31T22:20:35Z"
    },
    {
     "ns": 6,
@@ -425,6 +425,15 @@
    },
    {
     "ns": 6,
+    "title": "File:On the Ancient Indian Tombs of Chiriqui in Veraguas (South-West of Panama), on the Isthmus of Darien (IA jstor-3014313).pdf",
+    "pageid": 102550567,
+    "size": 1867,
+    "wordcount": 14,
+    "snippet": "Ancient <span class=\"searchmatch\">Indian</span> Tombs of Chiriqui in Veraguas (<span class=\"searchmatch\">South</span>-West of Panama), on the Isthmus of Darien   (  ) Author Wm. Bollaert Title On the Ancient <span class=\"searchmatch\">Indian</span> Tombs",
+    "timestamp": "2025-07-31T22:20:35Z"
+   },
+   {
+    "ns": 6,
     "title": "File:London signs and inscriptions (IA londonsignsinscr00normiala).pdf",
     "pageid": 95725349,
     "size": 757,
@@ -434,12 +443,12 @@
    },
    {
     "ns": 6,
-    "title": "File:History of the Indian Archipelago, in Three Volumes, Vol. I (IA dli.granth.17582).pdf",
-    "pageid": 103768371,
-    "size": 1078,
-    "wordcount": 14,
-    "snippet": "History of the <span class=\"searchmatch\">Indian</span> Archipelago, in Three Volumes, Vol. I   (  ) Author Crawfurd, John Title History of the <span class=\"searchmatch\">Indian</span> Archipelago, in Three Volumes, Vol",
-    "timestamp": "2021-06-03T20:58:42Z"
+    "title": "File:Rock inscriptions in Brazil (IA rockinscriptions00bran).pdf",
+    "pageid": 92148492,
+    "size": 747,
+    "wordcount": 0,
+    "snippet": "Rock <span class=\"searchmatch\">inscriptions</span> in Brazil   (  ) Author Branner, John Casper, 1850- [from old catalog] Title Rock <span class=\"searchmatch\">inscriptions</span> in Brazil Publisher [Salem? Mass.] Description",
+    "timestamp": "2020-09-08T04:58:13Z"
    },
    {
     "ns": 6,
@@ -449,15 +458,6 @@
     "wordcount": 1,
     "snippet": "London signs and <span class=\"searchmatch\">inscriptions</span>   (  ) Author Norman, Philip, 1842-1931 Title London signs and <span class=\"searchmatch\">inscriptions</span> Publisher London : E. Stock Description Subjects:",
     "timestamp": "2022-03-15T02:58:51Z"
-   },
-   {
-    "ns": 6,
-    "title": "File:Rock inscriptions in Brazil (IA rockinscriptions00bran).pdf",
-    "pageid": 92148492,
-    "size": 747,
-    "wordcount": 0,
-    "snippet": "Rock <span class=\"searchmatch\">inscriptions</span> in Brazil   (  ) Author Branner, John Casper, 1850- [from old catalog] Title Rock <span class=\"searchmatch\">inscriptions</span> in Brazil Publisher [Salem? Mass.] Description",
-    "timestamp": "2020-09-08T04:58:13Z"
    }
   ]
  }

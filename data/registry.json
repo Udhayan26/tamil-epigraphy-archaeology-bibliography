@@ -4567,6 +4567,10 @@
 "added": "2026-10-20",
 "id": "TB-000160"
 },
+"cncrvtnvltnpcmntrlprctcncrlnk": {
+"added": "2026-12-01",
+"id": "TB-011062"
+},
 "cnctcpvmnt": {
 "added": "2026-10-20",
 "id": "TB-003960"
@@ -9974,6 +9978,10 @@
 "cvtl|Open Library|/works/OL3723064W": {
 "added": "2026-10-28",
 "id": "TB-005599"
+},
+"cvtmnltvtcltprktnkrnctrpntntmlmclmc": {
+"added": "2026-12-01",
+"id": "TB-011066"
 },
 "cvtmplcntrkncptpntmtrtmntnctcntmlntntkrl": {
 "added": "2026-10-29",
@@ -15990,6 +15998,10 @@
 "mntclctrpmnvrvlntmntmnvrvlntcmkvrlrtcrtn": {
 "added": "2026-10-29",
 "id": "TB-009730"
+},
+"mntklntvrvtmlkmclmklnmrkptvlnvrlrcvtmnltvtcltprktnkrnctrptmlmclmc": {
+"added": "2026-12-01",
+"id": "TB-011067"
 },
 "mntklrmkl": {
 "added": "2026-10-20",
@@ -22707,6 +22719,10 @@
 "added": "2026-10-20",
 "id": "TB-003753"
 },
+"pkpctrctcncrncntpltntctrckmnkmntntrcnctrctn": {
+"added": "2026-12-01",
+"id": "TB-011065"
+},
 "pkplckplknlkcmrtnctrprmctlntnrtrnrlntlctrntvctvrtpltvlcpkvtctnctrntrcrclrptrcnctcncnmrclpk": {
 "added": "2026-10-29",
 "id": "TB-007698"
@@ -25698,6 +25714,10 @@
 "pltclcntkrntrtnctntc1601801": {
 "added": "2026-10-29",
 "id": "TB-009327"
+},
+"pltclcntkrntrtnctntc1601801ct": {
+"added": "2026-12-01",
+"id": "TB-011063"
 },
 "pltclkpcmrnprcmlctrtntpmnrvcncntrpncnt": {
 "added": "2026-10-20",
@@ -39962,6 +39982,10 @@
 "trlncprknrtncptprctpmlpclptcntlrkrmntrlprprtc": {
 "added": "2026-10-29",
 "id": "TB-007764"
+},
+"trlntcpclnlcmntprtcmntptrtntntcntrctnt": {
+"added": "2026-12-01",
+"id": "TB-011064"
 },
 "trlpkrcnkrtctrctntcprtmctrklct": {
 "added": "2026-10-20",

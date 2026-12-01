@@ -1,16 +1,16 @@
 {
-"generated": "2026-11-30",
-"count": 4674,
-"with_author": 3165,
-"with_publisher": 2892,
-"with_year": 3250,
-"open_access": 2837,
-"with_download": 2375,
+"generated": "2026-12-01",
+"count": 4680,
+"with_author": 3171,
+"with_publisher": 2896,
+"with_year": 3256,
+"open_access": 2842,
+"with_download": 2376,
 "heritage_records": 4263,
 "with_buy": 0,
 "access": {
-"open": 2837,
-"catalogue": 1648,
+"open": 2842,
+"catalogue": 1649,
 "": 46,
 "open-us": 100,
 "borrow": 43
@@ -20,7 +20,7 @@
 "Noolaham": 193,
 "Open Library": 1233,
 "Curated": 206,
-"OpenAlex": 370,
+"OpenAlex": 377,
 "HathiTrust": 1221,
 "Wikimedia Commons": 225,
 "Tamil Wikisource": 106,
@@ -77,7 +77,7 @@
 "ARC": {
 "en": "Archaeology: General, Surveys & Museums",
 "ta": "தொல்லியல்: பொது, அகழ்வைப்பகங்கள்",
-"count": 396
+"count": 397
 },
 "DYN": {
 "en": "Tamil Dynasties & Political History",
@@ -92,7 +92,7 @@
 "HIS": {
 "en": "Tamil History: General, Society & Economy",
 "ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"count": 1099
+"count": 1104
 },
 "NUM": {
 "en": "Numismatics (Coins)",
@@ -31612,8 +31612,8 @@
 "alt_title": "",
 "authors": "Muller,edward",
 "authors_roman": "",
-"publisher": "[[:பகுப்பு:Asian Educational Services",
-"publisher_roman": "[[:Pakuppu:Asian Educational Services",
+"publisher": "[[:பகுப்பு:Trubner & Co.",
+"publisher_roman": "[[:Pakuppu:Trubner & Co.",
 "place": "London; New Delhi",
 "year": "1838",
 "period": "1800–1899 (Colonial, early)",
@@ -31621,7 +31621,7 @@
 "type": "Book",
 "series": "",
 "isbn": "",
-"pages": "219",
+"pages": "218",
 "notes": "",
 "subjects": "Banasthali",
 "access": "open",
@@ -31635,18 +31635,18 @@
 "pdf": "https://archive.org/download/in.ernet.dli.2015.142654/2015.142654.Ancient-Inscriptions-In-Ceylon.pdf"
 },
 {
-"read": "https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
-"pdf": "http://noolaham.net/project/49/4812/4812.pdf"
-},
-{
 "read": "https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
 "pdf": "http://noolaham.net/project/810/80975/80975.pdf"
+},
+{
+"read": "https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
+"pdf": "http://noolaham.net/project/49/4812/4812.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/in.ernet.dli.2015.142654",
-"https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
 "https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
+"https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
 "https://openlibrary.org/works/OL63236W"
 ],
 "sources": [
@@ -31740,8 +31740,8 @@
 "other_source_urls": [
 "https://archive.org/details/elementssouthin05burngoog",
 "https://archive.org/details/elementssouthin06burngoog",
-"http://ci.nii.ac.jp/ncid/BA57095689",
-"https://doi.org/10.1017/cbo9781139192187"
+"https://doi.org/10.1017/cbo9781139192187",
+"http://ci.nii.ac.jp/ncid/BA57095689"
 ],
 "sources": [
 "Internet Archive",
@@ -38531,8 +38531,8 @@
 "other_source_urls": [
 "https://archive.org/details/tdl.10761-nuul-tnycaavuur-vttttk-klvettttukll-tokuti-1",
 "https://openlibrary.org/works/OL18670247W",
-"https://catalog.hathitrust.org/Record/005676050",
-"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL"
+"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL",
+"https://catalog.hathitrust.org/Record/005676050"
 ],
 "sources": [
 "Curated",
@@ -49290,14 +49290,14 @@
 "source_url": "https://iberlibro.com/9780674012271/Early-Tamil-Epigraphy-Earlist-Times-0674012275/plp",
 "copies": [],
 "other_source_urls": [
+"https://openlibrary.org/works/OL6791052W",
 "https://catalog.hathitrust.org/Record/003868649",
-"https://openlibrary.org/works/OL6791053W",
-"https://openlibrary.org/works/OL6791052W"
+"https://openlibrary.org/works/OL6791053W"
 ],
 "sources": [
 "Curated",
-"HathiTrust",
-"Open Library"
+"Open Library",
+"HathiTrust"
 ],
 "curated": true,
 "scholar": "Iravatham Mahadevan",
@@ -65060,14 +65060,14 @@
 "source_url": "http://ci.nii.ac.jp/ncid/BA39561815",
 "copies": [],
 "other_source_urls": [
-"https://catalog.hathitrust.org/Record/000605403",
-"https://openlibrary.org/works/OL344117W"
+"https://openlibrary.org/works/OL344117W",
+"https://catalog.hathitrust.org/Record/000605403"
 ],
 "sources": [
 "Curated",
 "OpenAlex",
-"HathiTrust",
-"Open Library"
+"Open Library",
+"HathiTrust"
 ],
 "curated": true,
 "scholar": "S. R. Balasubrahmanyam",
@@ -67505,6 +67505,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-29"
+},
+{
+"id": "TB-011062",
+"category": "ARC",
+"category_name": "Archaeology: General, Surveys & Museums",
+"category_name_ta": "தொல்லியல்: பொது, அகழ்வைப்பகங்கள்",
+"title": "Conservation evaluation of some natural forests in Sri Lanka",
+"title_ta": "",
+"title_en": "Conservation evaluation of some natural forests in Sri Lanka",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Michael John Beverley Green; E. R. N. Gunawardena",
+"authors_roman": "",
+"publisher": "Smithsonian Institution",
+"publisher_roman": "",
+"place": "",
+"year": "1993",
+"period": "1991–2010",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Sri lanka; Natural (archaeology); Natural forest; Geography; Agroforestry; Forestry; Environmental planning; Environmental science; Tanzania; Archaeology",
+"access": "open",
+"read_url": "https://www.biodiversitylibrary.org/item/119259",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://www.biodiversitylibrary.org/item/119259",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
 },
 {
 "id": "TB-003034",
@@ -121549,6 +121588,45 @@
 "added": "2026-10-30"
 },
 {
+"id": "TB-011063",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "Political change and agrarian tradition in South India, c. 1600-1801 : a case study",
+"title_ta": "",
+"title_en": "Political change and agrarian tradition in South India, c. 1600-1801 : a case study",
+"title_en_note": "",
+"alt_title": "",
+"authors": "T. K. Venkatasubramanian",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1986",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Agrarian society; Politics; Political science; Geography; History; Agriculture; Archaeology; Law",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://ci.nii.ac.jp/ncid/BA57355043",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
+},
+{
 "id": "TB-009328",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -127047,7 +127125,7 @@
 "title_en": "Studies in South Indian history and culture",
 "title_en_note": "",
 "alt_title": "",
-"authors": "Irā Nākacāmi",
+"authors": "R. Nagaswamy; V. R. Ramachandra Dikshitar",
 "authors_roman": "",
 "publisher": "V.R. Ramachandra Dikshitar Centenary Committee",
 "publisher_roman": "",
@@ -127060,15 +127138,18 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Religion; History",
+"subjects": "History",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL18341986W",
+"source_url": "http://ci.nii.ac.jp/ncid/BA40369815",
 "copies": [],
-"other_source_urls": [],
+"other_source_urls": [
+"https://openlibrary.org/works/OL18341986W"
+],
 "sources": [
+"OpenAlex",
 "Open Library"
 ],
 "curated": false,
@@ -134039,7 +134120,7 @@
 "read_url": "http://edoc.vifapol.de/opus/volltexte/2011/2561/",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&amp;doc_library=BVB01&amp;local_base=BVB01&amp;doc_number=016782317&amp;sequence=000001&amp;line_number=0001&amp;func_code=DB_RECORDS&amp;service_type=MEDIA",
+"source_url": "http://bvbr.bib-bvb.de:8991/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=016782317&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -135119,6 +135200,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-29"
+},
+{
+"id": "TB-011064",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "Other Landscapes: Colonialism and the Predicament of Authority in Nineteenth-Century South India",
+"title_ta": "",
+"title_en": "Other Landscapes: Colonialism and the Predicament of Authority in Nineteenth-Century South India",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Deborah Ruth Sutton",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "2009",
+"period": "1991–2010",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Colonialism; Settlement (finance); Geography; Human settlement; Population; Political science; History; Ethnology; Archaeology; Sociology",
+"access": "open",
+"read_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:norden:org:diva-4147",
+"download_url": "",
+"buy_url": "",
+"source_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:norden:org:diva-4147",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
 },
 {
 "id": "TB-010081",
@@ -137632,8 +137752,8 @@
 ],
 "other_source_urls": [
 "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=027614751&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
-"https://openlibrary.org/works/OL21087579W",
-"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201"
+"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201",
+"https://openlibrary.org/works/OL21087579W"
 ],
 "sources": [
 "Curated",
@@ -138207,6 +138327,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-29"
+},
+{
+"id": "TB-011065",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "Book of Abstracts on Ensuring Accountability in Disaster Risk Management and reconstruction",
+"title_ta": "",
+"title_en": "Book of Abstracts on Ensuring Accountability in Disaster Risk Management and reconstruction",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Siri T. Hettige; Dilanthi Amaratunga; Richard Haigh",
+"authors_roman": "",
+"publisher": "University of Huddersfield",
+"publisher_roman": "",
+"place": "",
+"year": "2015",
+"period": "2011–2026 (Recent)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Accountability; Plan (archaeology); Emergency management; Sri lanka; Risk management; Business; Psychological intervention; Political science; Public relations; Public administration",
+"access": "open",
+"read_url": "https://eprints.hud.ac.uk/id/eprint/28486/1/AmaratungaBookAbs.pdf",
+"download_url": "https://eprints.hud.ac.uk/id/eprint/28486/1/AmaratungaBookAbs.pdf",
+"buy_url": "",
+"source_url": "http://eprints.hud.ac.uk/id/eprint/28486/1/AmaratungaBookAbs.pdf",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
 },
 {
 "id": "TB-010272",
@@ -141939,6 +142098,45 @@
 "added": "2026-11-20"
 },
 {
+"id": "TB-011066",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "Sweat Mingled with the Soil: The Forgotten Agrarian History of Indian Tamil Muslims",
+"title_ta": "",
+"title_en": "Sweat Mingled with the Soil: The Forgotten Agrarian History of Indian Tamil Muslims",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Firthouse Syed Thameen",
+"authors_roman": "",
+"publisher": "European Organization for Nuclear Research",
+"publisher_roman": "",
+"place": "",
+"year": "2026",
+"period": "2011–2026 (Recent)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Agrarian society; History; Ancient history; Agrarian system; Indian history; Oral history; Ethnology; Mythology; Anthropology",
+"access": "open",
+"read_url": "https://doi.org/10.5281/zenodo.24664404",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://doi.org/10.5281/zenodo.24664404",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
+},
+{
 "id": "TB-010424",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -142100,6 +142298,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-11-05"
+},
+{
+"id": "TB-011067",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "மண்ணோடு கலந்த வியர்வை: தமிழக முஸ்லிம்களின் மறக்கப்பட்ட வேளாண் வரலாறு (Sweat Mingled with the Soil: The Forgotten Agrarian History of Tamil Muslims)",
+"title_ta": "மண்ணோடு கலந்த வியர்வை: தமிழக முஸ்லிம்களின் மறக்கப்பட்ட வேளாண் வரலாறு (Sweat Mingled with the Soil: The Forgotten Agrarian History of Tamil Muslims)",
+"title_en": "Maṇṇōṭu Kalanta Viyarvai: Tamiḻaka Muslimkaḷiṉ Maṟakkappaṭṭa Vēḷāṇ Varalāṟu (Sweat Mingled With The Soil: The Forgotten Agrarian History Of Tamil Muslims)",
+"title_en_note": "romanised from Tamil",
+"alt_title": "",
+"authors": "Firthouse Syed Thameen",
+"authors_roman": "",
+"publisher": "European Organization for Nuclear Research",
+"publisher_roman": "",
+"place": "",
+"year": "2026",
+"period": "2011–2026 (Recent)",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Agrarian society; History; Ancient history; Agrarian system; Ethnology; Oral history; Historiography; Geography; Anthropology",
+"access": "open",
+"read_url": "https://doi.org/10.5281/zenodo.24664046",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://doi.org/10.5281/zenodo.24664046",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-01"
 },
 {
 "id": "TB-010426",
@@ -154164,16 +154401,16 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Telugu; Government (linguistics); History; Library science; Classics; Media studies; Ridiculous; Political science; Descriptive research; Ancient history",
+"subjects": "Telugu; Government (linguistics); Library science; History; Geography; Computer science; Artificial intelligence; Linguistics; Philosophy",
 "access": "open",
 "read_url": "http://hdl.handle.net/2027/umn.31951d00194440i",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://tufs.repo.nii.ac.jp/records/28416",
+"source_url": "http://ci.nii.ac.jp/ncid/BA65717911",
 "copies": [],
 "other_source_urls": [
-"http://ci.nii.ac.jp/ncid/BA65717911",
-"http://hdl.handle.net/2027/umn.31951d00194440i"
+"http://hdl.handle.net/2027/umn.31951d00194440i",
+"https://tufs.repo.nii.ac.jp/records/28416"
 ],
 "sources": [
 "OpenAlex"
@@ -155394,12 +155631,12 @@
 "category": "PLM",
 "category_name": "Palm-leaf Manuscripts & Manuscriptology",
 "category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
-"title": "A descriptive catalogue of the Tamil manuscripts in the Government Oriental Manuscripts Library, Madras",
+"title": "A descriptive catalogue of Tamil manuscripts in the Government Oriental manuscripts library, Madras ...",
 "title_ta": "",
-"title_en": "A descriptive catalogue of the Tamil manuscripts in the Government Oriental Manuscripts Library, Madras",
+"title_en": "A descriptive catalogue of Tamil manuscripts in the Government Oriental manuscripts library, Madras ...",
 "title_en_note": "",
 "alt_title": "",
-"authors": "S. Kuppuswami Sastri; P. P. Subrahmanya Sastri",
+"authors": "India) Government Oriental Manuscripts Library (Tamil Nadu; P. P. Subrahmanya Sastri; S. Kuppuswami Sastri; M. Raṅgācārya",
 "authors_roman": "",
 "publisher": "",
 "publisher_roman": "",
@@ -155412,15 +155649,15 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Tamil; Government (linguistics); Library science; Geography; History; Ancient history; Art; Computer science; Literature; Linguistics",
+"subjects": "Tamil; Government (linguistics); History; Library science; Mode (computer interface); Ancient history; Political science; Media studies; Classics; Geography",
 "access": "open",
 "read_url": "http://hdl.handle.net/2027/njp.32101073750372",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BB05839270",
+"source_url": "http://hdl.handle.net/2027/njp.32101073750372",
 "copies": [],
 "other_source_urls": [
-"http://hdl.handle.net/2027/njp.32101073750372"
+"http://ci.nii.ac.jp/ncid/BB05839270"
 ],
 "sources": [
 "OpenAlex"
@@ -164796,34 +165033,34 @@
 "added": "2026-10-20"
 },
 {
-"id": "TB-001427",
+"id": "TB-004236",
 "category": "REF",
 "category_name": "Reference: Catalogues, Lists & Glossaries",
 "category_name_ta": "பட்டியல்கள், சொல்லகராதிகள்",
-"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_ta": "",
-"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_en_note": "",
 "alt_title": "",
-"authors": "V. Rangacharya",
+"authors": "Rangacharya, V",
 "authors_roman": "",
-"publisher": "Supt., Govt. Press; Asian Educational Services",
+"publisher": "Govt. Press",
 "publisher_roman": "",
-"place": "Madras; New Delhi",
+"place": "Supt.",
 "year": "1919",
 "period": "1900–1946 (Colonial, late)",
 "language": "English",
 "type": "Book",
-"series": "",
+"series": "v.1",
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Sources; History; Inscriptions",
+"subjects": "History; Archaeology; Geography; Period (music); Cartography; Feature (linguistics); Ancient history; Legibility; Visual arts; Line drawings",
 "access": "open-us",
 "read_url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626733",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL1771999W",
+"source_url": "https://catalog.hathitrust.org/Record/101683630",
 "copies": [
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626576",
@@ -164835,13 +165072,13 @@
 }
 ],
 "other_source_urls": [
-"https://catalog.hathitrust.org/Record/101683630",
-"https://tufs.repo.nii.ac.jp/records/29025"
+"https://tufs.repo.nii.ac.jp/records/29025",
+"https://openlibrary.org/works/OL1771999W"
 ],
 "sources": [
-"Open Library",
 "HathiTrust",
-"OpenAlex"
+"OpenAlex",
+"Open Library"
 ],
 "curated": false,
 "scholar": "V. Rangacharya",
