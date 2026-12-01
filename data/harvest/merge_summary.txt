@@ -5,10 +5,10 @@ gb.json: previous 0, this run 0, kept from before 0, total 0
 ht.json: previous 5195, this run 5195, kept from before 0, total 5195
 ia.json: previous 7907, this run 7505, kept from before 402, total 7907
 loc.json: previous 42, this run 42, kept from before 0, total 42
-nl.json: previous 311, this run 158, kept from before 153, total 311
-oa.json: previous 504, this run 320, kept from before 191, total 511
+nl.json: previous 311, this run 178, kept from before 133, total 311
+oa.json: previous 511, this run 511, kept from before 0, total 511
 ol.json: previous 2357, this run 1212, kept from before 1145, total 2357
 td.json: previous 2573, this run 2573, kept from before 0, total 2573
 wi.json: previous 64, this run 64, kept from before 0, total 64
-ws.json: previous 604, this run 597, kept from before 7, total 604
+ws.json: previous 604, this run 596, kept from before 8, total 604
 xs.json: previous 0, this run 0, kept from before 0, total 0
