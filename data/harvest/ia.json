@@ -101685,7 +101685,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/south-indian-inscriptions-vol-01",
 "download_url": "https://archive.org/download/south-indian-inscriptions-vol-01/South%20Indian%20Inscriptions%20Vol_01.pdf",
-"collection": "folkscanomy_miscellaneous; folkscanomy; fav-rakku; fav-tirumala_reddy",
+"collection": "folkscanomy_miscellaneous; folkscanomy; fav-tirumala_reddy; fav-rakku",
 "description": "South Indian Inscriptions Vol 01",
 "enriched": true
 },
@@ -110273,7 +110273,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/mpl.411.754.epi.7.211",
 "download_url": "https://archive.org/download/mpl.411.754.epi.7.211/mpl.411.754.epi.7.211.pdf",
-"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan; fav-hindutva",
 "description": "",
 "enriched": true
 },
@@ -123865,6 +123865,25 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "mhro-garbes-introduction-to-the-bhagavad-gita-richard-g",
+"title": "Garbes Introduction to the Bhagavad Gita Richard Garbe N B Utgikar English Bhagavad Gita Journal - The Indian Antiquary",
+"alt_title": "",
+"authors": "The Indian Antiquary",
+"publisher": "",
+"place": "",
+"year": "",
+"language": "",
+"subjects": "Hindu-Fund-Digitizations; eGangotri-Hindu-Fund; LCK-M",
+"url": "https://archive.org/details/mhro-garbes-introduction-to-the-bhagavad-gita-richard-g",
+"access": "open",
+"read_url": "https://archive.org/details/mhro-garbes-introduction-to-the-bhagavad-gita-richard-g",
+"download_url": "https://archive.org/download/mhro-garbes-introduction-to-the-bhagavad-gita-richard-g/Garbes%20Introduction%20to%20the%20Bhagavad%20Gita%20Richard%20Garbe%20N%20B%20Utgikar%20English%20Bhagavad%20Gita%20Journal%20-%20The%20Indian%20Antiquary.pdf",
+"collection": "opensource",
+"description": "'Garbes Introduction to the Bhagavad Gita Richard Garbe N B Utgikar English Bhagavad Gita Journal - The Indian Antiquary', Digitizations by Hindu Fund and eGangotri",
+"enriched": true
+},
+{
+"source": "Internet Archive",
 "source_id": "newindianantiquaryavolumeofindianandiranianstudiess.m.kartre_706_g",
 "title": "New Indian Antiquary A Volume Of Indian And Iranian Studies S. M. Kartre",
 "alt_title": "",
@@ -128875,7 +128894,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/mackenziecollec01wilsgoog",
 "download_url": "https://archive.org/download/mackenziecollec01wilsgoog/mackenziecollec01wilsgoog.pdf",
-"collection": "americana; fav-tirumala_reddy",
+"collection": "americana; fav-rakku; fav-tirumala_reddy",
 "description": "Book digitized by Google from the library of Harvard University and uploaded to the Internet Archive by user tpb.",
 "enriched": true
 },
@@ -141385,7 +141404,7 @@
 "access": "borrow",
 "read_url": "",
 "download_url": "",
-"collection": "trent_university; internetarchivebooks; inlibrary; printdisabled; fav-e_d_m_; fav-emsus; fav-ilamma; fav-mfadls; fav-nikhil_varma; fav-tirumala_reddy; universityofoklahoma-ol",
+"collection": "trent_university; internetarchivebooks; inlibrary; printdisabled; fav-tirumala_reddy; fav-e_d_m_; fav-ilamma; fav-nikhil_varma; fav-emsus; fav-mfadls; universityofoklahoma-ol",
 "description": "iii, 14 p. : 28 cm; \"Expanded version of the lecture by the author delivered on the 17th of June 1971 at the Department of Anthropology, University of Missouri, Columbia.\"; Bibliography: p. 14",
 "isbn": "091313497X",
 "enriched": true
