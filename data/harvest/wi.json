@@ -698,18 +698,18 @@
 },
 {
 "source": "Online text",
-"source_id": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"source_id": "https://www.whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/index.html",
 "title": "Epigraphia Indica Volume 31",
 "alt_title": "",
 "authors": "",
 "publisher": "",
 "place": "",
-"year": "1955",
+"year": "1951",
 "language": "",
 "subjects": "",
-"url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"url": "https://www.whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/index.html",
 "access": "open",
-"read_url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"read_url": "https://www.whatisindia.com/inscriptions/epigraphica_indica/vol29_1951-52/index.html",
 "download_url": "",
 "series": "Epigraphia Indica Volume 31"
 },
@@ -1086,5 +1086,22 @@
 "read_url": "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_5/index.html",
 "download_url": "",
 "series": "Volume 5"
+},
+{
+"source": "Online text",
+"source_id": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"title": "Epigraphia Indica Volume 31",
+"alt_title": "",
+"authors": "",
+"publisher": "",
+"place": "",
+"year": "1955",
+"language": "",
+"subjects": "",
+"url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"access": "open",
+"read_url": "https://whatisindia.com/inscriptions/epigraphica_indica/vol31_1955-56/index.html",
+"download_url": "",
+"series": "Epigraphia Indica Volume 31"
 }
 ]
