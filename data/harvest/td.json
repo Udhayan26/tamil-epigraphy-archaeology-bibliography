@@ -4405,19 +4405,6 @@
 },
 {
 "source": "TDL-details",
-"source_id": "tdl.11173-annual-report-on-indian-epigraphy-for-1992-93",
-"title": "நூல் - Annual report on Indian Epigraphy for 1992-93",
-"url": "",
-"authors": "",
-"publisher": "",
-"place": "",
-"year": "",
-"pages": "",
-"isbn": "",
-"tried": "2026-12-03"
-},
-{
-"source": "TDL-details",
 "source_id": "tdl.11178-annual-report-on-indian-epigraphy-for-1995-96",
 "title": "நூல் - Annual report on Indian Epigraphy for 1995-96",
 "url": "https://tamildigitallibrary.in/Marc-Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-11178-Annual%20report%20on%20Indian%20Epigraphy%20for%201995-96",
@@ -6383,6 +6370,19 @@
 "year": "",
 "pages": "",
 "isbn": ""
+},
+{
+"source": "TDL-details",
+"source_id": "tdl.11173-annual-report-on-indian-epigraphy-for-1992-93",
+"title": "நூல் - Annual report on Indian Epigraphy for 1992-93",
+"url": "",
+"authors": "",
+"publisher": "",
+"place": "",
+"year": "",
+"pages": "",
+"isbn": "",
+"tried": "2026-12-03"
 },
 {
 "source": "TDL-details",
