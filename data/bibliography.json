@@ -1,27 +1,27 @@
 {
 "generated": "2026-12-05",
-"count": 4690,
-"with_author": 3177,
-"with_publisher": 2905,
-"with_year": 3266,
-"open_access": 2849,
+"count": 4694,
+"with_author": 3180,
+"with_publisher": 2909,
+"with_year": 3271,
+"open_access": 2852,
 "with_download": 2385,
 "heritage_records": 4263,
 "with_buy": 0,
 "access": {
-"open": 2849,
-"catalogue": 1652,
+"open": 2852,
+"catalogue": 1653,
 "": 46,
 "open-us": 100,
 "borrow": 43
 },
 "sources": {
-"Internet Archive": 2327,
+"Internet Archive": 2329,
 "Noolaham": 194,
 "Open Library": 1233,
 "Curated": 206,
 "OpenAlex": 382,
-"HathiTrust": 1221,
+"HathiTrust": 1223,
 "Wikimedia Commons": 225,
 "Tamil Wikisource": 106,
 "Online text": 43,
@@ -32,17 +32,17 @@
 "EPG": {
 "en": "Epigraphy: Manuals, Palaeography & Studies",
 "ta": "கல்வெட்டியல்: கையேடுகள், எழுத்தியல், ஆய்வுகள்",
-"count": 138
+"count": 139
 },
 "ASI": {
 "en": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
 "ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
-"count": 570
+"count": 572
 },
 "TNS": {
 "en": "Inscription Corpora: Tamil Nadu State, District & Temple",
 "ta": "தமிழ்நாட்டுக் கல்வெட்டுத் தொகுதிகள்",
-"count": 315
+"count": 316
 },
 "CPP": {
 "en": "Copper Plates & Charters",
@@ -336,6 +336,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-20"
+},
+{
+"id": "TB-011078",
+"category": "EPG",
+"category_name": "Epigraphy: Manuals, Palaeography & Studies",
+"category_name_ta": "கல்வெட்டியல்: கையேடுகள், எழுத்தியல், ஆய்வுகள்",
+"title": "South India Inscription Vol V",
+"title_ta": "",
+"title_en": "South India Inscription Vol V",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Rao Bahadur H . krishna Sastri",
+"authors_roman": "",
+"publisher": "The Superintendent , Government Press",
+"publisher_roman": "",
+"place": "",
+"year": "1925",
+"period": "1900–1946 (Colonial, late)",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.5.1008",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://archive.org/details/mpl.411.7548.sou.5.1008",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-05"
 },
 {
 "id": "TB-001778",
@@ -6219,7 +6258,7 @@
 "alt_title": "",
 "authors": "Eugen Hultzsch",
 "authors_roman": "",
-"publisher": "Manager of Publications",
+"publisher": "Manager of Publications; Indological Book House",
 "publisher_roman": "",
 "place": "Delhi",
 "year": "1890",
@@ -6232,13 +6271,21 @@
 "notes": "South Indian Inscriptions - Volume-I (1890) -XXVIII (2001)",
 "subjects": "Indic Inscriptions",
 "access": "open",
-"read_url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZIdlZYy",
+"read_url": "https://archive.org/details/31761123499071",
 "download_url": "https://archive.org/download/south-indian-inscriptions/south%20indian%20inscriptions%20vol.1.pdf",
 "buy_url": "",
 "source_url": "https://openlibrary.org/works/OL9216196W",
 "copies": [
 {
+"read": "https://archive.org/details/31761123499071",
+"pdf": ""
+},
+{
 "read": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZIdlZYy",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/mpl.411.7548.gai.23.7430",
 "pdf": ""
 },
 {
@@ -6260,22 +6307,14 @@
 {
 "read": "https://archive.org/details/dli.csl.6853",
 "pdf": "https://archive.org/download/dli.csl.6853/6853.pdf"
-},
-{
-"read": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZIdlZYy",
-"pdf": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZIdlZYy/TVA_BOK_0009113_South_Indian_Inscriptions.pdf"
-},
-{
-"read": "https://archive.org/details/mpl.411.7548.gai.23.7430",
-"pdf": "https://archive.org/download/mpl.411.7548.gai.23.7430/mpl.411.7548.gai.23.7430.pdf"
 }
 ],
 "other_source_urls": [
 "https://openlibrary.org/works/OL45411989W",
 "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZIdlZYy",
+"https://archive.org/details/mpl.411.7548.gai.23.7430",
 "https://openlibrary.org/works/OL16560210W",
-"https://openlibrary.org/works/OL18731986W",
-"https://openlibrary.org/works/OL18772625W"
+"https://openlibrary.org/works/OL18731986W"
 ],
 "sources": [
 "Open Library",
@@ -6674,15 +6713,15 @@
 "pdf": ""
 },
 {
+"read": "https://archive.org/details/mpl.411.754.epi.35.8907-p4",
+"pdf": ""
+},
+{
 "read": "https://archive.org/details/bmshri.epigraphiaindica0000unse_e9c9",
 "pdf": ""
 },
 {
 "read": "https://archive.org/details/mpl.411.754.epi.39.8943",
-"pdf": ""
-},
-{
-"read": "https://archive.org/details/mpl.411.754.epi.35.8907-p4",
 "pdf": ""
 },
 {
@@ -6700,9 +6739,9 @@
 ],
 "other_source_urls": [
 "https://archive.org/details/mpl.411.7.54.epi.34.8928",
+"https://archive.org/details/mpl.411.754.epi.35.8907-p4",
 "https://archive.org/details/bmshri.epigraphiaindica0000unse_e9c9",
 "https://archive.org/details/mpl.411.754.epi.39.8943",
-"https://archive.org/details/mpl.411.754.epi.35.8907-p4",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_1_%281892%29.pdf"
 ],
 "sources": [
@@ -7081,10 +7120,10 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 3",
 "title_en_note": "",
-"alt_title": "Epigraphia Indica-Vol,XXXIII-Oct,1960-Part,VIII",
+"alt_title": "Epigraphia Indica Vol III",
 "authors": "E. Hultzsch",
 "authors_roman": "",
-"publisher": "The Manager Of Publications, Delhi",
+"publisher": "The Government Of India",
 "publisher_roman": "",
 "place": "",
 "year": "1895",
@@ -7097,25 +7136,25 @@
 "notes": "'Epigraphia Indica Vol 3'",
 "subjects": "Mahesha Pillai",
 "access": "open",
-"read_url": "https://archive.org/details/mpl.411.754.epi.33.8926",
+"read_url": "https://archive.org/details/mpl.411.754.epi.3.207",
 "download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_3.pdf",
 "buy_url": "",
-"source_url": "https://archive.org/details/mpl.411.754.epi.33.8926",
+"source_url": "https://archive.org/details/mpl.411.754.epi.3.207",
 "copies": [
-{
-"read": "https://archive.org/details/mpl.411.754.epi.33.8926",
-"pdf": ""
-},
-{
-"read": "https://archive.org/details/mpl.411.754.epi.34.8930",
-"pdf": ""
-},
 {
 "read": "https://archive.org/details/mpl.411.754.epi.3.207",
 "pdf": ""
 },
 {
 "read": "https://archive.org/details/mpl.411.754.epi.3.220",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/mpl.411.754.epi.33.8926",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/mpl.411.754.epi.34.8930",
 "pdf": ""
 },
 {
@@ -7136,9 +7175,9 @@
 }
 ],
 "other_source_urls": [
-"https://archive.org/details/mpl.411.754.epi.34.8930",
-"https://archive.org/details/mpl.411.754.epi.3.207",
 "https://archive.org/details/mpl.411.754.epi.3.220",
+"https://archive.org/details/mpl.411.754.epi.33.8926",
+"https://archive.org/details/mpl.411.754.epi.34.8930",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_3.pdf",
 "https://catalog.hathitrust.org/Record/000530277"
 ],
@@ -8188,10 +8227,10 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 7",
 "title_en_note": "",
-"alt_title": "Epigraphia indica (volume 7 & 8)",
+"alt_title": "Epigraphia Indica Vol VII 1902-1903",
 "authors": "E. Hultzsch",
 "authors_roman": "",
-"publisher": "The director general archaeological survey of india",
+"publisher": "The Government Of India",
 "publisher_roman": "",
 "place": "",
 "year": "1903",
@@ -8204,21 +8243,21 @@
 "notes": "'Epigraphia Indica Vol 7'",
 "subjects": "Devi Bali",
 "access": "open",
-"read_url": "https://archive.org/details/bmshri.epigraphiaindica0000prof_t2d7",
+"read_url": "https://archive.org/details/mpl.411.754.epi.7.211",
 "download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_7.pdf",
 "buy_url": "",
-"source_url": "https://archive.org/details/bmshri.epigraphiaindica0000prof_t2d7",
+"source_url": "https://archive.org/details/mpl.411.754.epi.7.211",
 "copies": [
-{
-"read": "https://archive.org/details/bmshri.epigraphiaindica0000prof_t2d7",
-"pdf": ""
-},
 {
 "read": "https://archive.org/details/mpl.411.754.epi.7.211",
 "pdf": ""
 },
 {
 "read": "https://archive.org/details/mpl.411.754.epi.7.224",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/bmshri.epigraphiaindica0000prof_t2d7",
 "pdf": ""
 },
 {
@@ -8243,8 +8282,8 @@
 }
 ],
 "other_source_urls": [
-"https://archive.org/details/mpl.411.754.epi.7.211",
 "https://archive.org/details/mpl.411.754.epi.7.224",
+"https://archive.org/details/bmshri.epigraphiaindica0000prof_t2d7",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_7.pdf",
 "https://catalog.hathitrust.org/Record/000530277",
 "https://catalog.hathitrust.org/Record/006782992"
@@ -17343,6 +17382,84 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011079",
+"category": "ASI",
+"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
+"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
+"title": "Epigraphia Indica — Articles index:v.1/34 1888/1962",
+"title_ta": "",
+"title_en": "Epigraphia Indica — Articles index:v.1/34 1888/1962",
+"title_en_note": "",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "Manager of Publications [etc",
+"publisher_roman": "",
+"place": "",
+"year": "1962",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "Articles index:v.1/34 1888/1962",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://catalog.hathitrust.org/Record/000530277",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"HathiTrust"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-05"
+},
+{
+"id": "TB-011080",
+"category": "ASI",
+"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
+"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
+"title": "Epigraphia Indica — Index v.1-34 1888-1962",
+"title_ta": "",
+"title_en": "Epigraphia Indica — Index v.1-34 1888-1962",
+"title_en_note": "",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "Manager of Publications [etc",
+"publisher_roman": "",
+"place": "",
+"year": "1962",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "Index v.1-34 1888-1962",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://catalog.hathitrust.org/Record/000530277",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"HathiTrust"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-05"
+},
+{
 "id": "TB-002129",
 "category": "ASI",
 "category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
@@ -22637,27 +22754,35 @@
 "title_ta": "",
 "title_en": "South Indian Inscriptions, Vol. 18",
 "title_en_note": "",
-"alt_title": "South Indian inscriptions — v.18",
+"alt_title": "South Indian Inscriptions Vol. XVIII",
 "authors": "",
 "authors_roman": "",
-"publisher": "Printed by the Superintendent, Govt. Press",
+"publisher": "The Director General , Archaeological Survey Of India , New Delhi",
 "publisher_roman": "",
 "place": "",
 "year": "1975",
 "period": "1947–1990 (Post-independence)",
 "language": "English",
 "type": "Book",
-"series": "v.18",
+"series": "",
 "isbn": "",
 "pages": "",
 "notes": "South Indian Inscriptions Vol. XVIII (Bombay-Karnataka Inscriptions Vol. III)",
 "subjects": "inscriptions; kannada; epigraphy; karnataka",
 "access": "open",
-"read_url": "https://archive.org/details/SouthIndianInscriptionsVol.XVIIIBombayKarnatakaInscriptionsVol.III",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.18.7273",
 "download_url": "https://archive.org/download/SouthIndianInscriptionsVol.XVIIIBombayKarnatakaInscriptionsVol.III/South%20Indian%20Inscriptions%20Vol.%20XVIII%20%28Bombay-Karnataka%20Inscriptions%20Vol.%20III%29.pdf",
 "buy_url": "",
-"source_url": "https://catalog.hathitrust.org/Record/001266269",
+"source_url": "https://archive.org/details/mpl.411.7548.sou.18.7273",
 "copies": [
+{
+"read": "https://archive.org/details/mpl.411.7548.sou.18.7273",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/SouthIndianInscriptionsVol.XVIIIBombayKarnatakaInscriptionsVol.III",
+"pdf": "https://archive.org/download/SouthIndianInscriptionsVol.XVIIIBombayKarnatakaInscriptionsVol.III/South%20Indian%20Inscriptions%20Vol.%20XVIII%20%28Bombay-Karnataka%20Inscriptions%20Vol.%20III%29.pdf"
+},
 {
 "read": "https://archive.org/details/mpl.411.7548.sou.18.7273",
 "pdf": "https://archive.org/download/mpl.411.7548.sou.18.7273/mpl.411.7548.sou.18.7273.pdf"
@@ -22672,14 +22797,14 @@
 }
 ],
 "other_source_urls": [
+"https://catalog.hathitrust.org/Record/001266269",
 "https://archive.org/details/SouthIndianInscriptionsVol.XVIIIBombayKarnatakaInscriptionsVol.III",
-"https://archive.org/details/mpl.411.7548.sou.18.7273",
 "https://archive.org/details/south-indian-inscriptions-vol-18",
 "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_18/index.html"
 ],
 "sources": [
-"HathiTrust",
 "Internet Archive",
+"HathiTrust",
 "Online text"
 ],
 "curated": false,
@@ -23790,6 +23915,64 @@
 "other_source_urls": [],
 "sources": [
 "Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-20"
+},
+{
+"id": "TB-000441",
+"category": "ASI",
+"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
+"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
+"title": "South Indian Inscriptions, Vol. 22, Part 1",
+"title_ta": "",
+"title_en": "South Indian Inscriptions, Vol. 22, Part 1",
+"title_en_note": "",
+"alt_title": "South Indian Inscriptions Vol XXII Part -I",
+"authors": "Shri G . V . Srinivasa Rao",
+"authors_roman": "",
+"publisher": "The Director General , Archaeological Survey Of India, New Delhi",
+"publisher_roman": "",
+"place": "",
+"year": "1983",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "South Indian Inscriptions Vol 22 Part 1",
+"subjects": "South-Indian; Inscriptions; Epigraphy; inscription",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.22.8969",
+"download_url": "https://archive.org/download/mpl.411.7548.sou.22.8969/mpl.411.7548.sou.22.8969.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/mpl.411.7548.sou.22.8969",
+"copies": [
+{
+"read": "https://archive.org/details/mpl.411.7548.sou.22.8969",
+"pdf": ""
+},
+{
+"read": "https://archive.org/details/south-indian-inscriptions-vol-22-part-1",
+"pdf": "https://archive.org/download/south-indian-inscriptions-vol-22-part-1/South%20Indian%20Inscriptions%20Vol_22%20Part%20-%201.pdf"
+},
+{
+"read": "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_22/part_1/index.html",
+"pdf": ""
+}
+],
+"other_source_urls": [
+"https://catalog.hathitrust.org/Record/001266269",
+"https://archive.org/details/south-indian-inscriptions-vol-22-part-1",
+"https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_22/part_1/index.html"
+],
+"sources": [
+"Internet Archive",
+"HathiTrust",
+"Online text"
 ],
 "curated": false,
 "scholar": "",
@@ -30507,55 +30690,6 @@
 "added": "2026-10-20"
 },
 {
-"id": "TB-000441",
-"category": "ASI",
-"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
-"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
-"title": "South Indian Inscriptions, Vol. 22, Part 1",
-"title_ta": "",
-"title_en": "South Indian Inscriptions, Vol. 22, Part 1",
-"title_en_note": "",
-"alt_title": "South Indian inscriptions — v.22:pt.1",
-"authors": "",
-"authors_roman": "",
-"publisher": "Printed by the Superintendent, Govt. Press",
-"publisher_roman": "",
-"place": "",
-"year": "",
-"period": "Undated",
-"language": "English",
-"type": "Book",
-"series": "v.22:pt.1",
-"isbn": "",
-"pages": "",
-"notes": "South Indian Inscriptions Vol 22 Part 1",
-"subjects": "South-Indian; Inscriptions; Epigraphy; inscription",
-"access": "open",
-"read_url": "https://archive.org/details/south-indian-inscriptions-vol-22-part-1",
-"download_url": "https://archive.org/download/south-indian-inscriptions-vol-22-part-1/South%20Indian%20Inscriptions%20Vol_22%20Part%20-%201.pdf",
-"buy_url": "",
-"source_url": "https://catalog.hathitrust.org/Record/001266269",
-"copies": [
-{
-"read": "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_22/part_1/index.html",
-"pdf": ""
-}
-],
-"other_source_urls": [
-"https://archive.org/details/south-indian-inscriptions-vol-22-part-1",
-"https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_22/part_1/index.html"
-],
-"sources": [
-"HathiTrust",
-"Internet Archive",
-"Online text"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-20"
-},
-{
 "id": "TB-005170",
 "category": "ASI",
 "category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
@@ -31744,8 +31878,8 @@
 "alt_title": "",
 "authors": "Muller,edward",
 "authors_roman": "",
-"publisher": "[[:பகுப்பு:Trubner & Co.",
-"publisher_roman": "[[:Pakuppu:Trubner & Co.",
+"publisher": "[[:பகுப்பு:Asian Educational Services",
+"publisher_roman": "[[:Pakuppu:Asian Educational Services",
 "place": "London; New Delhi",
 "year": "1838",
 "period": "1800–1899 (Colonial, early)",
@@ -31753,7 +31887,7 @@
 "type": "Book",
 "series": "",
 "isbn": "",
-"pages": "218",
+"pages": "219",
 "notes": "",
 "subjects": "Banasthali",
 "access": "open",
@@ -31767,18 +31901,18 @@
 "pdf": "https://archive.org/download/in.ernet.dli.2015.142654/2015.142654.Ancient-Inscriptions-In-Ceylon.pdf"
 },
 {
-"read": "https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
-"pdf": "http://noolaham.net/project/810/80975/80975.pdf"
-},
-{
 "read": "https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
 "pdf": "http://noolaham.net/project/49/4812/4812.pdf"
+},
+{
+"read": "https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
+"pdf": "http://noolaham.net/project/810/80975/80975.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/in.ernet.dli.2015.142654",
-"https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
 "https://noolaham.org/wiki/index.php/Ancient_Inscriptions_in_Ceylon",
+"https://noolaham.org/wiki/index.php/Ancient_inscriptions_in_Ceylon",
 "https://openlibrary.org/works/OL63236W"
 ],
 "sources": [
@@ -32121,6 +32255,45 @@
 ],
 "curated": false,
 "scholar": "James Burgess",
+"from_list": false,
+"added": "2026-10-20"
+},
+{
+"id": "TB-000391",
+"category": "TNS",
+"category_name": "Inscription Corpora: Tamil Nadu State, District & Temple",
+"category_name_ta": "தமிழ்நாட்டுக் கல்வெட்டுத் தொகுதிகள்",
+"title": "South-India inscriptions . Vol II Part III.",
+"title_ta": "",
+"title_en": "South-India inscriptions . Vol II Part III.",
+"title_en_note": "",
+"alt_title": "",
+"authors": "E . Hultzsch",
+"authors_roman": "",
+"publisher": "The Superintendent , Government Press",
+"publisher_roman": "",
+"place": "",
+"year": "1895",
+"period": "1800–1899 (Colonial, early)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.2.178",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://archive.org/details/mpl.411.7548.sou.2.178",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
 "from_list": false,
 "added": "2026-10-20"
 },
@@ -38624,8 +38797,8 @@
 "other_source_urls": [
 "https://archive.org/details/tdl.10761-nuul-tnycaavuur-vttttk-klvettttukll-tokuti-1",
 "https://openlibrary.org/works/OL18670247W",
-"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL",
-"https://catalog.hathitrust.org/Record/005676050"
+"https://catalog.hathitrust.org/Record/005676050",
+"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL"
 ],
 "sources": [
 "Curated",
@@ -64171,7 +64344,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Antiquities; Architecture; Hindu Temples; Temples, Hindu",
+"subjects": "Antiquities; Architecture; Temples, Hindu; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -65354,7 +65527,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Antiquities; Temples; Buildings, structures; Temples, Hindu; Hindu Temples",
+"subjects": "Antiquities; Temples; Buildings, structures; Temples, Hindu; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -79177,7 +79350,7 @@
 "alt_title": "",
 "authors": "C. SIVARAMAMURTI",
 "authors_roman": "",
-"publisher": "Dept. of Archaeoloy, India; Director General, Archaeological Survey of India; Director General of Archaeology in India",
+"publisher": "Director General, Archaeological Survey of India; Director General of Archaeology in India; Dept. of Archaeoloy, India",
 "publisher_roman": "",
 "place": "New Delhi",
 "year": "1960",
@@ -79276,15 +79449,15 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Cave temples; Temples, Hindu; Sculpture, Hindu; Hindu Temples; Hindu Sculpture",
+"subjects": "Cave temples; Hindu temples; Hindu Sculpture",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL341826W",
+"source_url": "https://openlibrary.org/works/OL33271343W",
 "copies": [],
 "other_source_urls": [
-"https://openlibrary.org/works/OL33271343W"
+"https://openlibrary.org/works/OL341826W"
 ],
 "sources": [
 "Open Library"
@@ -79395,7 +79568,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Chola (Indic people); Temples, Hindu; Hindu Temples; Hindu sculpture",
+"subjects": "Chola (Indic people); Temples, Hindu; Hindu Sculpture; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -79707,9 +79880,9 @@
 "alt_title": "",
 "authors": "S. R. Balasubrahmanyam",
 "authors_roman": "",
-"publisher": "New Asia Pub. House; Asia Publishing House; Asia Pub. House",
+"publisher": "Asia Pub. House; Asia Publishing House; New Asia Pub. House",
 "publisher_roman": "",
-"place": "Bombay; New York",
+"place": "New York; Bombay",
 "year": "1966",
 "period": "1947–1990 (Post-independence)",
 "language": "English",
@@ -79718,7 +79891,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Chola (Indic people); Temples, Hindu; Hindu Temples",
+"subjects": "Chola (Indic people); Temples, Hindu; Hindu temples",
 "access": "open",
 "read_url": "https://archive.org/details/dli.ernet.528786",
 "download_url": "",
@@ -79805,7 +79978,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu sculpture; Chola (Indic people)",
+"subjects": "Chola (Indic people); Hindu Sculpture",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -80684,7 +80857,7 @@
 "alt_title": "",
 "authors": "S. R. Balasubrahmanyam",
 "authors_roman": "",
-"publisher": "Oriental Press; Thomson Press (India), Publication Division",
+"publisher": "Thomson Press (India), Publication Division; Oriental Press",
 "publisher_roman": "",
 "place": "Faridabad; Amsterdam",
 "year": "1975",
@@ -80695,7 +80868,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Temples, Hindu; Temples; Architecture, Chola; Chola Architecture; Hindu Temples",
+"subjects": "Temples, Hindu; Temples; Architecture, Chola; Chola Architecture; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -80882,7 +81055,7 @@
 "alt_title": "",
 "authors": "K. R. Srinivasan",
 "authors_roman": "",
-"publisher": "Abhinav; Abhinav Publications",
+"publisher": "Abhinav Publications; Abhinav",
 "publisher_roman": "",
 "place": "New Delhi",
 "year": "1975",
@@ -80893,7 +81066,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Indic Sculpture; Mahābalipūr, India; Mahābalipūr, India. Temple; Pallava Architecture; Pallava Sculpture; Temples",
+"subjects": "Indic Sculpture; Mahābalipūr, India; Mahābalipūr, India. Temple; Pallava Architecture; Pallava Sculpture; Temples; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -84051,7 +84224,7 @@
 "isbn": "8170392187",
 "pages": "",
 "notes": "",
-"subjects": "Cave temples; Hindu temples; Rock Temples; Hindu sculpture",
+"subjects": "Cave temples; Hindu temples; Rock Temples; Hindu Sculpture",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -84547,7 +84720,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "History; Asian / Middle Eastern history; Religion & Beliefs; India",
+"subjects": "History; Asian / Middle Eastern history; India; Religion & beliefs",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -106511,7 +106684,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Architecture, Islamic; Architecture; Islamic Architecture; Islamic architecture",
+"subjects": "Architecture, Islamic; Architecture; Islamic architecture",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -106933,7 +107106,7 @@
 "authors_roman": "",
 "publisher": "The law printing house mount road",
 "publisher_roman": "",
-"place": "New York; Madras",
+"place": "Madras; Varanasi",
 "year": "1916",
 "period": "1900–1946 (Colonial, late)",
 "language": "English",
@@ -106942,7 +107115,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Art, Hindu; Hindu Art; Hindu Mythology; Hindu Sculptures; Idols and images; Mythology, Hindu; Sculptures, Hindu",
+"subjects": "Art, Hindu; Hindu Mythology; Hindu Sculptures; Idols and images; Mythology, Hindu; Sculptures, Hindu; Hindu art",
 "access": "open",
 "read_url": "https://archive.org/details/bmshri.elementsofhindui0000tgop_v2_p2",
 "download_url": "",
@@ -109775,7 +109948,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Pilgrims and pilgrimages; Temples, Hindu; Śucīndram Temple (Suchindram, India); Hindu temples",
+"subjects": "Pilgrims and pilgrimages; Temples, Hindu; Śucīndram Temple (Suchindram, India); Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -113866,7 +114039,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Carnatic; Hindu Temples; Temples; Temples, Hindu; Hindu temples",
+"subjects": "Carnatic; Temples; Temples, Hindu; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -114347,7 +114520,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Temples, Hindu; Hinduismus; Tempel",
+"subjects": "Temples, Hindu; Hinduismus; Tempel; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -114850,7 +115023,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Temples, Hindu",
+"subjects": "Temples, Hindu; Hindu temples",
 "access": "open",
 "read_url": "https://archive.org/details/bwb_P9-BET-635",
 "download_url": "",
@@ -115092,7 +115265,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Chronology; History; Civilization, Medieval; Medieval Civilization",
+"subjects": "Chronology; History; Medieval Civilization; Civilization, medieval",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -116134,7 +116307,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Srī Varadarājaswāmi Temple",
+"subjects": "Srī Varadarājaswāmi Temple; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -116142,8 +116315,8 @@
 "source_url": "https://openlibrary.org/works/OL6896509W",
 "copies": [],
 "other_source_urls": [
-"https://openlibrary.org/works/OL6896510W",
-"https://openlibrary.org/works/OL12878838W"
+"https://openlibrary.org/works/OL12878838W",
+"https://openlibrary.org/works/OL6896510W"
 ],
 "sources": [
 "Open Library"
@@ -116608,7 +116781,7 @@
 "authors_roman": "",
 "publisher": "Gujarat State Committee for the Celebration of 2500th Anniversary of Bhagwan Mahavira Nirwan; exclusive distributors, Motilal Banarsidass",
 "publisher_roman": "",
-"place": "Gandhinagar; Delhi",
+"place": "Delhi; Gandhinagar",
 "year": "1976",
 "period": "1947–1990 (Post-independence)",
 "language": "English",
@@ -116617,7 +116790,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Temples; Temples, Jaina; Jaina Temples",
+"subjects": "Temples; Temples, Jaina; Jaina temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -117138,7 +117311,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Architecture; Palitana; Temples, Jaina; Jaina Temples",
+"subjects": "Architecture; Palitana; Temples, Jaina; Jaina temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -117501,7 +117674,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Addresses, essays, lectures; Hindu Temples; Hindu temples",
+"subjects": "Addresses, essays, lectures; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -117744,7 +117917,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Art, Hindu; Art, Indic; Hindu Art; History; Indic Art",
+"subjects": "Art, Hindu; Art, Indic; History; Indic Art; Hindu art",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -119849,7 +120022,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Art, Vaishnava; History; Vaishnava Art; Vaishnavism; Vishnu (Hindu deity); Art, indic; Art",
+"subjects": "Art, Vaishnava; History; Vaishnava Art; Vaishnavism; Vishnu (Hindu deity); Art; Art, Indic",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -126280,7 +126453,7 @@
 "isbn": "8120601459; 9788120601451",
 "pages": "",
 "notes": "",
-"subjects": "Asian / Middle Eastern history; History; History: World; ASIA; India; Customs & Traditions; General; Asia - India & South Asia; Tamil (Indic people)",
+"subjects": "Asian / Middle Eastern history; History; History: World; India; Customs & Traditions; General; Asia - India & South Asia; Tamil (Indic people); Asia",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -127935,7 +128108,7 @@
 "authors_roman": "",
 "publisher": "Blackwell Publishers",
 "publisher_roman": "",
-"place": "Oxford [England]; Malden, Mass",
+"place": "Malden, Mass; Oxford [England]",
 "year": "1998",
 "period": "1991–2010",
 "language": "English",
@@ -130356,7 +130529,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Hindu Temples; Temples, Hindu; Hindu gods in art; Worship (Hinduism); Hindu temples; Pictorial works; Hindu sculpture",
+"subjects": "Temples, Hindu; Hindu gods in art; Worship (Hinduism); Hindu temples; Pictorial works; Hindu Sculpture",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -133804,7 +133977,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Civilization; Hindu Sculpture; Hindu Temples; Indic influences; Southeast Asia",
+"subjects": "Civilization; Hindu Sculpture; Indic influences; Southeast Asia; Hindu temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -135206,7 +135379,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Social conditions; Tamil (Indic people); History; Tamil (indic people); India, history; Wirtschaft; Gesellschaft",
+"subjects": "Social conditions; Tamil (Indic people); History; India, history; Wirtschaft; Gesellschaft",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -138009,8 +138182,8 @@
 ],
 "other_source_urls": [
 "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=027614751&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
-"https://openlibrary.org/works/OL21087579W",
-"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201"
+"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201",
+"https://openlibrary.org/works/OL21087579W"
 ],
 "sources": [
 "Curated",
@@ -149351,25 +149524,13 @@
 "subjects": "",
 "access": "open",
 "read_url": "https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t3hx1xb4j",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf",
+"download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/100771718",
-"copies": [
-{
-"read": "https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t3hx1xb4j",
-"pdf": ""
-},
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AOn_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf"
-}
-],
-"other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AOn_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf"
-],
+"copies": [],
+"other_source_urls": [],
 "sources": [
-"HathiTrust",
-"Wikimedia Commons"
+"HathiTrust"
 ],
 "curated": false,
 "scholar": "",
@@ -150086,15 +150247,23 @@
 "pages": "",
 "notes": "",
 "subjects": "",
-"access": "catalogue",
-"read_url": "",
-"download_url": "",
+"access": "open",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AOn_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/100722536",
-"copies": [],
-"other_source_urls": [],
+"copies": [
+{
+"read": "",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/On_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf"
+}
+],
+"other_source_urls": [
+"https://commons.wikimedia.org/wiki/File%3AOn_the_ancient_coins_and_measures_of_Ceylon_-_with_a_discussion_of_the_Ceylon_date_of_the_Buddha%27s_death_%28IA_onancientcoinsme00davirich%29.pdf"
+],
 "sources": [
-"HathiTrust"
+"HathiTrust",
+"Wikimedia Commons"
 ],
 "curated": false,
 "scholar": "",
@@ -157795,6 +157964,47 @@
 "added": "2026-10-28"
 },
 {
+"id": "TB-003961",
+"category": "PLM",
+"category_name": "Palm-leaf Manuscripts & Manuscriptology",
+"category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
+"title": "Mackenzie manuscripts",
+"title_ta": "",
+"title_en": "Mackenzie manuscripts",
+"title_en_note": "",
+"alt_title": "",
+"authors": "T. V. Mahalingam",
+"authors_roman": "",
+"publisher": "University of Madras",
+"publisher_roman": "",
+"place": "Chennai; [Madras]",
+"year": "1972",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Madras (India). -- Government Oriental Manuscripts Library; South India -- History -- Sources; Manuscripts, Indic -- Abstracts",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://openlibrary.org/works/OL23222919W",
+"copies": [],
+"other_source_urls": [
+"https://openlibrary.org/works/OL20740011M"
+],
+"sources": [
+"Open Library"
+],
+"curated": false,
+"scholar": "T. V. Mahalingam",
+"from_list": false,
+"added": "2026-10-20"
+},
+{
 "id": "TB-005853",
 "category": "PLM",
 "category_name": "Palm-leaf Manuscripts & Manuscriptology",
@@ -159306,47 +159516,6 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-28"
-},
-{
-"id": "TB-003961",
-"category": "PLM",
-"category_name": "Palm-leaf Manuscripts & Manuscriptology",
-"category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
-"title": "Mackenzie manuscripts",
-"title_ta": "",
-"title_en": "Mackenzie manuscripts",
-"title_en_note": "",
-"alt_title": "",
-"authors": "T. V. Mahalingam",
-"authors_roman": "",
-"publisher": "University of Madras",
-"publisher_roman": "",
-"place": "Chennai",
-"year": "2011",
-"period": "2011–2026 (Recent)",
-"language": "English",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "",
-"notes": "",
-"subjects": "Madras (India). -- Government Oriental Manuscripts Library; South India -- History -- Sources; Manuscripts, Indic -- Abstracts",
-"access": "catalogue",
-"read_url": "",
-"download_url": "",
-"buy_url": "",
-"source_url": "https://openlibrary.org/works/OL23222919W",
-"copies": [],
-"other_source_urls": [
-"https://openlibrary.org/works/OL20740011M"
-],
-"sources": [
-"Open Library"
-],
-"curated": false,
-"scholar": "T. V. Mahalingam",
-"from_list": false,
-"added": "2026-10-20"
 },
 {
 "id": "TB-005886",
@@ -163846,7 +164015,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Cave temples; Hindu sculpture",
+"subjects": "Cave temples; Hindu Sculpture",
 "access": "open",
 "read_url": "https://archive.org/details/rocktempleselep00burggoog",
 "download_url": "",
@@ -163934,7 +164103,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Temples, Buddhist; Inscriptions; Caves; Art, Buddhist; Cave temples; Buddhist Temples; Buddhist Art",
+"subjects": "Temples, Buddhist; Inscriptions; Caves; Art, Buddhist; Cave temples; Buddhist art; Buddhist temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -163962,9 +164131,9 @@
 "alt_title": "",
 "authors": "James Burgess",
 "authors_roman": "",
-"publisher": "Indological Book House; Trübner & Co.; Archaeological Survey of India",
+"publisher": "Indological Book House; Archaeological Survey of India; Trübner & Co.",
 "publisher_roman": "",
-"place": "Varanasi; London",
+"place": "London; Varanasi",
 "year": "1883",
 "period": "1800–1899 (Colonial, early)",
 "language": "English",
@@ -163973,7 +164142,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Pali Inscriptions; Caves; Prakrit Inscriptions; Temples; Sanskrit Inscriptions; Buddhist Cave temples",
+"subjects": "Pali Inscriptions; Caves; Prakrit Inscriptions; Temples; Sanskrit Inscriptions; Buddhist cave temples",
 "access": "open",
 "read_url": "https://archive.org/details/reportoneluraca00bhgoog",
 "download_url": "",
@@ -164006,7 +164175,7 @@
 "authors_roman": "",
 "publisher": "Reprinted by the Archaeological Dept., H.E.H. the Nzam's Government; Deccan] Reprinted by the Archaeological dept., H. E. H. the nizam's government",
 "publisher_roman": "",
-"place": "Hyderabad-Deccan; [Hyderabad",
+"place": "[Hyderabad; Hyderabad-Deccan",
 "year": "1926",
 "period": "1900–1946 (Colonial, late)",
 "language": "English",
@@ -164015,7 +164184,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Temples, Buddhist; Cave temples; Temples; Buddhist Temples; Hyderabad (India : State); Hyderabad (India : State). Archaeological Dept; Buddhist temples",
+"subjects": "Temples, Buddhist; Cave temples; Temples; Hyderabad (India : State); Hyderabad (India : State). Archaeological Dept; Buddhist temples",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",

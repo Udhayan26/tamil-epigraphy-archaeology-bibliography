@@ -101596,6 +101596,26 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "mpl.411.7548.sou.22.8969",
+"title": "South Indian Inscriptions Vol XXII Part -I",
+"alt_title": "",
+"authors": "Shri G . V . Srinivasa Rao",
+"publisher": "The Director General , Archaeological Survey Of India, New Delhi",
+"place": "",
+"year": "1983",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.7548.sou.22.8969",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.22.8969",
+"download_url": "https://archive.org/download/mpl.411.7548.sou.22.8969/mpl.411.7548.sou.22.8969.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
+"enriched": true,
+"imagecount": "276"
+},
+{
+"source": "Internet Archive",
 "source_id": "mpl.411.7548.sou.3.1171",
 "title": "South Indian Inscriptions Vol III",
 "alt_title": "",
@@ -127243,8 +127263,7 @@
 "download_url": "https://archive.org/download/mpl.411.75487.epi.17.8696/mpl.411.75487.epi.17.8696.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "322"
+"enriched": true
 },
 {
 "source": "Internet Archive",
