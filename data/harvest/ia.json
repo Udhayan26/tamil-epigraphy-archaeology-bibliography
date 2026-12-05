@@ -101573,8 +101573,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.gai.23.7430/mpl.411.7548.gai.23.7430.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "516"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -101593,8 +101592,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.sou.18.7273/mpl.411.7548.sou.18.7273.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "638"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -103855,8 +103853,7 @@
 "download_url": "https://archive.org/download/mpl.411.75482.mad.2211/mpl.411.75482.mad.2211.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "628"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -107502,7 +107499,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.48794",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.48794/2015.48794.Epigraphia-Indica--Vol-9.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-dhiraj_kr_nirbhay; fav-nachiket_hegde; fav-rahulsharma4931; fav-sreemata; fav-yashwant_singh678",
+"collection": "digitallibraryindia; JaiGyan; fav-nachiket_hegde; fav-yashwant_singh678; fav-thepoetharri; fav-rahulsharma4931; fav-dhiraj_kr_nirbhay; fav-sreemata",
 "description": "Book Source: Digital Library of India Item 2015.48794 dc.contributor.author: Hultzsch, E., Ed. dc.contributor.author: Konow, Sten, Ed. dc.date.accessioned: 2015-06-26T13:31:15Z dc.date.available: 2015-06-26T13:31:15Z dc.date.digitalpublicationdate: 2006-10-14 dc.date.citation: 1907 dc.identifier.barcode: 4990010206032 dc.identifier.origpath: /data3/upload/0060/184 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/48794 dc.description.scanningcentre: C-DAK, Kolkata dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 514 dc.format.mimetype:",
 "enriched": true
 },
@@ -109214,8 +109211,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.epi.1.2922/mpl.411.754.epi.1.2922.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "56"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -127229,6 +127225,26 @@
 "collection": "IndiaHistory; JaiGyan",
 "description": "",
 "enriched": true
+},
+{
+"source": "Internet Archive",
+"source_id": "mpl.411.75487.epi.17.8696",
+"title": "Epigraphia Carnatica Vol . XVII",
+"alt_title": "",
+"authors": "Dr. M . Seshadri",
+"publisher": "The Superintendent , Government Text Book Press",
+"place": "",
+"year": "1965",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.75487.epi.17.8696",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.75487.epi.17.8696",
+"download_url": "https://archive.org/download/mpl.411.75487.epi.17.8696/mpl.411.75487.epi.17.8696.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
+"enriched": true,
+"imagecount": "322"
 },
 {
 "source": "Internet Archive",

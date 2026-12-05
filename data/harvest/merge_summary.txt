@@ -3,12 +3,12 @@ cm.json: previous 272, this run 265, kept from before 7, total 272
 doab.json: previous 0, this run 0, kept from before 0, total 0
 gb.json: previous 0, this run 0, kept from before 0, total 0
 ht.json: previous 5195, this run 5195, kept from before 0, total 5195
-ia.json: previous 7908, this run 7510, kept from before 402, total 7912
+ia.json: previous 7912, this run 7511, kept from before 402, total 7913
 loc.json: previous 42, this run 42, kept from before 0, total 42
-nl.json: previous 312, this run 159, kept from before 153, total 312
-oa.json: previous 511, this run 511, kept from before 0, total 511
+nl.json: previous 312, this run 147, kept from before 165, total 312
+oa.json: previous 511, this run 247, kept from before 270, total 517
 ol.json: previous 2357, this run 1212, kept from before 1145, total 2357
 td.json: previous 2573, this run 2573, kept from before 0, total 2573
 wi.json: previous 65, this run 64, kept from before 1, total 65
-ws.json: previous 604, this run 597, kept from before 7, total 604
+ws.json: previous 604, this run 596, kept from before 8, total 604
 xs.json: previous 0, this run 0, kept from before 0, total 0
