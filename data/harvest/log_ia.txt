@@ -141,11 +141,11 @@
 [ia]    17  title:(inscriptions Tamil Nadu)
 [ia]     0  (title:("Tamilnadu inscriptions") OR subject:("Tamilnadu inscriptions"))
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
-[ia]   221  title:(South Indian inscriptions)
+[ia]   225  title:(South Indian inscriptions)
 [ia]    38  title:(South Indian epigraphy)
 [ia]   367  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
-[ia]   196  title:(annual report epigraphy)
-[ia]    53  title:(topographical list inscriptions)
+[ia]   201  title:(annual report epigraphy)
+[ia]    54  title:(topographical list inscriptions)
 [ia]     8  title:(district inscriptions Tamil)
 [ia]    15  title:(temple inscriptions Tamil)
 [ia]     6  (title:("Chola inscriptions") OR subject:("Chola inscriptions"))
@@ -190,17 +190,17 @@
 [ia]     0  title:(Jaina inscriptions Tamil Nadu)
 [ia]     4  title:(Tamil graffiti potsherds)
 [ia]     0  title:(Sri Lanka Tamil inscriptions)
-[ia]   184  title:(Annual Report on Indian Epigraphy)
+[ia]   189  title:(Annual Report on Indian Epigraphy)
 [ia]    28  title:(Annual Report on South Indian Epigraphy)
 [ia]     0  title:(Annual report on epigraphy Madras)
-[ia]   194  title:(Report on epigraphy)
+[ia]   200  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
 [ia]   367  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   360  (title:("Indian Antiquary") OR subject:("Indian Antiquary"))
 [ia]   150  (title:("Epigraphia Carnatica") OR subject:("Epigraphia Carnatica"))
 [ia]    12  title:(South Indian Inscriptions volume)
-[ia]    10  title:(Pudukkottai State inscriptions)
+[ia]    11  title:(Pudukkottai State inscriptions)
 [ia]    56  title:(Travancore Archaeological Series)
 [ia]     8  title:(Archaeological Survey of Southern India)
 [ia]     7  title:(antiquarian remains Madras)
@@ -272,7 +272,7 @@
 [ia]     0  title:(bilingual inscriptions Tamil Sanskrit)
 [ia]    21  title:(history of Tamil Nadu)
 [ia]    13  title:(history of the Tamils)
-[ia]   116  (title:("Tamil history") OR subject:("Tamil history"))
+[ia]   117  (title:("Tamil history") OR subject:("Tamil history"))
 [ia]     2  (title:("Chola history") OR subject:("Chola history"))
 [ia]    19  (title:("the Cholas") OR subject:("the Cholas"))
 [ia]     8  (title:("Pandyan kingdom") OR subject:("Pandyan kingdom"))
@@ -306,19 +306,19 @@
 [ia]    11  (title:("Tamilakam") OR subject:("Tamilakam"))
 [ia]     3  subject:("Inscriptions, Tamil")
 [ia]   229  subject:("Tamil language")
-[ia]  4884  subject:("Inscriptions")
+[ia]  4886  subject:("Inscriptions")
 [ia]    75  subject:("Tamil Nadu (India)")
 [ia]  3611  subject:("Excavations (Archaeology)")
 [ia]     4  subject:("Hero stones")
 [ia]     3  subject:("Memorial stones")
 [ia]   173  subject:("Rock paintings")
 [ia]   244  subject:("Petroglyphs")
-[ia]    35  subject:("Copper plates")
+[ia]    37  subject:("Copper plates")
 [ia]     3  subject:("Brahmi inscriptions")
 [ia]     0  subject:("Coins, Tamil")
 [ia]   262  subject:("Megalithic monuments")
 [ia]     0  subject:("Inscriptions, Dravidian")
-[ia]  4884  subject:("Inscriptions")
+[ia]  4886  subject:("Inscriptions")
 [ia]     0  subject:("Paleography, Tamil")
 [ia]     0  collection:(tamildigitallibrary) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia]  1279  collection:(digitallibraryindia) AND (title:(inscriptions OR epigraphy OR archaeology OR e
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18690
-[ia] relevant: 7512
-[ia] 7511 reused, enriching 1 new items via metadata API
-[ia] saved 7512 records
-[ia] took 609s
-total 609s
+[ia] raw unique hits: 18704
+[ia] relevant: 7523
+[ia] 7511 reused, enriching 12 new items via metadata API
+[ia] saved 7523 records
+[ia] took 461s
+total 461s
