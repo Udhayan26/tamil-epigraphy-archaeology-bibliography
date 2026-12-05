@@ -46,7 +46,7 @@
 [ol] q=tamilnattu varalaru: page 1 docs 9
 [ol] q=talavaralaru: page 1 docs 10
 [ol] q=tala varalaru: page 1 docs 25
-[ol] q=meykkirtti: page 1 docs 1
+[ol] ERR meykkirtti <urlopen error [Errno 104] Connection reset by peer>
 [ol] q=meikeerthi: page 1 docs 0
 [ol] q=Tamil inscriptions: page 1 docs 241
 [ol] q=inscriptions Tamil Nadu: page 1 docs 94
@@ -165,7 +165,7 @@
 [ol] q=numismatics Tamil Nadu: page 1 docs 4
 [ol] q=copper plate grants South India: page 1 docs 5
 [ol] q=copper-plate grant Chola: page 1 docs 0
-[ol] q=Velvikudi grant: page 1 docs 0
+[ol] ERR Velvikudi grant <urlopen error [Errno 104] Connection reset by peer>
 [ol] q=Larger Leiden plates: page 1 docs 0
 [ol] q=Anbil plates: page 1 docs 0
 [ol] q=Tiruvalangadu plates: page 1 docs 0
@@ -220,7 +220,7 @@
 [ol] q=Tamil maritime trade history: page 1 docs 3
 [ol] q=Indo-Roman trade South India: page 1 docs 4
 [ol] q=Madras district manual: page 1 docs 40
-[ol] q=Madras district gazetteer: page 1 docs 13
+[ol] q=Madras district gazetteer: page 1 docs 14
 [ol] q=Tamils eighteen hundred years ago: page 1 docs 7
 [ol] q=Tamilakam: page 1 docs 66
 [ol] q=கல்வெட்டு: page 1 docs 0
@@ -332,7 +332,7 @@
 [ol] subject=Rock paintings: page 2 docs 706
 [ol] subject=Petroglyphs: page 1 docs 1000
 [ol] subject=Petroglyphs: page 2 docs 1000
-[ol] subject=Petroglyphs: page 3 docs 409
+[ol] subject=Petroglyphs: page 3 docs 410
 [ol] subject=Copper plates: page 1 docs 31
 [ol] subject=Brahmi inscriptions: page 1 docs 24
 [ol] subject=Coins, Tamil: page 1 docs 4
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1212 records
-[ol] took 976s
-total 976s
+[ol] took 5701s
+total 5701s

@@ -101592,8 +101592,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.sou.12.3103/mpl.411.7548.sou.12.3103.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "258"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -101631,8 +101630,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.sou.22.8969/mpl.411.7548.sou.22.8969.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "276"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -103777,7 +103775,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/dli.chennai.45",
 "download_url": "https://archive.org/download/dli.chennai.45/BULLETIN%20OF%20THE%20MADRAS%20GOVENMENT%20MUSEUM%20INDIAN%20EPIGRAPHY%20AND%20SOUTH%20INDIAN%20SCRIPTS.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-aditya_shekhawat552; fav-bhavpreeta_thakur; fav-deepti_m188; fav-hetish_umashankar; fav-kos1993; fav-madhavkiransodum; fav-mfadls; fav-moher786; fav-msamsa7633; fav-n",
+"collection": "digitallibraryindia; JaiGyan; fav-aditya_shekhawat552; fav-rahulsharma4931; fav-kos1993; fav-parjanya; fav-wallflowerstudio; fav-turbo_ishu; fav-moher786; fav-user_41195; fav-tirumala_reddy; fav-nk868",
 "description": "Source File: Department of Museums, Government of Tamil Nadu, Book 45",
 "enriched": true
 },
@@ -108793,7 +108791,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.gov.ignca.9580",
 "download_url": "https://archive.org/download/in.gov.ignca.9580/9580.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-periannan_chandrasekaran; fav-rvmfph; fav-the_hindu_guy",
+"collection": "digitallibraryindia; JaiGyan; fav-rvmfph; fav-the_hindu_guy; fav-periannan_chandrasekaran",
 "description": "Book from the Archaeological Survey of India Central Archaeological Library, New Delhi Book Number: 9580 Book Title: Epigraphia Indica vol.21 Book Author: Sastri, Hirananda Book Language: English Number of Pages: 431 Publisher: Truber; Calcutta; 1931 Subject: Indic language, Dialects; Indic language, Slang; Indic language, History and criticism Source URL: http://asi.nic.in/asi_books/9580.pdf Year: 1931",
 "enriched": true
 },
@@ -113146,8 +113144,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.3560/mpl.411.75405.ann.3560.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "366"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113166,8 +113163,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.8959/mpl.411.75405.ann.8959.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "180"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113186,8 +113182,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.8963/mpl.411.75405.ann.8963.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "222"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113206,8 +113201,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.8964/mpl.411.75405.ann.8964.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "188"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113226,8 +113220,7 @@
 "download_url": "https://archive.org/download/mpl.41175405.ann.8960/mpl.41175405.ann.8960.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "232"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -114994,8 +114987,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.gai.8797/mpl.411.754.gai.8797.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "132"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -118074,8 +118066,27 @@
 "download_url": "https://archive.org/download/mpl.411.75484.ven.6338/mpl.411.75484.ven.6338.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
+"enriched": true
+},
+{
+"source": "Internet Archive",
+"source_id": "mpl.411.75484.ven.6339",
+"title": "Report On Epigraphy For 1966",
+"alt_title": "",
+"authors": "Dr . N . Venkataramanayya",
+"publisher": "The Government Of Andhra Pradesh , Hyderabad",
+"place": "",
+"year": "",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.75484.ven.6339",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.75484.ven.6339",
+"download_url": "https://archive.org/download/mpl.411.75484.ven.6339/mpl.411.75484.ven.6339.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
 "enriched": true,
-"imagecount": "128"
+"imagecount": "126"
 },
 {
 "source": "Internet Archive",
@@ -127784,8 +127795,7 @@
 "download_url": "https://archive.org/download/mpl.411.75482.mad.1313/mpl.411.75482.mad.1313.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "166"
+"enriched": true
 },
 {
 "source": "Internet Archive",

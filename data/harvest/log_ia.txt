@@ -193,7 +193,7 @@
 [ia]   189  title:(Annual Report on Indian Epigraphy)
 [ia]    28  title:(Annual Report on South Indian Epigraphy)
 [ia]     0  title:(Annual report on epigraphy Madras)
-[ia]   200  title:(Report on epigraphy)
+[ia]   201  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
 [ia]   367  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18704
-[ia] relevant: 7523
-[ia] 7511 reused, enriching 12 new items via metadata API
-[ia] saved 7523 records
-[ia] took 461s
-total 461s
+[ia] raw unique hits: 18705
+[ia] relevant: 7524
+[ia] 7523 reused, enriching 1 new items via metadata API
+[ia] saved 7524 records
+[ia] took 569s
+total 569s
