@@ -46,7 +46,7 @@
 [ol] q=tamilnattu varalaru: page 1 docs 9
 [ol] q=talavaralaru: page 1 docs 10
 [ol] q=tala varalaru: page 1 docs 25
-[ol] ERR meykkirtti <urlopen error [Errno 104] Connection reset by peer>
+[ol] q=meykkirtti: page 1 docs 1
 [ol] q=meikeerthi: page 1 docs 0
 [ol] q=Tamil inscriptions: page 1 docs 241
 [ol] q=inscriptions Tamil Nadu: page 1 docs 94
@@ -165,7 +165,7 @@
 [ol] q=numismatics Tamil Nadu: page 1 docs 4
 [ol] q=copper plate grants South India: page 1 docs 5
 [ol] q=copper-plate grant Chola: page 1 docs 0
-[ol] ERR Velvikudi grant <urlopen error [Errno 104] Connection reset by peer>
+[ol] q=Velvikudi grant: page 1 docs 0
 [ol] q=Larger Leiden plates: page 1 docs 0
 [ol] q=Anbil plates: page 1 docs 0
 [ol] q=Tiruvalangadu plates: page 1 docs 0
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1212 records
-[ol] took 5701s
-total 5701s
+[ol] took 3448s
+total 3448s
