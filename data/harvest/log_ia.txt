@@ -143,8 +143,8 @@
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
 [ia]   225  title:(South Indian inscriptions)
 [ia]    38  title:(South Indian epigraphy)
-[ia]   367  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
-[ia]   201  title:(annual report epigraphy)
+[ia]   368  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
+[ia]   202  title:(annual report epigraphy)
 [ia]    54  title:(topographical list inscriptions)
 [ia]     8  title:(district inscriptions Tamil)
 [ia]    15  title:(temple inscriptions Tamil)
@@ -190,13 +190,13 @@
 [ia]     0  title:(Jaina inscriptions Tamil Nadu)
 [ia]     4  title:(Tamil graffiti potsherds)
 [ia]     0  title:(Sri Lanka Tamil inscriptions)
-[ia]   189  title:(Annual Report on Indian Epigraphy)
+[ia]   190  title:(Annual Report on Indian Epigraphy)
 [ia]    28  title:(Annual Report on South Indian Epigraphy)
 [ia]     0  title:(Annual report on epigraphy Madras)
-[ia]   201  title:(Report on epigraphy)
+[ia]   202  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
-[ia]   367  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
+[ia]   368  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   360  (title:("Indian Antiquary") OR subject:("Indian Antiquary"))
 [ia]   150  (title:("Epigraphia Carnatica") OR subject:("Epigraphia Carnatica"))
 [ia]    12  title:(South Indian Inscriptions volume)
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18705
-[ia] relevant: 7524
-[ia] 7524 reused, enriching 0 new items via metadata API
-[ia] saved 7524 records
-[ia] took 583s
-total 583s
+[ia] raw unique hits: 18707
+[ia] relevant: 7526
+[ia] 7524 reused, enriching 2 new items via metadata API
+[ia] saved 7526 records
+[ia] took 449s
+total 449s
