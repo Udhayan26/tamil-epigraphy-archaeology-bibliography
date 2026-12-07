@@ -106796,7 +106796,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.115919",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.115919/2015.115919.Epigraphia-Indica-Vol-11.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-ramesh_gs; fav-tirumala_reddy; fav-yasintekin",
+"collection": "digitallibraryindia; JaiGyan; fav-yasintekin; fav-tirumala_reddy; fav-nachiket_hegde; fav-ramesh_gs",
 "description": "Book Source: Digital Library of India Item 2015.115919 dc.contributor.author: E.hultzsch dc.date.accessioned: 2015-07-02T15:25:43Z dc.date.available: 2015-07-02T15:25:43Z dc.date.digitalpublicationdate: 2010-06-00 dc.date.citation: 1911 dc.identifier.barcode: 99999990067377 dc.identifier.origpath: /data9/upload/0264/946 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/115919 dc.description.scanningcentre: Banasthali University dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 473 dc.format.mimetype: application/pdf dc.language.iso: Eng",
 "enriched": true
 },

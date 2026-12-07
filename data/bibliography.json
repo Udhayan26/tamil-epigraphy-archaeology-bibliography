@@ -1,16 +1,16 @@
 {
-"generated": "2026-12-06",
-"count": 4697,
+"generated": "2026-12-07",
+"count": 4696,
 "with_author": 3183,
 "with_publisher": 2913,
-"with_year": 3275,
+"with_year": 3274,
 "open_access": 2855,
 "with_download": 2388,
 "heritage_records": 4263,
 "with_buy": 0,
 "access": {
 "open": 2855,
-"catalogue": 1653,
+"catalogue": 1652,
 "": 46,
 "open-us": 100,
 "borrow": 43
@@ -21,7 +21,7 @@
 "Open Library": 1233,
 "Curated": 206,
 "OpenAlex": 382,
-"HathiTrust": 1223,
+"HathiTrust": 1222,
 "Wikimedia Commons": 225,
 "Tamil Wikisource": 106,
 "Online text": 43,
@@ -77,7 +77,7 @@
 "ARC": {
 "en": "Archaeology: General, Surveys & Museums",
 "ta": "தொல்லியல்: பொது, அகழ்வைப்பகங்கள்",
-"count": 398
+"count": 399
 },
 "DYN": {
 "en": "Tamil Dynasties & Political History",
@@ -92,12 +92,12 @@
 "HIS": {
 "en": "Tamil History: General, Society & Economy",
 "ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"count": 1106
+"count": 1105
 },
 "NUM": {
 "en": "Numismatics (Coins)",
 "ta": "நாணயவியல்",
-"count": 105
+"count": 104
 },
 "PLM": {
 "en": "Palm-leaf Manuscripts & Manuscriptology",
@@ -14308,7 +14308,7 @@
 "title_en": "Subject-index to the annual reports on Indian epigraphy",
 "title_en_note": "",
 "alt_title": "",
-"authors": "C. R. Krishnamacharlu; G. S. Gai",
+"authors": "C. R. Krishnamacharlu; Govind Swamirao Gai",
 "authors_roman": "",
 "publisher": "",
 "publisher_roman": "",
@@ -21384,16 +21384,16 @@
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._4_October_1971.pdf"
 },
 {
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._6_April_1972.pdf"
+},
+{
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._1_January_1971.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._7_January_1973.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._7_January_1973.pdf"
-},
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._6_April_1972.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf",
@@ -21406,9 +21406,9 @@
 ],
 "other_source_urls": [
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._7_January_1973.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf"
 ],
 "sources": [
@@ -22434,7 +22434,7 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 40",
 "title_en_note": "",
-"alt_title": "Epigraphia Indica Vol 40 No. 1 April 1973",
+"alt_title": "Epigraphia Indica Vol 40 No. 2 July 1973",
 "authors": "",
 "authors_roman": "",
 "publisher": "Manager of Publications [etc",
@@ -22450,18 +22450,18 @@
 "notes": "",
 "subjects": "",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._2_July_1973.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
 "copies": [
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._6_July_1974.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._6_July_1974.pdf"
 },
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._2_July_1973.pdf"
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._1_April_1973.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
@@ -22478,7 +22478,7 @@
 ],
 "other_source_urls": [
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._6_July_1974.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._4_January_1974.pdf"
@@ -65560,14 +65560,14 @@
 "source_url": "http://ci.nii.ac.jp/ncid/BA39561815",
 "copies": [],
 "other_source_urls": [
-"https://openlibrary.org/works/OL344117W",
-"https://catalog.hathitrust.org/Record/000605403"
+"https://catalog.hathitrust.org/Record/000605403",
+"https://openlibrary.org/works/OL344117W"
 ],
 "sources": [
 "Curated",
 "OpenAlex",
-"Open Library",
-"HathiTrust"
+"HathiTrust",
+"Open Library"
 ],
 "curated": true,
 "scholar": "S. R. Balasubrahmanyam",
@@ -71155,7 +71155,7 @@
 "title_en": "Maritime Archaeological Studies in India",
 "title_en_note": "",
 "alt_title": "",
-"authors": "Aniruddh S. Gaur; Kamlesh H. Vora",
+"authors": "Aniruddh Singh Gaur; Kamlesh H. Vora",
 "authors_roman": "",
 "publisher": "Oxford University Press",
 "publisher_roman": "",
@@ -72598,6 +72598,52 @@
 "source_url": "https://doi.org/10.5281/zenodo.21926760",
 "copies": [],
 "other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-05"
+},
+{
+"id": "TB-011075",
+"category": "ARC",
+"category_name": "Archaeology: General, Surveys & Museums",
+"category_name_ta": "தொல்லியல்: பொது, அகழ்வைப்பகங்கள்",
+"title": "Songs of Grace, Book I: Thiru Arutpa, the First Thirumurai of Vallalar (English translation)",
+"title_ta": "",
+"title_en": "Songs of Grace, Book I: Thiru Arutpa, the First Thirumurai of Vallalar (English translation)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Ramalinga Adigal (Vallalar); Sanmarkkam Life APS",
+"authors_roman": "",
+"publisher": "European Organization for Nuclear Research",
+"publisher_roman": "",
+"place": "",
+"year": "2026",
+"period": "2011–2026 (Recent)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Mantra; Appeal; Praise; Poetry; Context (archaeology); Pilgrimage; Art; SAINT; Literature",
+"access": "open",
+"read_url": "https://zenodo.org/records/24324892/files/Songs-of-Grace-Book-I-Thiru-Arutpa-Mudhalaam-Thirumurai-en.pdf",
+"download_url": "https://zenodo.org/records/24324892/files/Songs-of-Grace-Book-I-Thiru-Arutpa-Mudhalaam-Thirumurai-en.pdf",
+"buy_url": "",
+"source_url": "https://doi.org/10.5281/zenodo.24324185",
+"copies": [
+{
+"read": "https://zenodo.org/records/24332292/files/Songs-of-Grace-Book-V-Thiru-Arutpa-Aintham-Thirumurai-en.pdf",
+"pdf": "https://zenodo.org/records/24332292/files/Songs-of-Grace-Book-V-Thiru-Arutpa-Aintham-Thirumurai-en.pdf"
+}
+],
+"other_source_urls": [
+"https://doi.org/10.5281/zenodo.24332291"
+],
 "sources": [
 "OpenAlex"
 ],
@@ -82276,7 +82322,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA34220759",
+"source_url": "https://ci.nii.ac.jp/ncid/BA34220759",
 "copies": [],
 "other_source_urls": [
 "https://openlibrary.org/works/OL1763890W",
@@ -84466,7 +84512,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA44733148",
+"source_url": "https://ci.nii.ac.jp/ncid/BA44733148",
 "copies": [],
 "other_source_urls": [
 "https://openlibrary.org/works/OL2313871W"
@@ -98848,7 +98894,7 @@
 "title_en": "Early capitalism and local history in South India",
 "title_en_note": "",
 "alt_title": "",
-"authors": "David Ludden",
+"authors": "David E. Ludden",
 "authors_roman": "",
 "publisher": "Oxford University Press",
 "publisher_roman": "",
@@ -107739,7 +107785,7 @@
 "title_en": "A Short History of Ceylon",
 "title_en_note": "",
 "alt_title": "",
-"authors": "H. W. Codrington; Arthur Maurice Hocart",
+"authors": "Humphrey William Codrington; Arthur Maurice Hocart",
 "authors_roman": "",
 "publisher": "European Organization for Nuclear Research",
 "publisher_roman": "",
@@ -108179,7 +108225,7 @@
 ],
 "other_source_urls": [
 "https://openlibrary.org/works/OL349072W",
-"http://ci.nii.ac.jp/ncid/BA40078539",
+"https://ci.nii.ac.jp/ncid/BA40078539",
 "https://archive.org/details/dli.csl.5955"
 ],
 "sources": [
@@ -109195,7 +109241,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA61701465",
+"source_url": "https://ci.nii.ac.jp/ncid/BA61701465",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -110348,7 +110394,7 @@
 "source_url": "https://catalog.hathitrust.org/Record/102630069",
 "copies": [],
 "other_source_urls": [
-"http://ci.nii.ac.jp/ncid/BA01753595"
+"https://ci.nii.ac.jp/ncid/BA01753595"
 ],
 "sources": [
 "HathiTrust",
@@ -127045,14 +127091,14 @@
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
 "category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "Literacy and Empowerment",
+"title": "Literacy and empowerment",
 "title_ta": "",
-"title_en": "Literacy and Empowerment",
+"title_en": "Literacy and empowerment",
 "title_en_note": "",
 "alt_title": "",
 "authors": "Venkatesh B. Athreya; Sheela Rani Chunkath",
 "authors_roman": "",
-"publisher": "",
+"publisher": "SAGE Publishing",
 "publisher_roman": "",
 "place": "",
 "year": "1996",
@@ -127068,7 +127114,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA29737121",
+"source_url": "https://ci.nii.ac.jp/ncid/BA29737121",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -129288,6 +129334,52 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-010419",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "ஈழத்தமிழர் வரலாறு",
+"title_ta": "ஈழத்தமிழர் வரலாறு",
+"title_en": "Īḻattamiḻar Varalāṟu",
+"title_en_note": "romanised from Tamil",
+"alt_title": "",
+"authors": "[[:பகுப்பு:வசந்தா நடராசன்",
+"authors_roman": "[[:Pakuppu:Vacantā Naṭarācaṉ",
+"publisher": "[[:பகுப்பு:வசந்தம் பதிப்பகம்",
+"publisher_roman": "[[:Pakuppu:Vacantam Patippakam",
+"place": "",
+"year": "1999",
+"period": "1991–2010",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "326",
+"notes": "",
+"subjects": "இலங்கை வரலாறு",
+"access": "open",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"download_url": "http://noolaham.net/project/925/92433/92433.pdf",
+"buy_url": "",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"copies": [
+{
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"pdf": ""
+}
+],
+"other_source_urls": [
+"https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81"
+],
+"sources": [
+"Noolaham"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-29"
+},
+{
 "id": "TB-001201",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -130571,7 +130663,7 @@
 "source_url": "https://openlibrary.org/works/OL39410381W",
 "copies": [],
 "other_source_urls": [
-"http://ci.nii.ac.jp/ncid/BA49988408",
+"https://ci.nii.ac.jp/ncid/BA49988408",
 "https://openlibrary.org/works/OL2311897W"
 ],
 "sources": [
@@ -134862,7 +134954,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BB17187144?l=en",
+"source_url": "https://ci.nii.ac.jp/ncid/BB17187144",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -142435,56 +142527,6 @@
 "added": "2026-10-29"
 },
 {
-"id": "TB-010419",
-"category": "HIS",
-"category_name": "Tamil History: General, Society & Economy",
-"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "ஈழத் தமிழர் வரலாறு",
-"title_ta": "ஈழத் தமிழர் வரலாறு",
-"title_en": "Īḻat Tamiḻar Varalāṟu",
-"title_en_note": "romanised from Tamil",
-"alt_title": "",
-"authors": "[[:பகுப்பு:வன்னியூர் செந்தூரன்",
-"authors_roman": "[[:Pakuppu:Vaṉṉiyūr Centūraṉ",
-"publisher": "[[:பகுப்பு:ஈழத்துக் கலை இலக்கியப் பேரவை",
-"publisher_roman": "[[:Pakuppu:Īḻattuk Kalai Ilakkiyap Pēravai",
-"place": "",
-"year": "2025",
-"period": "2011–2026 (Recent)",
-"language": "Tamil",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "188",
-"notes": "",
-"subjects": "வரலாறு",
-"access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"download_url": "http://noolaham.net/project/925/92433/92433.pdf",
-"buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"copies": [
-{
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"pdf": ""
-},
-{
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"pdf": "http://noolaham.net/project/925/92433/92433.pdf"
-}
-],
-"other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81"
-],
-"sources": [
-"Noolaham"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-29"
-},
-{
 "id": "TB-010421",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -142681,52 +142723,6 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-11-20"
-},
-{
-"id": "TB-011075",
-"category": "HIS",
-"category_name": "Tamil History: General, Society & Economy",
-"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "Songs of Grace, Book V: Thiru Arutpa, the Fifth Thirumurai of Vallalar (English translation)",
-"title_ta": "",
-"title_en": "Songs of Grace, Book V: Thiru Arutpa, the Fifth Thirumurai of Vallalar (English translation)",
-"title_en_note": "",
-"alt_title": "",
-"authors": "Ramalinga Adigal (Vallalar); Sanmarkkam Life APS",
-"authors_roman": "",
-"publisher": "European Organization for Nuclear Research",
-"publisher_roman": "",
-"place": "",
-"year": "2026",
-"period": "2011–2026 (Recent)",
-"language": "English",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "",
-"notes": "",
-"subjects": "Mantra; Tamil; Context (archaeology); Art; SAINT; History; Classics; Style (visual arts); Art history; Sociology",
-"access": "open",
-"read_url": "https://zenodo.org/records/24332292/files/Songs-of-Grace-Book-V-Thiru-Arutpa-Aintham-Thirumurai-en.pdf",
-"download_url": "https://zenodo.org/records/24332292/files/Songs-of-Grace-Book-V-Thiru-Arutpa-Aintham-Thirumurai-en.pdf",
-"buy_url": "",
-"source_url": "https://doi.org/10.5281/zenodo.24332291",
-"copies": [
-{
-"read": "https://zenodo.org/records/24324892/files/Songs-of-Grace-Book-I-Thiru-Arutpa-Mudhalaam-Thirumurai-en.pdf",
-"pdf": "https://zenodo.org/records/24324892/files/Songs-of-Grace-Book-I-Thiru-Arutpa-Mudhalaam-Thirumurai-en.pdf"
-}
-],
-"other_source_urls": [
-"https://doi.org/10.5281/zenodo.24324185"
-],
-"sources": [
-"OpenAlex"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-12-05"
 },
 {
 "id": "TB-011066",
@@ -150168,7 +150164,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA40416041",
+"source_url": "https://ci.nii.ac.jp/ncid/BA40416041",
 "copies": [],
 "other_source_urls": [
 "https://openlibrary.org/works/OL375265W",
@@ -150924,7 +150920,7 @@
 "title_en": "Studies in South Indian coins — v.1 1991",
 "title_en_note": "",
 "alt_title": "",
-"authors": "",
+"authors": "A. V. Narasimha Murthy; K. V. Raman; Srinivasan Srinivasan; Inguva Karthikeya Sarma; D Raja Reddy",
 "authors_roman": "",
 "publisher": "Published on behalf of the South Indian Numismatic Society by New Era Publications",
 "publisher_roman": "",
@@ -150937,16 +150933,19 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "",
+"subjects": "Ancient history; History",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/002999020",
 "copies": [],
-"other_source_urls": [],
+"other_source_urls": [
+"https://ci.nii.ac.jp/ncid/BA57125531"
+],
 "sources": [
-"HathiTrust"
+"HathiTrust",
+"OpenAlex"
 ],
 "curated": false,
 "scholar": "",
@@ -150981,7 +150980,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA86553561?l=en",
+"source_url": "https://ci.nii.ac.jp/ncid/BA86553561",
 "copies": [],
 "other_source_urls": [
 "https://openlibrary.org/works/OL338935W"
@@ -150994,48 +150993,6 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-28"
-},
-{
-"id": "TB-004201",
-"category": "NUM",
-"category_name": "Numismatics (Coins)",
-"category_name_ta": "நாணயவியல்",
-"title": "Studies in south Indian coins",
-"title_ta": "",
-"title_en": "Studies in south Indian coins",
-"title_en_note": "",
-"alt_title": "",
-"authors": "Amit Murthy",
-"authors_roman": "",
-"publisher": "Published on behalf of the South Indian Numismatic Society by New Era Publications",
-"publisher_roman": "",
-"place": "",
-"year": "1993",
-"period": "1991–2010",
-"language": "English",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "",
-"notes": "",
-"subjects": "Ancient history; History",
-"access": "catalogue",
-"read_url": "",
-"download_url": "",
-"buy_url": "",
-"source_url": "https://ci.nii.ac.jp/ncid/BA57125531",
-"copies": [],
-"other_source_urls": [
-"https://catalog.hathitrust.org/Record/002999020"
-],
-"sources": [
-"OpenAlex",
-"HathiTrust"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-20"
 },
 {
 "id": "TB-004202",
@@ -151114,7 +151071,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BA28654914",
+"source_url": "https://ci.nii.ac.jp/ncid/BA28654914",
 "copies": [],
 "other_source_urls": [
 "https://openlibrary.org/works/OL2308398W"
@@ -152235,7 +152192,7 @@
 "source_url": "https://openlibrary.org/works/OL2308400W",
 "copies": [],
 "other_source_urls": [
-"http://ci.nii.ac.jp/ncid/BA79741200"
+"https://ci.nii.ac.jp/ncid/BA79741200"
 ],
 "sources": [
 "Open Library",
@@ -152599,7 +152556,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "http://ci.nii.ac.jp/ncid/BB09919167",
+"source_url": "https://ci.nii.ac.jp/ncid/BB09919167",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -155063,21 +155020,21 @@
 "place": "",
 "year": "1915",
 "period": "1900–1946 (Colonial, late)",
-"language": "English",
+"language": "Te",
 "type": "Book",
 "series": "",
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Telugu; Government (linguistics); History; Library science; Classics; Media studies; Ridiculous; Political science; Descriptive research; Ancient history",
+"subjects": "Telugu; Government (linguistics); Library science; History; Geography; Computer science; Artificial intelligence; Linguistics; Philosophy",
 "access": "open",
 "read_url": "http://hdl.handle.net/2027/umn.31951d00194440i",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://tufs.repo.nii.ac.jp/records/28416",
+"source_url": "https://ci.nii.ac.jp/ncid/BA65717911",
 "copies": [],
 "other_source_urls": [
-"https://ci.nii.ac.jp/ncid/BA65717911",
+"https://tufs.repo.nii.ac.jp/records/28416",
 "http://hdl.handle.net/2027/umn.31951d00194440i"
 ],
 "sources": [
@@ -170279,7 +170236,7 @@
 "title_en": "Indian Antiquary, Vol. 19",
 "title_en_note": "",
 "alt_title": "The Indian Antiquary Vol 19",
-"authors": "J. F. Fleet; R. C. Temple",
+"authors": "John Faithful Fleet; R. C. Temple",
 "authors_roman": "",
 "publisher": "Popular Prakashan [etc",
 "publisher_roman": "",
