@@ -329,7 +329,7 @@
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia] raw unique hits: 18707
 [ia] relevant: 7526
-[ia] 7524 reused, enriching 2 new items via metadata API
+[ia] 7526 reused, enriching 0 new items via metadata API
 [ia] saved 7526 records
-[ia] took 449s
-total 449s
+[ia] took 562s
+total 562s
