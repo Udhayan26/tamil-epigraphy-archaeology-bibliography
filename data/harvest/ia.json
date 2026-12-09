@@ -93362,7 +93362,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/thiruparagkundaram-thalavaralaru",
 "download_url": "https://archive.org/download/thiruparagkundaram-thalavaralaru/Thiruparagkundaram_Thalavaralaru_1960.pdf",
-"collection": "opensource",
+"collection": "opensource; fav-rakku",
 "description": "திருப்பரங்குன்றத் தலவரலாறு , புலவர்மணி, வித்துவான் திரு. தி.கி.சுந்தர மூர்த்தி அவர்கள், தலைமைத்தமிழாசிரியர் தியாகராசர் நன்முறை உயர்நிலைப்பள்ளி, மதுரை, அணிந்துரை: உயர்திரு. அ.உத்தண்டராம பிள்ளை அவர்கள், சென்னை மாநில அறநிலைய ஆணையாளர், மதுரை - மீனாட்சி சுந்தர திருக்கோயில் வெளியீடு",
 "enriched": true
 },
@@ -130851,7 +130851,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZQeluty.TVA_BOK_0000216",
 "download_url": "https://archive.org/download/dli.jZY9lup2kZl6TuXGlZQdjZQeluty.TVA_BOK_0000216/TVA_BOK_0000216_A_Descriptive_Catalogue_of_the_Tamil_Manuscripts.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan; fav-arunpeasathj; fav-kalai_mani823; fav-ltbarun_jayamravi_fan; fav-rakku; fav-vra87",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-vra87; fav-arunpeasathj; fav-rakku; fav-ltbarun_jayamravi_fan; fav-kalai_mani823; fav-tzjckyfo6",
 "description": "Source: Tamil Digital Library Book ID: jZY9lup2kZl6TuXGlZQdjZQeluty",
 "enriched": true
 },
