@@ -119,7 +119,7 @@
 [ol] q=Ancient India bulletin: page 1 docs 6
 [ol] q=Indian Archaeology a review: page 1 docs 63
 [ol] q=Annual report archaeological department southern circle: page 1 docs 5
-[ol] q=Mackenzie collection: page 1 docs 546
+[ol] q=Mackenzie collection: page 1 docs 547
 [ol] q=Tamil Nadu State Department of Archaeology: page 1 docs 2
 [ol] q=Madras district gazetteer antiquities: page 1 docs 0
 [ol] q=Vijayanagara inscriptions Tamil: page 1 docs 2
@@ -466,7 +466,7 @@
 [ol] q=Ancient India bulletin first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Indian Archaeology a review first_publish_year:[2024 TO 2026]: page 1 docs 1
 [ol] q=Annual report archaeological department southern circle first_publish_year:[2024 TO 2026]: page 1 docs 1
-[ol] q=Mackenzie collection first_publish_year:[2024 TO 2026]: page 1 docs 4
+[ol] q=Mackenzie collection first_publish_year:[2024 TO 2026]: page 1 docs 5
 [ol] q=Tamil Nadu State Department of Archaeology first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Madras district gazetteer antiquities first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Vijayanagara inscriptions Tamil first_publish_year:[2024 TO 2026]: page 1 docs 0
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1212 records
-[ol] took 948s
-total 948s
+[ol] took 1003s
+total 1003s

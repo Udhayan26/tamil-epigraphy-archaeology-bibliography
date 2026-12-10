@@ -23935,7 +23935,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.9468-itlll-klvettttu",
 "download_url": "https://archive.org/download/tdl.9468-itlll-klvettttu/TVA_PRL_0009468_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81_%E0%AE%87%E0%AE%A4%E0%AE%B4%E0%AF%8D_62_2004.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-rakku",
 "description": "",
 "enriched": true
 },
@@ -95775,7 +95775,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/coimbatore-mavatta-tholliyal-kaiyedu",
 "download_url": "https://archive.org/download/coimbatore-mavatta-tholliyal-kaiyedu/Coimbatore%20mavatta%20tholliyal%20kaiyedu.pdf",
-"collection": "booksbylanguage_tamil; booksbylanguage; fav-srikanths",
+"collection": "booksbylanguage_tamil; booksbylanguage; fav-tzjckyfo6; fav-srikanths",
 "description": "Coimbatore Mavatta Tholliyal Kaiyedu",
 "enriched": true
 },
@@ -127513,6 +127513,26 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "mpl.411.75487.epi.785993",
+"title": "Epigraphia Carnatica Vol VII And VIII",
+"alt_title": "",
+"authors": "Dr. M. Seshadri.",
+"publisher": "The Joint Director",
+"place": "",
+"year": "1970",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.75487.epi.785993",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.75487.epi.785993",
+"download_url": "https://archive.org/download/mpl.411.75487.epi.785993/mpl.411.75487.epi.785993.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
+"enriched": true,
+"imagecount": "110"
+},
+{
+"source": "Internet Archive",
 "source_id": "p1epigraphiacarnat13myso",
 "title": "Epigraphia carnatica. By B. Lewis Rice, Director of Archaeological Researches in Mysore",
 "alt_title": "",
@@ -139116,7 +139136,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.33034",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.33034/2015.33034.Historical-Sketches-Of-South-Indian-History--Vol16-Pt3.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-marie345",
+"collection": "digitallibraryindia; JaiGyan; fav-emperor_dalek; fav-marie345",
 "description": "Book Source: Digital Library of India Item 2015.33034 dc.contributor.author: M., Wilk dc.contributor.author: M., Hammick dc.date.accessioned: 2015-06-25T17:00:20Z dc.date.available: 2015-06-25T17:00:20Z dc.date.digitalpublicationdate: 2006-06-16 dc.date.citation: 1817 dc.identifier.barcode: 4990010201211 dc.identifier.origpath: /data2/upload/0055/363 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/33034 dc.description.scanningcentre: C-DAK, Kolkata dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 366 dc.format.mimetype: application/p",
 "enriched": true
 },
@@ -140791,7 +140811,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/dli.csl.8672",
 "download_url": "https://archive.org/download/dli.csl.8672/8672.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-kathleen_newberg; fav-kathleen_newberg445; fav-linogeorge; fav-tirumala_reddy",
+"collection": "digitallibraryindia; JaiGyan; fav-kathleen_newberg; fav-kathleen_newberg445; fav-tirumala_reddy; fav-emperor_dalek; fav-linogeorge",
 "description": "Central Secretariat Library, Government of India Source URL: http://cslrepository.nvli.in//handle/123456789/8672",
 "enriched": true
 },
