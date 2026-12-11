@@ -141,9 +141,9 @@
 [ia]    17  title:(inscriptions Tamil Nadu)
 [ia]     0  (title:("Tamilnadu inscriptions") OR subject:("Tamilnadu inscriptions"))
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
-[ia]   225  title:(South Indian inscriptions)
+[ia]   226  title:(South Indian inscriptions)
 [ia]    38  title:(South Indian epigraphy)
-[ia]   369  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
+[ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   202  title:(annual report epigraphy)
 [ia]    54  title:(topographical list inscriptions)
 [ia]     8  title:(district inscriptions Tamil)
@@ -196,7 +196,7 @@
 [ia]   202  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
-[ia]   369  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
+[ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   360  (title:("Indian Antiquary") OR subject:("Indian Antiquary"))
 [ia]   151  (title:("Epigraphia Carnatica") OR subject:("Epigraphia Carnatica"))
 [ia]    12  title:(South Indian Inscriptions volume)
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18710
-[ia] relevant: 7529
-[ia] 7528 reused, enriching 1 new items via metadata API
-[ia] saved 7529 records
-[ia] took 467s
-total 467s
+[ia] raw unique hits: 18716
+[ia] relevant: 7535
+[ia] 7529 reused, enriching 6 new items via metadata API
+[ia] saved 7535 records
+[ia] took 637s
+total 637s

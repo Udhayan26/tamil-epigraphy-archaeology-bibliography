@@ -78,7 +78,7 @@
 [ol] q=prehistoric rock art South India: page 1 docs 5
 [ol] q=excavations Tamil Nadu: page 1 docs 43
 [ol] q=archaeology Tamil Nadu: page 1 docs 166
-[ol] q=archaeology Tamilnadu: page 1 docs 43
+[ol] q=archaeology Tamilnadu: page 1 docs 44
 [ol] q=Tamil Nadu archaeology department: page 1 docs 33
 [ol] q=megalithic Tamil Nadu: page 1 docs 4
 [ol] q=megaliths South India: page 1 docs 16
@@ -187,7 +187,7 @@
 [ol] q=Tamil history: page 2 docs 1000
 [ol] q=Tamil history: page 3 docs 1000
 [ol] q=Tamil history: page 4 docs 1000
-[ol] q=Tamil history: page 5 docs 544
+[ol] q=Tamil history: page 5 docs 545
 [ol] q=Chola history: page 1 docs 98
 [ol] q=the Cholas: page 1 docs 113
 [ol] q=Pandyan kingdom: page 1 docs 5
@@ -329,10 +329,10 @@
 [ol] subject=Hero stones: page 1 docs 8
 [ol] subject=Memorial stones: page 1 docs 42
 [ol] subject=Rock paintings: page 1 docs 1000
-[ol] subject=Rock paintings: page 2 docs 706
+[ol] subject=Rock paintings: page 2 docs 707
 [ol] subject=Petroglyphs: page 1 docs 1000
 [ol] subject=Petroglyphs: page 2 docs 1000
-[ol] subject=Petroglyphs: page 3 docs 410
+[ol] subject=Petroglyphs: page 3 docs 411
 [ol] subject=Copper plates: page 1 docs 31
 [ol] subject=Brahmi inscriptions: page 1 docs 24
 [ol] subject=Coins, Tamil: page 1 docs 4
@@ -546,7 +546,7 @@
 [ol] q=Pudukkottai history first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Kongu country history first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Polygars Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] q=South Indian history first_publish_year:[2024 TO 2026]: page 1 docs 4
+[ol] q=South Indian history first_publish_year:[2024 TO 2026]: page 1 docs 5
 [ol] q=medieval South India first_publish_year:[2024 TO 2026]: page 1 docs 3
 [ol] q=Tamil country Vijayanagar first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=temple history Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
@@ -651,6 +651,6 @@
 [ol] q=தமிழக சமூக வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] saved 1212 records
-[ol] took 1003s
-total 1003s
+[ol] saved 1213 records
+[ol] took 990s
+total 990s
