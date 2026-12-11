@@ -55571,7 +55571,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.49092-nuul-ceelm-maavttttt-tolliyl-kaiyeettu",
 "download_url": "https://archive.org/download/tdl.49092-nuul-ceelm-maavttttt-tolliyl-kaiyeettu/AR_44_%E0%AE%9A%E0%AF%87%E0%AE%B2%E0%AE%AE%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AF%88%E0%AE%AF%E0%AF%87%E0%AE%9F%E0%AF%81.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-tzjckyfo6",
 "description": "Keywords: கைலாசநாதர் கோயில், நடுகல், திப்புசுல்தான், ஹைதர் அலி",
 "enriched": true
 },
@@ -93362,7 +93362,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/thiruparagkundaram-thalavaralaru",
 "download_url": "https://archive.org/download/thiruparagkundaram-thalavaralaru/Thiruparagkundaram_Thalavaralaru_1960.pdf",
-"collection": "opensource; fav-rakku",
+"collection": "opensource; fav-rakku; fav-sreemata",
 "description": "திருப்பரங்குன்றத் தலவரலாறு , புலவர்மணி, வித்துவான் திரு. தி.கி.சுந்தர மூர்த்தி அவர்கள், தலைமைத்தமிழாசிரியர் தியாகராசர் நன்முறை உயர்நிலைப்பள்ளி, மதுரை, அணிந்துரை: உயர்திரு. அ.உத்தண்டராம பிள்ளை அவர்கள், சென்னை மாநில அறநிலைய ஆணையாளர், மதுரை - மீனாட்சி சுந்தர திருக்கோயில் வெளியீடு",
 "enriched": true
 },
@@ -101592,8 +101592,7 @@
 "download_url": "https://archive.org/download/mpl.411.7.548.sou.14.8966/mpl.411.7.548.sou.14.8966.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "242"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -109250,8 +109249,7 @@
 "download_url": "https://archive.org/download/mpl.411.7.54.epi.408949/mpl.411.7.54.epi.408949.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "60"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -110429,8 +110427,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.epi.40.8945/mpl.411.754.epi.40.8945.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "70"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -110449,8 +110446,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.epi.40.8946/mpl.411.754.epi.40.8946.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "66"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -110469,8 +110465,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.epi.40.8947/mpl.411.754.epi.40.8947.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "62"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -110489,8 +110484,7 @@
 "download_url": "https://archive.org/download/mpl.411.754.epi.408948/mpl.411.754.epi.408948.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "66"
+"enriched": true
 },
 {
 "source": "Internet Archive",
