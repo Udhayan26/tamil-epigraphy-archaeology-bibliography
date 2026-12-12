@@ -71,7 +71,7 @@
 [au/gb] ERR inauthor:"இரா. சிவானந்தம்" Google Books quota exhausted for this run
 [au] R. Sivanantham: 1
 [au/gb] ERR inauthor:"K. G. Krishnan" Google Books quota exhausted for this run
-[au] K. G. Krishnan epigraphy: 5
+[au] K. G. Krishnan epigraphy: 9
 [au/gb] ERR inauthor:"K. V. Raman" Google Books quota exhausted for this run
 [au] K. V. Raman archaeology: 19
 [au/gb] ERR inauthor:"A. Ekambaranathan" Google Books quota exhausted for this run
@@ -79,7 +79,7 @@
 [au/gb] ERR inauthor:"K. A. Nilakanta Sastri" Google Books quota exhausted for this run
 [au] K. A. Nilakanta Sastri: 65
 [au/gb] ERR inauthor:"Noboru Karashima" Google Books quota exhausted for this run
-[au] Noboru Karashima: 34
+[au] Noboru Karashima: 35
 [au/gb] ERR inauthor:"T. V. Mahalingam" Google Books quota exhausted for this run
 [au] T. V. Mahalingam: 15
 [au/gb] ERR inauthor:"R. Krishnamurthy" Google Books quota exhausted for this run
@@ -114,11 +114,11 @@
 [au/gb] ERR inauthor:"கே. எஸ். சம்பத்" Google Books quota exhausted for this run
 [au] K. S. Sampath: 4
 [au/gb] ERR inauthor:"E. Hultzsch" Google Books quota exhausted for this run
-[au] E. Hultzsch: 21
+[au] E. Hultzsch: 33
 [au/gb] ERR inauthor:"V. Venkayya" Google Books quota exhausted for this run
-[au] V. Venkayya: 2
+[au] V. Venkayya: 3
 [au/gb] ERR inauthor:"H. Krishna Sastri" Google Books quota exhausted for this run
-[au] H. Krishna Sastri: 16
+[au] H. Krishna Sastri: 20
 [au/gb] ERR inauthor:"C. Sivaramamurti" Google Books quota exhausted for this run
 [au] C. Sivaramamurti: 107
 [au/gb] ERR inauthor:"R. Champakalakshmi" Google Books quota exhausted for this run
@@ -126,11 +126,11 @@
 [au/gb] ERR inauthor:"Leslie C. Orr" Google Books quota exhausted for this run
 [au] Leslie C. Orr: 3
 [au/gb] ERR inauthor:"James Burgess" Google Books quota exhausted for this run
-[au] James Burgess: 169
+[au] James Burgess: 170
 [au/gb] ERR inauthor:"Robert Sewell" Google Books quota exhausted for this run
 [au] Robert Sewell: 74
 [au/gb] ERR inauthor:"A. C. Burnell" Google Books quota exhausted for this run
-[au] A. C. Burnell: 39
+[au] A. C. Burnell: 41
 [au/gb] ERR inauthor:"V. Rangacharya" Google Books quota exhausted for this run
 [au] V. Rangacharya: 16
 [au/gb] ERR inauthor:"T. A. Gopinatha Rao" Google Books quota exhausted for this run
@@ -140,7 +140,7 @@
 [au/gb] ERR inauthor:"A. S. Ramanatha Ayyar" Google Books quota exhausted for this run
 [au] A. S. Ramanatha Ayyar: 7
 [au/gb] ERR inauthor:"G. V. Srinivasa Rao" Google Books quota exhausted for this run
-[au] G. V. Srinivasa Rao: 2
+[au] G. V. Srinivasa Rao: 3
 [au/gb] ERR inauthor:"K. R. Srinivasan" Google Books quota exhausted for this run
 [au] K. R. Srinivasan archaeology: 12
 [au/gb] ERR inauthor:"S. R. Balasubrahmanyam" Google Books quota exhausted for this run
@@ -150,13 +150,13 @@
 [au/gb] ERR inauthor:"C. Minakshi" Google Books quota exhausted for this run
 [au] C. Minakshi: 5
 [au/gb] ERR inauthor:"D. C. Sircar" Google Books quota exhausted for this run
-[au] D. C. Sircar: 30
+[au] D. C. Sircar: 35
 [au/gb] ERR inauthor:"N. Subrahmanian" Google Books quota exhausted for this run
 [au] N. Subrahmanian: 35
 [au/gb] ERR inauthor:"R. Tirumalai" Google Books quota exhausted for this run
 [au] R. Tirumalai: 8
 [au/gb] ERR inauthor:"S. Krishnaswami Aiyangar" Google Books quota exhausted for this run
-[au] S. Krishnaswami Aiyangar: 10
+[au] S. Krishnaswami Aiyangar: 11
 [au/gb] ERR inauthor:"M. Raghava Iyengar" Google Books quota exhausted for this run
 [au/gb] ERR inauthor:"மு. இராகவையங்கார்" Google Books quota exhausted for this run
 [au] M. Raghava Iyengar: 5
@@ -208,7 +208,7 @@
 [au] M. Senthilselvakumaran: 0
 [au/gb] ERR inauthor:"V. Veeraraghavan" Google Books quota exhausted for this run
 [au/gb] ERR inauthor:"வீரராகவன்" Google Books quota exhausted for this run
-[au] V. Veeraraghavan: 9
+[au] V. Veeraraghavan: 11
 [au/gb] ERR inauthor:"Pon. Venkatesan" Google Books quota exhausted for this run
 [au/gb] ERR inauthor:"பொன். வெங்கடேசன்" Google Books quota exhausted for this run
 [au] Pon. Venkatesan: 1
@@ -285,27 +285,27 @@
 [au/gb] ERR inpublisher:"Tamil Heritage Foundation" Google Books quota exhausted for this run
 [au] publisher Tamil Heritage Foundation: 1
 [au/gb] ERR inpublisher:"International Institute of Tamil Studies" Google Books quota exhausted for this run
-[au] publisher International Institute of Tamil Studies: 15
+[au] publisher International Institute of Tamil Studies: 13
 [au/gb] ERR inpublisher:"Central Institute of Classical Tamil" Google Books quota exhausted for this run
-[au] publisher Central Institute of Classical Tamil: 2
+[au] publisher Central Institute of Classical Tamil: 1
 [au/gb] ERR inpublisher:"Institute of Asian Studies Chennai" Google Books quota exhausted for this run
 [au] publisher Institute of Asian Studies Chennai: 1
 [au/gb] ERR inpublisher:"Archaeological Survey of India" Google Books quota exhausted for this run
-[au] publisher Archaeological Survey of India: 57
+[au] publisher Archaeological Survey of India: 67
 [au/gb] ERR inpublisher:"Government Museum Chennai" Google Books quota exhausted for this run
 [au] publisher Government Museum Chennai: 34
 [au/gb] ERR inpublisher:"Government Oriental Manuscripts Library" Google Books quota exhausted for this run
-[au] publisher Government Oriental Manuscripts Library: 174
+[au] publisher Government Oriental Manuscripts Library: 193
 [au/gb] ERR inpublisher:"Tanjore Maharaja Serfoji's Sarasvati Mahal Library" Google Books quota exhausted for this run
 [au] publisher Tanjore Maharaja Serfoji's Sarasvati Mahal Library: 29
 [au/gb] ERR inpublisher:"South Indian Numismatic Society" Google Books quota exhausted for this run
 [au] publisher South Indian Numismatic Society: 1
 [au/gb] ERR inpublisher:"Garnet Publishers" Google Books quota exhausted for this run
-[au] publisher Garnet Publishers: 4
+[au] publisher Garnet Publishers: 3
 [au/gb] ERR inpublisher:"Institut français de Pondichéry" Google Books quota exhausted for this run
-[au] publisher Institut français de Pondichéry: 5
+[au] publisher Institut français de Pondichéry: 1
 [au/gb] ERR inpublisher:"École française d'Extrême-Orient" Google Books quota exhausted for this run
-[au] publisher École française d'Extrême-Orient: 7
-[au] saved 2068 records
-[au] took 643s
-total 643s
+[au] publisher École française d'Extrême-Orient: 1
+[au] saved 2118 records
+[au] took 568s
+total 568s
