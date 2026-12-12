@@ -141,10 +141,10 @@
 [ia]    17  title:(inscriptions Tamil Nadu)
 [ia]     0  (title:("Tamilnadu inscriptions") OR subject:("Tamilnadu inscriptions"))
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
-[ia]   226  title:(South Indian inscriptions)
-[ia]    38  title:(South Indian epigraphy)
+[ia]   228  title:(South Indian inscriptions)
+[ia]    39  title:(South Indian epigraphy)
 [ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
-[ia]   202  title:(annual report epigraphy)
+[ia]   205  title:(annual report epigraphy)
 [ia]    54  title:(topographical list inscriptions)
 [ia]     8  title:(district inscriptions Tamil)
 [ia]    15  title:(temple inscriptions Tamil)
@@ -190,10 +190,10 @@
 [ia]     0  title:(Jaina inscriptions Tamil Nadu)
 [ia]     4  title:(Tamil graffiti potsherds)
 [ia]     0  title:(Sri Lanka Tamil inscriptions)
-[ia]   190  title:(Annual Report on Indian Epigraphy)
-[ia]    28  title:(Annual Report on South Indian Epigraphy)
+[ia]   193  title:(Annual Report on Indian Epigraphy)
+[ia]    29  title:(Annual Report on South Indian Epigraphy)
 [ia]     0  title:(Annual report on epigraphy Madras)
-[ia]   202  title:(Report on epigraphy)
+[ia]   205  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
 [ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18716
-[ia] relevant: 7535
-[ia] 7535 reused, enriching 0 new items via metadata API
-[ia] saved 7535 records
-[ia] took 500s
-total 500s
+[ia] raw unique hits: 18721
+[ia] relevant: 7540
+[ia] 7535 reused, enriching 5 new items via metadata API
+[ia] saved 7540 records
+[ia] took 457s
+total 457s

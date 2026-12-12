@@ -1,28 +1,28 @@
 {
-"generated": "2026-12-11",
-"count": 4701,
-"with_author": 3185,
-"with_publisher": 2916,
-"with_year": 3277,
-"open_access": 2863,
-"with_download": 2394,
+"generated": "2026-12-12",
+"count": 4704,
+"with_author": 3186,
+"with_publisher": 2920,
+"with_year": 3280,
+"open_access": 2866,
+"with_download": 2397,
 "heritage_records": 4263,
 "with_buy": 0,
 "access": {
-"open": 2863,
+"open": 2866,
 "catalogue": 1649,
 "": 46,
 "open-us": 100,
 "borrow": 43
 },
 "sources": {
-"Internet Archive": 2338,
+"Internet Archive": 2339,
 "Noolaham": 196,
 "Open Library": 1234,
 "Curated": 206,
 "OpenAlex": 382,
 "HathiTrust": 1222,
-"Wikimedia Commons": 226,
+"Wikimedia Commons": 227,
 "Tamil Wikisource": 106,
 "Online text": 43,
 "English Wikisource": 77,
@@ -37,7 +37,7 @@
 "ASI": {
 "en": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
 "ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
-"count": 576
+"count": 578
 },
 "TNS": {
 "en": "Inscription Corpora: Tamil Nadu State, District & Temple",
@@ -82,7 +82,7 @@
 "DYN": {
 "en": "Tamil Dynasties & Political History",
 "ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
-"count": 314
+"count": 315
 },
 "LOC": {
 "en": "Local, District & Temple History",
@@ -5786,6 +5786,67 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011090",
+"category": "ASI",
+"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
+"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
+"title": "Annual report on Indian epigraphy (IA 31761123499154)",
+"title_ta": "",
+"title_en": "Annual report on Indian epigraphy (IA 31761123499154)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "1761",
+"period": "1800–1899 (Colonial, early)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "open",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
+"buy_url": "",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
+"copies": [
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf"
+}
+],
+"other_source_urls": [
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf"
+],
+"sources": [
+"Wikimedia Commons"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-12"
+},
+{
 "id": "TB-001811",
 "category": "ASI",
 "category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
@@ -11227,12 +11288,17 @@
 "pdf": ""
 },
 {
+"read": "https://archive.org/details/mpl.411.7548.aan.1127",
+"pdf": "https://archive.org/download/mpl.411.7548.aan.1127/mpl.411.7548.aan.1127.pdf"
+},
+{
 "read": "https://archive.org/details/annual-report-on-indian-epigraphy-1927-1928",
 "pdf": "https://archive.org/download/annual-report-on-indian-epigraphy-1927-1928/Annual_Report_on_Indian_Epigraphy_1927-1928.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/dli.csl.7835",
+"https://archive.org/details/mpl.411.7548.aan.1127",
 "https://archive.org/details/annual-report-on-indian-epigraphy-1927-1928"
 ],
 "sources": [
@@ -12534,7 +12600,7 @@
 "alt_title": "Annual report on South-Indian epigraphy — 1926/27-1929/30",
 "authors": "",
 "authors_roman": "",
-"publisher": "",
+"publisher": "The Director General Archaeological Of India",
 "publisher_roman": "",
 "place": "",
 "year": "1929",
@@ -12555,10 +12621,15 @@
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=nyp.33433096883735",
 "pdf": ""
+},
+{
+"read": "https://archive.org/details/mpl.411.75405.ann.8955",
+"pdf": "https://archive.org/download/mpl.411.75405.ann.8955/mpl.411.75405.ann.8955.pdf"
 }
 ],
 "other_source_urls": [
-"https://archive.org/details/annual-report-on-indian-epigraphy-1926-1927"
+"https://archive.org/details/annual-report-on-indian-epigraphy-1926-1927",
+"https://archive.org/details/mpl.411.75405.ann.8955"
 ],
 "sources": [
 "HathiTrust",
@@ -17870,6 +17941,45 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011091",
+"category": "ASI",
+"category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
+"category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
+"title": "Department Of Archaeology Annual Report On Indian Epigraphy For 1956-57",
+"title_ta": "",
+"title_en": "Department Of Archaeology Annual Report On Indian Epigraphy For 1956-57",
+"title_en_note": "",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "The Manager Of Publications, Delhi",
+"publisher_roman": "",
+"place": "",
+"year": "1963",
+"period": "1947–1990 (Post-independence)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.75405.ann.4433",
+"download_url": "https://archive.org/download/mpl.411.75405.ann.4433/mpl.411.75405.ann.4433.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/mpl.411.75405.ann.4433",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-12"
+},
+{
 "id": "TB-002140",
 "category": "ASI",
 "category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
@@ -18704,6 +18814,10 @@
 "source_url": "https://catalog.hathitrust.org/Record/001266269",
 "copies": [
 {
+"read": "https://archive.org/details/mpl.411.7548sou.17.8968",
+"pdf": "https://archive.org/download/mpl.411.7548sou.17.8968/mpl.411.7548sou.17.8968.pdf"
+},
+{
 "read": "https://archive.org/details/south-indian-inscriptions-vol-17",
 "pdf": "https://archive.org/download/south-indian-inscriptions-vol-17/South%20Indian%20Inscriptions%20Vol_17.pdf"
 },
@@ -18714,6 +18828,7 @@
 ],
 "other_source_urls": [
 "https://archive.org/details/in.ernet.dli.2015.533515",
+"https://archive.org/details/mpl.411.7548sou.17.8968",
 "https://archive.org/details/south-indian-inscriptions-vol-17",
 "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/index.html"
 ],
@@ -21406,12 +21521,12 @@
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._1_January_1971.pdf"
 },
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._6_April_1972.pdf"
-},
-{
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._7_January_1973.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._7_January_1973.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._6_April_1972.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf",
@@ -21425,8 +21540,8 @@
 "other_source_urls": [
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._7_January_1973.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf"
 ],
 "sources": [
@@ -22117,6 +22232,10 @@
 "pdf": ""
 },
 {
+"read": "https://archive.org/details/mpl.411.7548.sou.16.6095",
+"pdf": "https://archive.org/download/mpl.411.7548.sou.16.6095/mpl.411.7548.sou.16.6095.pdf"
+},
+{
 "read": "https://archive.org/details/south-indian-inscriptions-vol-16",
 "pdf": "https://archive.org/download/south-indian-inscriptions-vol-16/South%20Indian%20Inscriptions%20Vol_16.pdf"
 },
@@ -22127,6 +22246,7 @@
 ],
 "other_source_urls": [
 "https://catalog.hathitrust.org/Record/001266269",
+"https://archive.org/details/mpl.411.7548.sou.16.6095",
 "https://archive.org/details/south-indian-inscriptions-vol-16",
 "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_16/index.html"
 ],
@@ -22486,12 +22606,12 @@
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._6_July_1974.pdf"
 },
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._5_April_1974.pdf"
-},
-{
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._3_October_1973.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._5_April_1974.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._4_January_1974.pdf",
@@ -22501,8 +22621,8 @@
 "other_source_urls": [
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._6_July_1974.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._4_January_1974.pdf"
 ],
 "sources": [
@@ -32231,8 +32351,8 @@
 "other_source_urls": [
 "https://archive.org/details/elementssouthin05burngoog",
 "https://archive.org/details/elementssouthin06burngoog",
-"https://doi.org/10.1017/cbo9781139192187",
-"https://ci.nii.ac.jp/ncid/BA57095689"
+"https://ci.nii.ac.jp/ncid/BA57095689",
+"https://doi.org/10.1017/cbo9781139192187"
 ],
 "sources": [
 "Internet Archive",
@@ -39295,7 +39415,7 @@
 "isbn": "",
 "pages": "",
 "notes": "Coimbatore Mavatta Kalvettugal Thogudi 1",
-"subjects": "Coimbatore; Kalvettugal",
+"subjects": "Tamil Inscriptions; Sources; History",
 "access": "open",
 "read_url": "https://tamildigitallibrary.in/Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-10643-%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%A4%E0%AF%8A%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%BF%20-%201",
 "download_url": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf",
@@ -39311,19 +39431,19 @@
 "pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf"
 },
 {
-"read": "https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
-"pdf": "https://archive.org/download/coimbatore-mavatta-kalvettugal-thogudi-1/Coimbatore%20Mavatta%20Kalvettugal%20-%20Thogudi%201.pdf"
-},
-{
 "read": "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
 "pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D.pdf"
+},
+{
+"read": "https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
+"pdf": "https://archive.org/download/coimbatore-mavatta-kalvettugal-thogudi-1/Coimbatore%20Mavatta%20Kalvettugal%20-%20Thogudi%201.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1",
-"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
-"https://openlibrary.org/works/OL18734808W"
+"https://openlibrary.org/works/OL18734808W",
+"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1"
 ],
 "sources": [
 "Curated",
@@ -40280,7 +40400,7 @@
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Humanities; Art",
+"subjects": "Art; Humanities; History",
 "access": "catalogue",
 "read_url": "",
 "download_url": "",
@@ -49900,14 +50020,14 @@
 "source_url": "https://iberlibro.com/9780674012271/Early-Tamil-Epigraphy-Earlist-Times-0674012275/plp",
 "copies": [],
 "other_source_urls": [
+"https://openlibrary.org/works/OL6791052W",
 "https://catalog.hathitrust.org/Record/003868649",
-"https://openlibrary.org/works/OL6791053W",
-"https://openlibrary.org/works/OL6791052W"
+"https://openlibrary.org/works/OL6791053W"
 ],
 "sources": [
 "Curated",
-"HathiTrust",
-"Open Library"
+"Open Library",
+"HathiTrust"
 ],
 "curated": true,
 "scholar": "Iravatham Mahadevan",
@@ -65712,14 +65832,14 @@
 "source_url": "http://ci.nii.ac.jp/ncid/BA39561815",
 "copies": [],
 "other_source_urls": [
-"https://catalog.hathitrust.org/Record/000605403",
-"https://openlibrary.org/works/OL344117W"
+"https://openlibrary.org/works/OL344117W",
+"https://catalog.hathitrust.org/Record/000605403"
 ],
 "sources": [
 "Curated",
 "OpenAlex",
-"HathiTrust",
-"Open Library"
+"Open Library",
+"HathiTrust"
 ],
 "curated": true,
 "scholar": "S. R. Balasubrahmanyam",
@@ -78664,8 +78784,7 @@
 "https://archive.org/details/in.gov.ignca.35372"
 ],
 "sources": [
-"Internet Archive",
-"OpenAlex"
+"Internet Archive"
 ],
 "curated": false,
 "scholar": "",
@@ -78757,6 +78876,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-29"
+},
+{
+"id": "TB-011092",
+"category": "DYN",
+"category_name": "Tamil Dynasties & Political History",
+"category_name_ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
+"title": "Madras University Historical Series 3: History of the Pallavas of Kanchi",
+"title_ta": "",
+"title_en": "Madras University Historical Series 3: History of the Pallavas of Kanchi",
+"title_en_note": "",
+"alt_title": "",
+"authors": "R. Gopalan",
+"authors_roman": "",
+"publisher": "North Eastern Hill University",
+"publisher_roman": "",
+"place": "",
+"year": "1928",
+"period": "1900–1946 (Colonial, late)",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "Environmental science",
+"access": "open",
+"read_url": "https://zenodo.org/records/3375200/files/Gopalan%201928.pdf",
+"download_url": "https://zenodo.org/records/3375200/files/Gopalan%201928.pdf",
+"buy_url": "",
+"source_url": "https://doi.org/10.5281/zenodo.3375199",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"OpenAlex"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-12"
 },
 {
 "id": "TB-011053",
@@ -152297,7 +152455,7 @@
 "alt_title": "",
 "authors": "T. Ponnambalam Pillai",
 "authors_roman": "",
-"publisher": "",
+"publisher": "National Institute of Informatics",
 "publisher_roman": "",
 "place": "",
 "year": "2004",
@@ -152313,7 +152471,7 @@
 "read_url": "",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://ci.nii.ac.jp/ncid/BA72589549",
+"source_url": "https://tufs.repo.nii.ac.jp/records/29634",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -155222,7 +155380,7 @@
 "place": "",
 "year": "1915",
 "period": "1900–1946 (Colonial, late)",
-"language": "Te",
+"language": "English",
 "type": "Book",
 "series": "",
 "isbn": "",
@@ -155233,10 +155391,9 @@
 "read_url": "http://hdl.handle.net/2027/umn.31951d00194440i",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://ci.nii.ac.jp/ncid/BA65717911",
+"source_url": "https://tufs.repo.nii.ac.jp/records/28416",
 "copies": [],
 "other_source_urls": [
-"https://tufs.repo.nii.ac.jp/records/28416",
 "http://hdl.handle.net/2027/umn.31951d00194440i"
 ],
 "sources": [
@@ -159358,10 +159515,9 @@
 }
 ],
 "other_source_urls": [
-"https://ci.nii.ac.jp/ncid/BA19601520",
+"https://tufs.repo.nii.ac.jp/records/28389",
 "https://openlibrary.org/works/OL23180736W",
-"https://catalog.hathitrust.org/Record/002571964",
-"https://tufs.repo.nii.ac.jp/records/28389"
+"https://catalog.hathitrust.org/Record/002571964"
 ],
 "sources": [
 "Internet Archive",
@@ -165895,34 +166051,34 @@
 "added": "2026-10-20"
 },
 {
-"id": "TB-001427",
+"id": "TB-004236",
 "category": "REF",
 "category_name": "Reference: Catalogues, Lists & Glossaries",
 "category_name_ta": "பட்டியல்கள், சொல்லகராதிகள்",
-"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_ta": "",
-"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915",
+"title_en": "A topographical list of the inscriptions of the Madras Presidency, collected till 1915 : with notes and references / by V. Rangacharya — v.1",
 "title_en_note": "",
 "alt_title": "",
-"authors": "V. Rangacharya",
+"authors": "Rangacharya, V",
 "authors_roman": "",
-"publisher": "Supt., Govt. Press; Asian Educational Services",
+"publisher": "Govt. Press",
 "publisher_roman": "",
-"place": "Madras; New Delhi",
+"place": "Supt.",
 "year": "1919",
 "period": "1900–1946 (Colonial, late)",
 "language": "English",
 "type": "Book",
-"series": "",
+"series": "v.1",
 "isbn": "",
 "pages": "",
 "notes": "",
-"subjects": "Sources; History; Inscriptions",
+"subjects": "History; Archaeology; Geography; Period (music); Cartography; Feature (linguistics); Ancient history; Legibility; Visual arts; Line drawings",
 "access": "open-us",
 "read_url": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626733",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://openlibrary.org/works/OL1771999W",
+"source_url": "https://catalog.hathitrust.org/Record/101683630",
 "copies": [
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=uiug.30112078626576",
@@ -165934,13 +166090,13 @@
 }
 ],
 "other_source_urls": [
-"https://catalog.hathitrust.org/Record/101683630",
-"https://tufs.repo.nii.ac.jp/records/29025"
+"https://tufs.repo.nii.ac.jp/records/29025",
+"https://openlibrary.org/works/OL1771999W"
 ],
 "sources": [
-"Open Library",
 "HathiTrust",
-"OpenAlex"
+"OpenAlex",
+"Open Library"
 ],
 "curated": false,
 "scholar": "V. Rangacharya",
