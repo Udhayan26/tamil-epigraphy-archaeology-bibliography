@@ -101649,8 +101649,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.sou.16.6095/mpl.411.7548.sou.16.6095.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "420"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -101711,6 +101710,26 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "mpl.411.7548.sou.9.8799",
+"title": "South Indian Inscriptions Vol IX Part I",
+"alt_title": "",
+"authors": "",
+"publisher": "The Director General Archaeological",
+"place": "",
+"year": "1986",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.7548.sou.9.8799",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.sou.9.8799",
+"download_url": "https://archive.org/download/mpl.411.7548.sou.9.8799/mpl.411.7548.sou.9.8799.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
+"enriched": true,
+"imagecount": "424"
+},
+{
+"source": "Internet Archive",
 "source_id": "mpl.411.7548sou.17.8968",
 "title": "South Indian Inscriptions Vol XVII",
 "alt_title": "",
@@ -101726,8 +101745,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548sou.17.8968/mpl.411.7548sou.17.8968.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "458"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -103969,8 +103987,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.aan.1127/mpl.411.7548.aan.1127.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "740"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113413,8 +113430,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.4433/mpl.411.75405.ann.4433.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "470"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -113433,8 +113449,7 @@
 "download_url": "https://archive.org/download/mpl.411.75405.ann.8955/mpl.411.75405.ann.8955.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "482"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -126334,7 +126349,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/epigraphiacarnat01myso",
 "download_url": "https://archive.org/download/epigraphiacarnat01myso/epigraphiacarnat01myso.pdf",
-"collection": "internetarchivebooks; toronto; fav-anilkumarml; fav-auh_soj; fav-hetish_umashankar; fav-mpnarahari; fav-ramesh_gs",
+"collection": "internetarchivebooks; toronto; fav-ramesh_gs; fav-anilkumarml; fav-mpnarahari; fav-auh_soj; fav-hetish_umashankar",
 "description": "Editor and imprint vary; Vol. 2, Rev. ed., by R. Narasimhachar; Vol. 1 without series note; 26 45 52",
 "enriched": true
 },
