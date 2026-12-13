@@ -100640,7 +100640,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.104274",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.104274/2015.104274.South-Indian-Inscriptions-Texts-Vol9-Pt1.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-rakku; fav-b_gavisiddappa; fav-tirumala_reddy; fav-kalanidhi_nidhi; fav-hetish_umashankar",
+"collection": "digitallibraryindia; JaiGyan; fav-rakku; fav-tirumala_reddy; fav-kalanidhi_nidhi; fav-hetish_umashankar",
 "description": "Book Source: Digital Library of India Item 2015.104274 dc.contributor.author: Sastri, R.shama dc.date.accessioned: 2015-07-01T18:33:47Z dc.date.available: 2015-07-01T18:33:47Z dc.date.digitalpublicationdate: 0000-00-00 dc.date.citation: 1939 dc.identifier.barcode: 99999990037357 dc.identifier.origpath: /data8/upload/0234/640 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/104274 dc.description.scanningcentre: IGNCA, Delhi dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 412 dc.format.mimetype: application/pdf dc.language.iso: English",
 "enriched": true
 },
@@ -101725,8 +101725,7 @@
 "download_url": "https://archive.org/download/mpl.411.7548.sou.9.8799/mpl.411.7548.sou.9.8799.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "424"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -127071,7 +127070,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/epigraphiacarnaticavol4part2_511_A",
 "download_url": "https://archive.org/download/epigraphiacarnaticavol4part2_511_A/Epigraphia%20Carnatica%20-%20Vol-4-Part-2.pdf",
-"collection": "digitallibraryindia; JaiGyan",
+"collection": "digitallibraryindia; JaiGyan; fav-ramesh_gs",
 "description": "'Epigraphia Carnatica - Vol-4-Part-2'",
 "enriched": true
 },
@@ -127166,7 +127165,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.294460",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.294460/2015.294460.Epigraphia-Carnatica.pdf",
-"collection": "digitallibraryindia; JaiGyan",
+"collection": "digitallibraryindia; JaiGyan; fav-ramesh_gs",
 "description": "Book Source: Digital Library of India Item 2015.294460 dc.contributor.author: Rice, B. Lewis dc.date.accessioned: 2015-08-08T20:40:24Z dc.date.available: 2015-08-08T20:40:24Z dc.date.digitalpublicationdate: 2007/10/03 dc.date.citation: 1902 dc.identifier.barcode: 04990010198669 dc.identifier.origpath: /data2/upload/0052/821 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/294460 dc.description.scannerno: Asiatic_01 dc.description.scanningcentre: C-DAK, Kolkata dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 838 dc.format.mimetype: ap",
 "enriched": true
 },
@@ -127375,7 +127374,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/india.history.resource.75351",
 "download_url": "https://archive.org/download/india.history.resource.75351/75351.pdf",
-"collection": "IndiaHistory; JaiGyan",
+"collection": "IndiaHistory; JaiGyan; fav-ramesh_gs",
 "description": "",
 "enriched": true
 },
