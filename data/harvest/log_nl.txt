@@ -59,41 +59,41 @@
 [nl] தமிழ்க் கல்வெட்டுகள்: titles so far 110
 [nl] கோயில் கல்வெட்டுகள்: titles so far 160
 [nl] தமிழக வரலாறு: titles so far 161
-[nl] தமிழ்நாட்டு வரலாறு: titles so far 391
-[nl] தமிழர் வரலாறு: titles so far 394
-[nl] சோழர் வரலாறு: titles so far 394
-[nl] பாண்டியர் வரலாறு: titles so far 394
-[nl] பல்லவர் வரலாறு: titles so far 394
-[nl] சேரர் வரலாறு: titles so far 394
-[nl] களப்பிரர்: titles so far 394
-[nl] நாயக்கர் வரலாறு: titles so far 394
-[nl] சேதுபதி: titles so far 397
-[nl] தொண்டைமான்: titles so far 397
-[nl] மராட்டியர் வரலாறு: titles so far 397
-[nl] விஜயநகர: titles so far 397
-[nl] சங்ககால வரலாறு: titles so far 397
-[nl] சங்க காலத் தமிழகம்: titles so far 397
-[nl] கொங்கு நாட்டு வரலாறு: titles so far 397
-[nl] பாளையக்காரர்: titles so far 397
-[nl] ஊர் வரலாறு: titles so far 397
-[nl] மாவட்ட வரலாறு: titles so far 397
-[nl] தல வரலாறு: titles so far 398
-[nl] தலவரலாறு: titles so far 399
-[nl] கோயில் வரலாறு: titles so far 399
-[nl] ஈழத் தமிழர் வரலாறு: titles so far 399
-[nl] யாழ்ப்பாண வரலாறு: titles so far 400
-[nl] மெய்க்கீர்த்தி: titles so far 400
-[nl] வரலாற்று ஆய்வு: titles so far 401
-[nl] தமிழக சமூக வரலாறு: titles so far 401
-[nl] தமிழகப் பொருளாதார வரலாறு: titles so far 401
-[nl] கடல் வணிகம்: titles so far 401
-[nl] epigraphy: titles so far 402
-[nl] inscriptions: titles so far 414
-[nl] archaeology: titles so far 420
-[nl] excavation: titles so far 420
-[nl] hero stone: titles so far 420
-[nl] Brahmi: titles so far 420
-[nl] fetching content of 420 pages
-[nl] saved 164 records
-[nl] took 239s
-total 239s
+[nl] தமிழ்நாட்டு வரலாறு: titles so far 350
+[nl] தமிழர் வரலாறு: titles so far 354
+[nl] சோழர் வரலாறு: titles so far 354
+[nl] பாண்டியர் வரலாறு: titles so far 354
+[nl] பல்லவர் வரலாறு: titles so far 354
+[nl] சேரர் வரலாறு: titles so far 354
+[nl] களப்பிரர்: titles so far 354
+[nl] நாயக்கர் வரலாறு: titles so far 354
+[nl] சேதுபதி: titles so far 357
+[nl] தொண்டைமான்: titles so far 357
+[nl] மராட்டியர் வரலாறு: titles so far 357
+[nl] விஜயநகர: titles so far 357
+[nl] சங்ககால வரலாறு: titles so far 357
+[nl] சங்க காலத் தமிழகம்: titles so far 357
+[nl] கொங்கு நாட்டு வரலாறு: titles so far 357
+[nl] பாளையக்காரர்: titles so far 357
+[nl] ஊர் வரலாறு: titles so far 357
+[nl] மாவட்ட வரலாறு: titles so far 357
+[nl] தல வரலாறு: titles so far 357
+[nl] தலவரலாறு: titles so far 358
+[nl] கோயில் வரலாறு: titles so far 358
+[nl] ஈழத் தமிழர் வரலாறு: titles so far 358
+[nl] யாழ்ப்பாண வரலாறு: titles so far 359
+[nl] மெய்க்கீர்த்தி: titles so far 359
+[nl] வரலாற்று ஆய்வு: titles so far 360
+[nl] தமிழக சமூக வரலாறு: titles so far 360
+[nl] தமிழகப் பொருளாதார வரலாறு: titles so far 360
+[nl] கடல் வணிகம்: titles so far 360
+[nl] epigraphy: titles so far 361
+[nl] inscriptions: titles so far 373
+[nl] archaeology: titles so far 379
+[nl] excavation: titles so far 379
+[nl] hero stone: titles so far 379
+[nl] Brahmi: titles so far 379
+[nl] fetching content of 379 pages
+[nl] saved 152 records
+[nl] took 357s
+total 357s
