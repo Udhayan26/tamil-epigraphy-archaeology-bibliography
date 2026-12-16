@@ -99,7 +99,7 @@
 [ia]     2  title:(seppedukal*)
 [ia]     0  title:(ceppetu*)
 [ia]     0  title:(ceppetukal*)
-[ia]     1  title:(nadukal*)
+[ia]     2  title:(nadukal*)
 [ia]     2  title:(nadukarkal*)
 [ia]     0  title:(natukal*)
 [ia]     0  title:(natukarkal*)
@@ -306,9 +306,9 @@
 [ia]    11  (title:("Tamilakam") OR subject:("Tamilakam"))
 [ia]     3  subject:("Inscriptions, Tamil")
 [ia]   229  subject:("Tamil language")
-[ia]  4886  subject:("Inscriptions")
+[ia]  4890  subject:("Inscriptions")
 [ia]    75  subject:("Tamil Nadu (India)")
-[ia]  3611  subject:("Excavations (Archaeology)")
+[ia]  3612  subject:("Excavations (Archaeology)")
 [ia]     4  subject:("Hero stones")
 [ia]     3  subject:("Memorial stones")
 [ia]   173  subject:("Rock paintings")
@@ -318,7 +318,7 @@
 [ia]     0  subject:("Coins, Tamil")
 [ia]   262  subject:("Megalithic monuments")
 [ia]     0  subject:("Inscriptions, Dravidian")
-[ia]  4886  subject:("Inscriptions")
+[ia]  4890  subject:("Inscriptions")
 [ia]     0  subject:("Paleography, Tamil")
 [ia]     0  collection:(tamildigitallibrary) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia]  1279  collection:(digitallibraryindia) AND (title:(inscriptions OR epigraphy OR archaeology OR e
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18722
-[ia] relevant: 7541
-[ia] 7541 reused, enriching 0 new items via metadata API
-[ia] saved 7541 records
+[ia] raw unique hits: 18728
+[ia] relevant: 7542
+[ia] 7541 reused, enriching 1 new items via metadata API
+[ia] saved 7542 records
 [ia] took 479s
 total 479s

@@ -23327,7 +23327,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.6130-itlll-aavnnm",
 "download_url": "https://archive.org/download/tdl.6130-itlll-aavnnm/TVA_PRL_0006130_%E0%AE%86%E0%AE%B5%E0%AE%A3%E0%AE%AE%E0%AF%8D_1999.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan; fav-rakku",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-tzjckyfo6; fav-rakku",
 "description": "Keywords: கல்வெட்டுகள், தமிழ் பிராமிக் கல்வெட்டு, முருகன் சிற்பக் கல்வெட்டு, அய்யனார் சிற்பக் கல்வெட்டு, நடுகல் கல்வெட்டு, அரங்காபுரம் கல்வெட்டு, உத்தமபாளையம் செப்பேடு, தேவராயர் கல்வெட்டு",
 "enriched": true
 },
@@ -95686,6 +95686,26 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "ang.nadukalaakka0000gane",
+"title": "Nadukala Akka",
+"alt_title": "",
+"authors": "Ganesha Sharma",
+"publisher": "Nethravati Prakashana",
+"place": "",
+"year": "1960",
+"language": "Kan",
+"subjects": "",
+"url": "https://archive.org/details/ang.nadukalaakka0000gane",
+"access": "open",
+"read_url": "https://archive.org/details/ang.nadukalaakka0000gane",
+"download_url": "https://archive.org/download/ang.nadukalaakka0000gane/ang.nadukalaakka0000gane.pdf",
+"collection": "ServantsOfKnowledge; JaiGyan",
+"description": "",
+"enriched": true,
+"imagecount": "62"
+},
+{
+"source": "Internet Archive",
 "source_id": "nadukal_sirukathaigal_1",
 "title": "nadukal_sirukathaigal_1",
 "alt_title": "",
@@ -101381,7 +101401,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.gov.ignca.73014",
 "download_url": "https://archive.org/download/in.gov.ignca.73014/73014.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-_s_159; fav-akshitaaaa; fav-b9_hummingbird_hovering; fav-bhattacharya_apurba; fav-kalanidhi_nidhi; fav-rakku; fav-surya_devananda; fav-tirumala_reddy; fav-vinsax",
+"collection": "digitallibraryindia; JaiGyan; fav-b9_hummingbird_hovering; fav-vinsax; fav-akshitaaaa; fav-rakku; fav-bhattacharya_apurba; fav-kalanidhi_nidhi; fav-surya_devananda; fav-tirumala_reddy; fav-_s_159",
 "description": "Book from the Archaeological Survey of India Central Archaeological Library, New Delhi Book Number: 73014 Book Title: South Indian Inscriptions vol.4 Book Author: Book Language: English Number of Pages: 540 Publisher: Archaeological Survey of India; New Delhi;1986 Subject: Tribes, India; Indians; Clans, India Source URL: http://asi.nic.in/asi_books/73014.pdf Year: 1986",
 "enriched": true
 },
@@ -106036,7 +106056,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/epigraphiaindica014772mbp",
 "download_url": "https://archive.org/download/epigraphiaindica014772mbp/epigraphiaindica014772mbp.pdf",
-"collection": "universallibrary; fav-anannya; fav-lucke133; fav-pustakalaya; fav-the_hindu_guy",
+"collection": "universallibrary; fav-anannya; fav-pustakalaya; fav-rahulsharma4931; fav-lucke133; fav-the_hindu_guy",
 "description": "",
 "enriched": true
 },
@@ -114016,7 +114036,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.13359-annual-report-on-indian-epigraphy-1960-1961",
 "download_url": "https://archive.org/download/tdl.13359-annual-report-on-indian-epigraphy-1960-1961/TVA_BOK_0013359_Annual_Report_On_Indian_Epigraphy.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-rahulsharma4931",
 "description": "Keywords: Typographical Index- Dynastic Index- List of Copper Plates- List of Inscriptions on Stone and Other Materials- List of Photographs-",
 "enriched": true
 },
@@ -121104,7 +121124,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.207417",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.207417/2015.207417.The-Indian.pdf",
-"collection": "digitallibraryindia; JaiGyan",
+"collection": "digitallibraryindia; JaiGyan; fav-rahulsharma4931",
 "description": "Book Source: Digital Library of India Item 2015.207417 dc.contributor.author: Temple Richard Carnac dc.date.accessioned: 2015-07-09T15:10:59Z dc.date.available: 2015-07-09T15:10:59Z dc.date.digitalpublicationdate: 2004-01-02 dc.date.citation: 1905 dc.identifier: Librarian, Rashtrapati Bhavan dc.identifier.barcode: 6010010076499 dc.identifier.origpath: /data_copy/upload/0076/504 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/207417 dc.description.scanningcentre: Rashtrapati Bhavan Library dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpag",
 "enriched": true
 },
