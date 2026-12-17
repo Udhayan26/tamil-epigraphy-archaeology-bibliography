@@ -331,5 +331,5 @@
 [ia] relevant: 7542
 [ia] 7542 reused, enriching 0 new items via metadata API
 [ia] saved 7542 records
-[ia] took 488s
-total 488s
+[ia] took 2291s
+total 2291s
