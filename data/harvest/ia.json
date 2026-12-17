@@ -99062,7 +99062,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.34593",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.34593/2015.34593.South-indian-Inscriptions-Tamil-Inscriptions-Of-Rajaraja-Rajendra-chola-And-Others-In-The-Rajarajesvara-Temple-At-Tanjavur.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-aeve; fav-b9joker108; fav-crbsram; fav-jithu5; fav-joseph_muthuraj; fav-jsgsisbisjsj; fav-malaisp; fav-mathias_sebastian_rosas_perez; fav-mythologymaniac; fav-palanip",
+"collection": "digitallibraryindia; JaiGyan; fav-rakku; fav-mathias_sebastian_rosas_perez; fav-thenral22; fav-malaisp; fav-mythologymaniac; fav-crbsram; fav-user_66985; fav-palanipriya; fav-aeve; fav-jsgsisbisjsj; f",
 "description": "Book Source: Digital Library of India Item 2015.34593 dc.contributor.author: Hultzsch, E. dc.date.accessioned: 2015-06-25T17:57:36Z dc.date.available: 2015-06-25T17:57:36Z dc.date.digitalpublicationdate: 2009-10-30 dc.date.citation: 1891 dc.identifier.barcode: 99999990228666 dc.identifier.origpath: /data3/upload/0082/897 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/34593 dc.description.scanningcentre: Banasthali University dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 134 dc.format.mimetype: application/pdf dc.language.iso: Eng",
 "enriched": true
 },
@@ -108525,7 +108525,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.ernet.dli.2015.70159",
 "download_url": "https://archive.org/download/in.ernet.dli.2015.70159/2015.70159.Epigraphia-Indica-Vol-18.pdf",
-"collection": "digitallibraryindia; JaiGyan",
+"collection": "digitallibraryindia; JaiGyan; fav-rahulsharma4931",
 "description": "Book Source: Digital Library of India Item 2015.70159 dc.contributor.author: Sastri, H.krishna dc.date.accessioned: 2015-06-30T02:04:45Z dc.date.available: 2015-06-30T02:04:45Z dc.date.copyrightexpirydate: 0000-00-00 dc.date.digitalpublicationdate: 2010-06-00 dc.date.citation: 1925 dc.identifier.barcode: 99999990270635 dc.identifier.origpath: /data6/upload/0123/437 dc.identifier.copyno: 1 dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/70159 dc.description.scanningcentre: Banasthali University dc.description.main: 1 dc.description.tagged: 0 dc.description.totalpages: 507 dc.format.m",
 "enriched": true
 },
@@ -108810,7 +108810,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.gov.ignca.49834",
 "download_url": "https://archive.org/download/in.gov.ignca.49834/49834.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-jithu5; fav-prabhat_sehrawat; fav-pranav_mishra333; fav-rakku; fav-reader_avantika; fav-sudhir_karki; fav-the_hindu_guy; fav-tmarpaka",
+"collection": "digitallibraryindia; JaiGyan; fav-prabhat_sehrawat; fav-tmarpaka; fav-the_hindu_guy; fav-jithu5; fav-sudhir_karki; fav-tirumala_reddy; fav-reader_avantika; fav-rakku; fav-pranav_mishra333",
 "description": "Book from the Archaeological Survey of India Central Archaeological Library, New Delhi Book Number: 49834 Book Title: Epigraphia Indica vol.32 Book Author: Sircar, D.C. Book Language: English Number of Pages: 552 Publisher: Calcutta; 1957 Subject: Inscriptions, India; Epitaphs, India; Hieroglyphics, India Source URL: http://asi.nic.in/asi_books/49834.pdf Year: 1957",
 "enriched": true
 },

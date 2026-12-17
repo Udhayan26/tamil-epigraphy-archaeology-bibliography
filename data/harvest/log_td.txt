@@ -6,5 +6,5 @@
 [td] 500 fetched, 501 parsed
 [td] parsed 531 of 531
 [td] saved 2573 records
-[td] took 5465s
-total 5465s
+[td] took 2838s
+total 2838s
