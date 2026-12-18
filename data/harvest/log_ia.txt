@@ -142,9 +142,9 @@
 [ia]     0  (title:("Tamilnadu inscriptions") OR subject:("Tamilnadu inscriptions"))
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
 [ia]   229  title:(South Indian inscriptions)
-[ia]    39  title:(South Indian epigraphy)
+[ia]    40  title:(South Indian epigraphy)
 [ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
-[ia]   205  title:(annual report epigraphy)
+[ia]   206  title:(annual report epigraphy)
 [ia]    54  title:(topographical list inscriptions)
 [ia]     8  title:(district inscriptions Tamil)
 [ia]    15  title:(temple inscriptions Tamil)
@@ -190,21 +190,21 @@
 [ia]     0  title:(Jaina inscriptions Tamil Nadu)
 [ia]     4  title:(Tamil graffiti potsherds)
 [ia]     0  title:(Sri Lanka Tamil inscriptions)
-[ia]   193  title:(Annual Report on Indian Epigraphy)
-[ia]    29  title:(Annual Report on South Indian Epigraphy)
+[ia]   194  title:(Annual Report on Indian Epigraphy)
+[ia]    30  title:(Annual Report on South Indian Epigraphy)
 [ia]     0  title:(Annual report on epigraphy Madras)
-[ia]   205  title:(Report on epigraphy)
+[ia]   206  title:(Report on epigraphy)
 [ia]     0  (title:("Madras epigraphy") OR subject:("Madras epigraphy"))
 [ia]     0  title:(Government Epigraphist Madras)
 [ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   360  (title:("Indian Antiquary") OR subject:("Indian Antiquary"))
-[ia]   151  (title:("Epigraphia Carnatica") OR subject:("Epigraphia Carnatica"))
+[ia]   152  (title:("Epigraphia Carnatica") OR subject:("Epigraphia Carnatica"))
 [ia]    12  title:(South Indian Inscriptions volume)
 [ia]    11  title:(Pudukkottai State inscriptions)
 [ia]    56  title:(Travancore Archaeological Series)
 [ia]     8  title:(Archaeological Survey of Southern India)
 [ia]     7  title:(antiquarian remains Madras)
-[ia]    49  title:(Madras Government Museum bulletin)
+[ia]    50  title:(Madras Government Museum bulletin)
 [ia]    79  title:(Ancient India bulletin)
 [ia]    76  title:(Indian Archaeology a review)
 [ia]    20  title:(Annual report archaeological department southern circle)
@@ -247,7 +247,7 @@
 [ia]     0  title:(punch-marked coins Tamil Nadu)
 [ia]    14  title:(South Indian coins)
 [ia]     1  title:(Studies in South Indian Coins)
-[ia]    14  title:(coins Madras Government Museum)
+[ia]    15  title:(coins Madras Government Museum)
 [ia]     1  (title:("Vijayanagara coins") OR subject:("Vijayanagara coins"))
 [ia]     0  (title:("Nayak coins") OR subject:("Nayak coins"))
 [ia]     0  title:(Sri Lanka Tamil coins)
@@ -306,7 +306,7 @@
 [ia]    11  (title:("Tamilakam") OR subject:("Tamilakam"))
 [ia]     3  subject:("Inscriptions, Tamil")
 [ia]   229  subject:("Tamil language")
-[ia]  4889  subject:("Inscriptions")
+[ia]  4890  subject:("Inscriptions")
 [ia]    75  subject:("Tamil Nadu (India)")
 [ia]  3612  subject:("Excavations (Archaeology)")
 [ia]     4  subject:("Hero stones")
@@ -318,7 +318,7 @@
 [ia]     0  subject:("Coins, Tamil")
 [ia]   262  subject:("Megalithic monuments")
 [ia]     0  subject:("Inscriptions, Dravidian")
-[ia]  4889  subject:("Inscriptions")
+[ia]  4890  subject:("Inscriptions")
 [ia]     0  subject:("Paleography, Tamil")
 [ia]     0  collection:(tamildigitallibrary) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia]  1279  collection:(digitallibraryindia) AND (title:(inscriptions OR epigraphy OR archaeology OR e
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18727
-[ia] relevant: 7542
-[ia] 7542 reused, enriching 0 new items via metadata API
-[ia] saved 7542 records
-[ia] took 463s
-total 463s
+[ia] raw unique hits: 18731
+[ia] relevant: 7545
+[ia] 7542 reused, enriching 3 new items via metadata API
+[ia] saved 7545 records
+[ia] took 569s
+total 569s
