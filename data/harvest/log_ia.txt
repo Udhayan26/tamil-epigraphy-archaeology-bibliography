@@ -142,7 +142,7 @@
 [ia]     0  (title:("Tamilnadu inscriptions") OR subject:("Tamilnadu inscriptions"))
 [ia]    10  (title:("Tamil epigraphy") OR subject:("Tamil epigraphy"))
 [ia]   229  title:(South Indian inscriptions)
-[ia]    40  title:(South Indian epigraphy)
+[ia]    41  title:(South Indian epigraphy)
 [ia]   374  (title:("Epigraphia Indica") OR subject:("Epigraphia Indica"))
 [ia]   206  title:(annual report epigraphy)
 [ia]    54  title:(topographical list inscriptions)
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18731
-[ia] relevant: 7545
-[ia] 7542 reused, enriching 3 new items via metadata API
-[ia] saved 7545 records
-[ia] took 569s
-total 569s
+[ia] raw unique hits: 18732
+[ia] relevant: 7546
+[ia] 7545 reused, enriching 1 new items via metadata API
+[ia] saved 7546 records
+[ia] took 487s
+total 487s

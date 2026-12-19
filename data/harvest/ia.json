@@ -104024,8 +104024,27 @@
 "download_url": "https://archive.org/download/mpl.411.7548.ann.2219/mpl.411.7548.ann.2219.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
+"enriched": true
+},
+{
+"source": "Internet Archive",
+"source_id": "mpl.411.7548.ann.3578",
+"title": "South Indian Epigraphy For The Year Ending 31st March 1939",
+"alt_title": "",
+"authors": "",
+"publisher": "The Manager Of Publications, Delhi",
+"place": "",
+"year": "1952",
+"language": "Eng",
+"subjects": "",
+"url": "https://archive.org/details/mpl.411.7548.ann.3578",
+"access": "open",
+"read_url": "https://archive.org/details/mpl.411.7548.ann.3578",
+"download_url": "https://archive.org/download/mpl.411.7548.ann.3578/mpl.411.7548.ann.3578.pdf",
+"collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
+"description": "",
 "enriched": true,
-"imagecount": "572"
+"imagecount": "590"
 },
 {
 "source": "Internet Archive",
@@ -127814,8 +127833,7 @@
 "download_url": "https://archive.org/download/mpl.411.75487016.epi.13.1396/mpl.411.75487016.epi.13.1396.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "400"
+"enriched": true
 },
 {
 "source": "Internet Archive",
@@ -128613,8 +128631,7 @@
 "download_url": "https://archive.org/download/mpl.069.05.5482.bul.6185/mpl.069.05.5482.bul.6185.pdf",
 "collection": "KarnatakaArchaeology; ServantsOfKnowledge; JaiGyan",
 "description": "",
-"enriched": true,
-"imagecount": "80"
+"enriched": true
 },
 {
 "source": "Internet Archive",
