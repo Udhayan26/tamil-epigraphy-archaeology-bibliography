@@ -1,33 +1,23 @@
+[ht] streaming https://www.hathitrust.org/files/hathifiles/hathi_full_20261201.txt.gz (1238006014 bytes)
+[ht] scanned 2,000,000 lines, kept 244
+[ht] scanned 4,000,000 lines, kept 696
 [ht] FAILED
 Traceback (most recent call last):
   File "/home/runner/work/tamil-epigraphy-archaeology-bibliography/tamil-epigraphy-archaeology-bibliography/scripts/harvest.py", line 1390, in main
     SOURCES[name]()
-  File "/home/runner/work/tamil-epigraphy-archaeology-bibliography/tamil-epigraphy-archaeology-bibliography/scripts/harvest.py", line 760, in harvest_ht
-    lst = get("https://www.hathitrust.org/files/hathifiles/hathi_file_list.json")
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tamil-epigraphy-archaeology-bibliography/tamil-epigraphy-archaeology-bibliography/scripts/harvest.py", line 52, in get
-    raise last
-  File "/home/runner/work/tamil-epigraphy-archaeology-bibliography/tamil-epigraphy-archaeology-bibliography/scripts/harvest.py", line 44, in get
-    with urllib.request.urlopen(req, timeout=60) as r:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 403: Forbidden
+  File "/home/runner/work/tamil-epigraphy-archaeology-bibliography/tamil-epigraphy-archaeology-bibliography/scripts/harvest.py", line 771, in harvest_ht
+    for raw in io.TextIOWrapper(gz, encoding="utf-8", errors="replace"):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/gzip.py", line 351, in read1
+    return self._buffer.read1(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/_compression.py", line 68, in readinto
+    data = self.read(len(byte_view))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/gzip.py", line 564, in read
+    raise EOFError("Compressed file ended before the "
+EOFError: Compressed file ended before the end-of-stream marker was reached
 
-[ht] took 22s
-total 22s
+[ht] saved 892 records
+[ht] took 420s
+total 420s

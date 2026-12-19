@@ -48,7 +48,6 @@
 [loc] tala varalaru: total so far 0
 [loc] meykkirtti: total so far 0
 [loc] meikeerthi: total so far 0
-[loc] ERR Tamil inscriptions HTTP Error 404: Not Found
 [loc] Tamil inscriptions: total so far 1
 [loc] inscriptions Tamil Nadu: total so far 2
 [loc] Tamilnadu inscriptions: total so far 2
@@ -57,15 +56,19 @@
 [loc] South Indian epigraphy: total so far 3
 [loc] Epigraphia Indica: total so far 3
 [loc] annual report epigraphy: total so far 3
+[loc] ERR topographical list inscriptions HTTP Error 404: Not Found
 [loc] topographical list inscriptions: total so far 3
 [loc] district inscriptions Tamil: total so far 4
+[loc] ERR temple inscriptions Tamil HTTP Error 404: Not Found
 [loc] temple inscriptions Tamil: total so far 5
+[loc] ERR Chola inscriptions HTTP Error 404: Not Found
 [loc] Chola inscriptions: total so far 6
 [loc] Pandya inscriptions: total so far 7
 [loc] Pallava inscriptions: total so far 7
 [loc] Pallava copper plates: total so far 7
 [loc] Chola copper plates: total so far 7
 [loc] Pandya copper plates: total so far 7
+[loc] ERR copper plates Tamil HTTP Error 404: Not Found
 [loc] copper plates Tamil: total so far 8
 [loc] Tamil Brahmi: total so far 8
 [loc] Tamil-Brahmi inscriptions: total so far 8
@@ -76,6 +79,7 @@
 [loc] memorial stones South India: total so far 10
 [loc] rock art Tamil Nadu: total so far 11
 [loc] rock paintings Tamil Nadu: total so far 12
+[loc] ERR prehistoric rock art South India HTTP Error 404: Not Found
 [loc] prehistoric rock art South India: total so far 12
 [loc] excavations Tamil Nadu: total so far 13
 [loc] archaeology Tamil Nadu: total so far 13
@@ -103,12 +107,14 @@
 [loc] Tamil graffiti potsherds: total so far 15
 [loc] Sri Lanka Tamil inscriptions: total so far 16
 [loc] Annual Report on Indian Epigraphy: total so far 16
+[loc] ERR Annual Report on South Indian Epigraphy HTTP Error 404: Not Found
 [loc] Annual Report on South Indian Epigraphy: total so far 16
 [loc] Annual report on epigraphy Madras: total so far 16
 [loc] Report on epigraphy: total so far 16
 [loc] Madras epigraphy: total so far 16
 [loc] Government Epigraphist Madras: total so far 16
 [loc] Epigraphia Indica: total so far 16
+[loc] ERR Indian Antiquary HTTP Error 503: Service Unavailable
 [loc] Indian Antiquary: total so far 16
 [loc] Epigraphia Carnatica: total so far 17
 [loc] South Indian Inscriptions volume: total so far 17
@@ -119,27 +125,28 @@
 [loc] Madras Government Museum bulletin: total so far 18
 [loc] Ancient India bulletin: total so far 18
 [loc] Indian Archaeology a review: total so far 19
-[loc] Annual report archaeological department southern circle: total so far 20
-[loc] Mackenzie collection: total so far 22
-[loc] Tamil Nadu State Department of Archaeology: total so far 22
-[loc] ERR Madras district gazetteer antiquities HTTP Error 404: Not Found
-[loc] Madras district gazetteer antiquities: total so far 23
-[loc] Vijayanagara inscriptions Tamil: total so far 23
-[loc] Nayak inscriptions: total so far 23
-[loc] Sethupathi copper plates: total so far 23
-[loc] Maratha Tanjore inscriptions: total so far 24
-[loc] Kongu inscriptions: total so far 24
-[loc] Jain inscriptions Tamil: total so far 25
-[loc] ERR Buddhist Tamil inscriptions HTTP Error 404: Not Found
-[loc] Buddhist Tamil inscriptions: total so far 26
-[loc] Grantha script: total so far 26
-[loc] Tamil script evolution: total so far 27
-[loc] Thanjavur Brihadisvara inscriptions: total so far 27
-[loc] Chidambaram inscriptions: total so far 27
-[loc] Srirangam inscriptions: total so far 28
-[loc] Kanchipuram inscriptions: total so far 28
-[loc] Tirumalai Tirupati inscriptions: total so far 28
+[loc] ERR Annual report archaeological department southern circle HTTP Error 525: <none>
+[loc] Annual report archaeological department southern circle: total so far 19
+[loc] ERR Mackenzie collection HTTP Error 404: Not Found
+[loc] Mackenzie collection: total so far 20
+[loc] Tamil Nadu State Department of Archaeology: total so far 20
+[loc] Madras district gazetteer antiquities: total so far 21
+[loc] Vijayanagara inscriptions Tamil: total so far 21
+[loc] Nayak inscriptions: total so far 22
+[loc] Sethupathi copper plates: total so far 22
+[loc] Maratha Tanjore inscriptions: total so far 23
+[loc] Kongu inscriptions: total so far 23
+[loc] Jain inscriptions Tamil: total so far 24
+[loc] Buddhist Tamil inscriptions: total so far 25
+[loc] Grantha script: total so far 25
+[loc] Tamil script evolution: total so far 26
+[loc] Thanjavur Brihadisvara inscriptions: total so far 26
+[loc] Chidambaram inscriptions: total so far 26
+[loc] Srirangam inscriptions: total so far 26
+[loc] Kanchipuram inscriptions: total so far 27
+[loc] Tirumalai Tirupati inscriptions: total so far 27
 [loc] Madurai inscriptions: total so far 28
+[loc] ERR palm-leaf manuscripts Tamil HTTP Error 404: Not Found
 [loc] palm-leaf manuscripts Tamil: total so far 29
 [loc] palm leaf manuscripts South India: total so far 30
 [loc] Tamil manuscripts catalogue: total so far 31
@@ -151,75 +158,78 @@
 [loc] Tamil manuscripts conservation: total so far 35
 [loc] cadjan manuscripts: total so far 35
 [loc] palm leaf records Tamil Nadu: total so far 36
-[loc] Chola coins: total so far 37
-[loc] Pandya coins: total so far 38
-[loc] Chera coins: total so far 39
-[loc] Pallava coins: total so far 39
-[loc] Sangam age coins: total so far 39
-[loc] Roman coins South India: total so far 40
-[loc] Roman coins Tamil Nadu: total so far 41
-[loc] punch-marked coins Tamil Nadu: total so far 41
-[loc] South Indian coins: total so far 41
-[loc] Studies in South Indian Coins: total so far 41
-[loc] coins Madras Government Museum: total so far 41
-[loc] Vijayanagara coins: total so far 41
-[loc] ERR Nayak coins HTTP Error 404: Not Found
-[loc] Nayak coins: total so far 42
-[loc] Sri Lanka Tamil coins: total so far 43
-[loc] numismatics Tamil Nadu: total so far 43
-[loc] copper plate grants South India: total so far 44
-[loc] copper-plate grant Chola: total so far 44
-[loc] Velvikudi grant: total so far 44
-[loc] Larger Leiden plates: total so far 44
-[loc] Anbil plates: total so far 44
-[loc] Tiruvalangadu plates: total so far 44
-[loc] Karandai plates: total so far 44
-[loc] Kasakudi plates: total so far 44
-[loc] Esalam copper plates: total so far 44
-[loc] Sinnamanur plates: total so far 44
-[loc] seals sealings Tamil Nadu: total so far 45
-[loc] rock-cut caves Tamil Nadu: total so far 47
-[loc] Jaina beds Tamil Nadu: total so far 48
-[loc] cave inscriptions Madurai: total so far 49
-[loc] inscriptional glossary Tamil: total so far 49
-[loc] Tamil inscriptions translation: total so far 50
-[loc] Grantha inscriptions: total so far 50
-[loc] bilingual inscriptions Tamil Sanskrit: total so far 50
-[loc] history of Tamil Nadu: total so far 52
-[loc] history of the Tamils: total so far 54
-[loc] Tamil history: total so far 56
-[loc] Chola history: total so far 58
-[loc] the Cholas: total so far 61
-[loc] Pandyan kingdom: total so far 62
-[loc] the Pallavas: total so far 62
-[loc] the Cheras: total so far 63
-[loc] Kalabhras: total so far 63
-[loc] Sangam age history: total so far 63
-[loc] Madurai Nayaks: total so far 64
-[loc] Tanjore Nayaks: total so far 65
-[loc] Nayaks of Madura: total so far 66
-[loc] Maratha rulers Thanjavur: total so far 66
-[loc] Sethupathis of Ramnad: total so far 67
-[loc] Pudukkottai history: total so far 67
-[loc] Kongu country history: total so far 67
-[loc] Polygars Tamil Nadu: total so far 68
-[loc] South Indian history: total so far 69
-[loc] medieval South India: total so far 70
-[loc] Tamil country Vijayanagar: total so far 71
-[loc] temple history Tamil Nadu: total so far 71
-[loc] social history Tamil Nadu: total so far 73
-[loc] economic history Tamil Nadu: total so far 74
-[loc] agrarian history South India: total so far 74
-[loc] Tamil historiography: total so far 74
-[loc] history of Jaffna: total so far 74
-[loc] Sri Lankan Tamil history: total so far 75
-[loc] Tamil maritime trade history: total so far 75
-[loc] Indo-Roman trade South India: total so far 75
-[loc] Madras district manual: total so far 77
-[loc] Madras district gazetteer: total so far 78
-[loc] ERR Tamils eighteen hundred years ago HTTP Error 404: Not Found
-[loc] Tamils eighteen hundred years ago: total so far 79
-[loc] Tamilakam: total so far 79
+[loc] Chola coins: total so far 36
+[loc] Pandya coins: total so far 37
+[loc] Chera coins: total so far 38
+[loc] Pallava coins: total so far 38
+[loc] Sangam age coins: total so far 38
+[loc] ERR Roman coins South India HTTP Error 404: Not Found
+[loc] Roman coins South India: total so far 38
+[loc] Roman coins Tamil Nadu: total so far 38
+[loc] punch-marked coins Tamil Nadu: total so far 38
+[loc] South Indian coins: total so far 38
+[loc] ERR Studies in South Indian Coins HTTP Error 404: Not Found
+[loc] Studies in South Indian Coins: total so far 38
+[loc] ERR coins Madras Government Museum HTTP Error 404: Not Found
+[loc] coins Madras Government Museum: total so far 38
+[loc] Vijayanagara coins: total so far 38
+[loc] Nayak coins: total so far 39
+[loc] Sri Lanka Tamil coins: total so far 40
+[loc] numismatics Tamil Nadu: total so far 40
+[loc] copper plate grants South India: total so far 41
+[loc] copper-plate grant Chola: total so far 41
+[loc] Velvikudi grant: total so far 41
+[loc] Larger Leiden plates: total so far 41
+[loc] Anbil plates: total so far 41
+[loc] Tiruvalangadu plates: total so far 41
+[loc] Karandai plates: total so far 41
+[loc] Kasakudi plates: total so far 41
+[loc] Esalam copper plates: total so far 41
+[loc] Sinnamanur plates: total so far 41
+[loc] seals sealings Tamil Nadu: total so far 42
+[loc] rock-cut caves Tamil Nadu: total so far 44
+[loc] Jaina beds Tamil Nadu: total so far 45
+[loc] cave inscriptions Madurai: total so far 46
+[loc] inscriptional glossary Tamil: total so far 46
+[loc] Tamil inscriptions translation: total so far 47
+[loc] Grantha inscriptions: total so far 47
+[loc] bilingual inscriptions Tamil Sanskrit: total so far 47
+[loc] history of Tamil Nadu: total so far 49
+[loc] history of the Tamils: total so far 51
+[loc] ERR Tamil history HTTP Error 404: Not Found
+[loc] Tamil history: total so far 53
+[loc] Chola history: total so far 55
+[loc] the Cholas: total so far 58
+[loc] Pandyan kingdom: total so far 59
+[loc] the Pallavas: total so far 59
+[loc] the Cheras: total so far 60
+[loc] Kalabhras: total so far 60
+[loc] Sangam age history: total so far 60
+[loc] Madurai Nayaks: total so far 61
+[loc] Tanjore Nayaks: total so far 62
+[loc] Nayaks of Madura: total so far 63
+[loc] Maratha rulers Thanjavur: total so far 63
+[loc] Sethupathis of Ramnad: total so far 64
+[loc] Pudukkottai history: total so far 64
+[loc] Kongu country history: total so far 64
+[loc] Polygars Tamil Nadu: total so far 65
+[loc] ERR South Indian history HTTP Error 525: <none>
+[loc] South Indian history: total so far 66
+[loc] medieval South India: total so far 67
+[loc] Tamil country Vijayanagar: total so far 67
+[loc] temple history Tamil Nadu: total so far 68
+[loc] social history Tamil Nadu: total so far 70
+[loc] economic history Tamil Nadu: total so far 71
+[loc] agrarian history South India: total so far 71
+[loc] Tamil historiography: total so far 71
+[loc] history of Jaffna: total so far 71
+[loc] Sri Lankan Tamil history: total so far 72
+[loc] Tamil maritime trade history: total so far 73
+[loc] Indo-Roman trade South India: total so far 73
+[loc] Madras district manual: total so far 75
+[loc] Madras district gazetteer: total so far 76
+[loc] Tamils eighteen hundred years ago: total so far 77
+[loc] Tamilakam: total so far 77
 [loc] saved 9 records
-[loc] took 16565s
-total 16565s
+[loc] took 12089s
+total 12089s
