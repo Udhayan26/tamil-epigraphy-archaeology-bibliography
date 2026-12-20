@@ -13,7 +13,7 @@
    }
   ]
  },
- "created": 1797711034,
+ "created": 1797731773,
  "d1": "ia600804.us.archive.org",
  "d2": "ia800804.us.archive.org",
  "dir": "/1/items/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
@@ -62,10 +62,10 @@
   "page_number_module_version": "1.0.5",
   "pdf_module_version": "0.0.27"
  },
- "server": "ia600804.us.archive.org",
- "uniq": 1433489917,
+ "server": "ia800804.us.archive.org",
+ "uniq": 748023805,
  "workable_servers": [
-  "ia600804.us.archive.org",
-  "ia800804.us.archive.org"
+  "ia800804.us.archive.org",
+  "ia600804.us.archive.org"
  ]
 }

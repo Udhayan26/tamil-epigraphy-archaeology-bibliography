@@ -1,105 +1,105 @@
-[cm] South Indian Inscriptions: files so far 0
-[cm] Epigraphia Indica: files so far 50
-[cm] Annual report epigraphy: files so far 50
-[cm] Indian Antiquary: files so far 50
-[cm] Tamil inscriptions: files so far 50
-[cm] Travancore Archaeological Series: files so far 128
-[cm] Pudukkottai inscriptions: files so far 136
-[cm] Madras archaeology: files so far 267
-[cm] copper plates Tamil: files so far 310
-[cm] Tamil Brahmi: files so far 310
-[cm] hero stone Tamil: files so far 348
-[cm] Tamil Nadu archaeology: files so far 348
-[cm] Archaeological Survey of Southern India: files so far 381
-[cm] கல்வெட்டு: files so far 381
-[cm] கல்வெட்டுகள்: files so far 403
-[cm] கல்வெட்டுக்கள்: files so far 418
-[cm] கல்வெட்டியல்: files so far 418
-[cm] செப்பேடு: files so far 418
-[cm] செப்பேடுகள்: files so far 426
-[cm] நடுகல்: files so far 429
-[cm] நடுகற்கள்: files so far 429
-[cm] வீரக்கல்: files so far 430
-[cm] தொல்லியல்: files so far 430
-[cm] தொல்பொருள்: files so far 493
-[cm] அகழாய்வு: files so far 493
-[cm] அகழ்வாய்வு: files so far 493
-[cm] அகழ்வைப்பகம்: files so far 493
-[cm] பாறை ஓவியம்: files so far 494
-[cm] பாறை ஓவியங்கள்: files so far 494
-[cm] குகை ஓவியங்கள்: files so far 496
-[cm] தமிழ்-பிராமி: files so far 497
-[cm] தமிழ் பிராமி: files so far 497
-[cm] தமிழி: files so far 497
-[cm] வட்டெழுத்து: files so far 499
+[cm] South Indian Inscriptions: files so far 50
+[cm] Epigraphia Indica: files so far 148
+[cm] Annual report epigraphy: files so far 148
+[cm] Indian Antiquary: files so far 148
+[cm] Tamil inscriptions: files so far 148
+[cm] Travancore Archaeological Series: files so far 148
+[cm] Pudukkottai inscriptions: files so far 158
+[cm] Madras archaeology: files so far 158
+[cm] copper plates Tamil: files so far 294
+[cm] Tamil Brahmi: files so far 294
+[cm] hero stone Tamil: files so far 294
+[cm] Tamil Nadu archaeology: files so far 294
+[cm] Archaeological Survey of Southern India: files so far 294
+[cm] கல்வெட்டு: files so far 343
+[cm] கல்வெட்டுகள்: files so far 355
+[cm] கல்வெட்டுக்கள்: files so far 367
+[cm] கல்வெட்டியல்: files so far 367
+[cm] செப்பேடு: files so far 367
+[cm] செப்பேடுகள்: files so far 373
+[cm] நடுகல்: files so far 375
+[cm] நடுகற்கள்: files so far 375
+[cm] வீரக்கல்: files so far 375
+[cm] தொல்லியல்: files so far 440
+[cm] தொல்பொருள்: files so far 440
+[cm] அகழாய்வு: files so far 442
+[cm] அகழ்வாய்வு: files so far 444
+[cm] அகழ்வைப்பகம்: files so far 444
+[cm] பாறை ஓவியம்: files so far 444
+[cm] பாறை ஓவியங்கள்: files so far 444
+[cm] குகை ஓவியங்கள்: files so far 446
+[cm] தமிழ்-பிராமி: files so far 447
+[cm] தமிழ் பிராமி: files so far 447
+[cm] தமிழி: files so far 447
+[cm] வட்டெழுத்து: files so far 449
 [cm] பட்டயம்: files so far 499
 [cm] சாசனம்: files so far 510
-[cm] சாசனங்கள்: files so far 512
-[cm] நாணயவியல்: files so far 512
-[cm] பழங்காசுகள்: files so far 512
-[cm] பெருங்கற்காலம்: files so far 512
-[cm] முதுமக்கள் தாழி: files so far 512
-[cm] கீழடி: files so far 512
-[cm] ஆதிச்சநல்லூர்: files so far 512
-[cm] கொடுமணல்: files so far 512
-[cm] சிவகளை: files so far 513
-[cm] பொருந்தல்: files so far 516
-[cm] அழகன்குளம்: files so far 516
-[cm] பூம்புகார் அகழாய்வு: files so far 516
-[cm] தொல்லெழுத்தியல்: files so far 516
-[cm] ஓலைச்சுவடி: files so far 536
-[cm] ஓலைச்சுவடிகள்: files so far 536
-[cm] சுவடியியல்: files so far 536
-[cm] ஏட்டுச்சுவடி: files so far 536
-[cm] சுவடிகள்: files so far 536
-[cm] பனையோலை: files so far 536
-[cm] ஓலை ஆவணங்கள்: files so far 536
-[cm] நாணயங்கள்: files so far 536
-[cm] காசுகள்: files so far 536
-[cm] பழங்காசு: files so far 536
-[cm] காசியல்: files so far 536
-[cm] சோழர் காசுகள்: files so far 536
-[cm] பாண்டியர் காசுகள்: files so far 536
-[cm] சங்ககாலக் காசுகள்: files so far 536
-[cm] செப்புப் பட்டயம்: files so far 536
-[cm] செப்புப்பட்டயங்கள்: files so far 536
-[cm] பட்டயங்கள்: files so far 536
-[cm] முத்திரைகள்: files so far 538
-[cm] குடைவரை: files so far 538
-[cm] சமணப் படுகை: files so far 538
-[cm] கல்வெட்டுச் சொல்: files so far 538
-[cm] சாசனத் தமிழ்: files so far 538
-[cm] தமிழ்க் கல்வெட்டுகள்: files so far 538
-[cm] கோயில் கல்வெட்டுகள்: files so far 538
-[cm] தமிழக வரலாறு: files so far 576
-[cm] தமிழ்நாட்டு வரலாறு: files so far 576
-[cm] தமிழர் வரலாறு: files so far 620
-[cm] சோழர் வரலாறு: files so far 620
-[cm] பாண்டியர் வரலாறு: files so far 628
-[cm] பல்லவர் வரலாறு: files so far 632
-[cm] சேரர் வரலாறு: files so far 632
-[cm] களப்பிரர்: files so far 635
-[cm] நாயக்கர் வரலாறு: files so far 635
-[cm] சேதுபதி: files so far 657
-[cm] தொண்டைமான்: files so far 657
-[cm] மராட்டியர் வரலாறு: files so far 657
-[cm] விஜயநகர: files so far 659
-[cm] சங்ககால வரலாறு: files so far 659
-[cm] சங்க காலத் தமிழகம்: files so far 660
-[cm] கொங்கு நாட்டு வரலாறு: files so far 663
-[cm] பாளையக்காரர்: files so far 663
-[cm] ஊர் வரலாறு: files so far 674
-[cm] மாவட்ட வரலாறு: files so far 674
-[cm] தல வரலாறு: files so far 699
-[cm] தலவரலாறு: files so far 701
-[cm] கோயில் வரலாறு: files so far 701
-[cm] ஈழத் தமிழர் வரலாறு: files so far 701
-[cm] யாழ்ப்பாண வரலாறு: files so far 701
-[cm] மெய்க்கீர்த்தி: files so far 702
-[cm] வரலாற்று ஆய்வு: files so far 712
-[cm] தமிழக சமூக வரலாறு: files so far 712
-[cm] தமிழகப் பொருளாதார வரலாறு: files so far 712
-[cm] கடல் வணிகம்: files so far 712
-[cm] saved 153 records
-[cm] took 122s
-total 122s
+[cm] சாசனங்கள்: files so far 510
+[cm] நாணயவியல்: files so far 519
+[cm] பழங்காசுகள்: files so far 519
+[cm] பெருங்கற்காலம்: files so far 519
+[cm] முதுமக்கள் தாழி: files so far 519
+[cm] கீழடி: files so far 519
+[cm] ஆதிச்சநல்லூர்: files so far 520
+[cm] கொடுமணல்: files so far 520
+[cm] சிவகளை: files so far 520
+[cm] பொருந்தல்: files so far 520
+[cm] அழகன்குளம்: files so far 520
+[cm] பூம்புகார் அகழாய்வு: files so far 520
+[cm] தொல்லெழுத்தியல்: files so far 520
+[cm] ஓலைச்சுவடி: files so far 539
+[cm] ஓலைச்சுவடிகள்: files so far 542
+[cm] சுவடியியல்: files so far 542
+[cm] ஏட்டுச்சுவடி: files so far 542
+[cm] சுவடிகள்: files so far 542
+[cm] பனையோலை: files so far 542
+[cm] ஓலை ஆவணங்கள்: files so far 542
+[cm] நாணயங்கள்: files so far 542
+[cm] காசுகள்: files so far 549
+[cm] பழங்காசு: files so far 549
+[cm] காசியல்: files so far 549
+[cm] சோழர் காசுகள்: files so far 549
+[cm] பாண்டியர் காசுகள்: files so far 549
+[cm] சங்ககாலக் காசுகள்: files so far 549
+[cm] செப்புப் பட்டயம்: files so far 549
+[cm] செப்புப்பட்டயங்கள்: files so far 549
+[cm] பட்டயங்கள்: files so far 549
+[cm] முத்திரைகள்: files so far 551
+[cm] குடைவரை: files so far 551
+[cm] சமணப் படுகை: files so far 551
+[cm] கல்வெட்டுச் சொல்: files so far 552
+[cm] சாசனத் தமிழ்: files so far 552
+[cm] தமிழ்க் கல்வெட்டுகள்: files so far 552
+[cm] கோயில் கல்வெட்டுகள்: files so far 552
+[cm] தமிழக வரலாறு: files so far 552
+[cm] தமிழ்நாட்டு வரலாறு: files so far 563
+[cm] தமிழர் வரலாறு: files so far 592
+[cm] சோழர் வரலாறு: files so far 599
+[cm] பாண்டியர் வரலாறு: files so far 606
+[cm] பல்லவர் வரலாறு: files so far 608
+[cm] சேரர் வரலாறு: files so far 608
+[cm] களப்பிரர்: files so far 611
+[cm] நாயக்கர் வரலாறு: files so far 615
+[cm] சேதுபதி: files so far 636
+[cm] தொண்டைமான்: files so far 661
+[cm] மராட்டியர் வரலாறு: files so far 661
+[cm] விஜயநகர: files so far 663
+[cm] சங்ககால வரலாறு: files so far 668
+[cm] சங்க காலத் தமிழகம்: files so far 669
+[cm] கொங்கு நாட்டு வரலாறு: files so far 669
+[cm] பாளையக்காரர்: files so far 669
+[cm] ஊர் வரலாறு: files so far 690
+[cm] மாவட்ட வரலாறு: files so far 693
+[cm] தல வரலாறு: files so far 693
+[cm] தலவரலாறு: files so far 696
+[cm] கோயில் வரலாறு: files so far 696
+[cm] ஈழத் தமிழர் வரலாறு: files so far 696
+[cm] யாழ்ப்பாண வரலாறு: files so far 696
+[cm] மெய்க்கீர்த்தி: files so far 696
+[cm] வரலாற்று ஆய்வு: files so far 704
+[cm] தமிழக சமூக வரலாறு: files so far 705
+[cm] தமிழகப் பொருளாதார வரலாறு: files so far 705
+[cm] கடல் வணிகம்: files so far 706
+[cm] saved 147 records
+[cm] took 134s
+total 134s
