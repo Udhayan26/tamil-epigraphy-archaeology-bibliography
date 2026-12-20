@@ -1,71 +1,65 @@
 {
- "alternate_locations": {
-  "servers": [
-   {
-    "server": "dn711600.ca.archive.org",
-    "dir": "/0/items/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual"
-   }
-  ],
-  "workable": [
-   {
-    "server": "dn711600.ca.archive.org",
-    "dir": "/0/items/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual"
-   }
-  ]
- },
- "created": 1797731773,
- "d1": "ia600804.us.archive.org",
- "d2": "ia800804.us.archive.org",
- "dir": "/1/items/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
- "files_count": 17,
- "item_last_updated": 1797710195,
- "item_size": 103702526,
+ "created": 1797752846,
+ "d1": "ia600503.us.archive.org",
+ "d2": "ia800503.us.archive.org",
+ "dir": "/27/items/tamiljothi-v1-i1-article-012",
+ "files_count": 16,
+ "item_last_updated": 1797751372,
+ "item_size": 6589524,
  "metadata": {
-  "identifier": "cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
+  "identifier": "tamiljothi-v1-i1-article-012",
   "mediatype": "texts",
+  "affiliation": "Sri Muthukumaran Arts and Science College",
   "collection": "opensource",
-  "creator": "Unknown",
-  "description": "'Kurma Puja Vidhi Sanskrit in Grantha Script Ritual Paper Manuscript Missing Pages - Unknown', eGangotri-Cuddalore",
-  "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "creator": "S. Anbarasu",
+  "date": "2026-07-20",
+  "description": "The Vazhuthalangunam area, located in entity [\"city\",\"Tiruvannamalai\",\"Tamil Nadu district\"] district, is an important historical site that reflects the ancient Jain heritage of Tamil Nadu. The Jain beds, natural caves, bas-relief sculpture of Adinatha, inscriptions, and natural water springs found in this region illustrate the ascetic lifestyle of Jain monks and the growth of Jainism. In particular, the stone beds carved into the rocks serve as evidence that Jain monks once resided here and practiced meditation and penance. Furthermore, inscriptions reveal that the ancient name of this place was “Mentharaiyur.” This study examines the historical background, artistic features, epigraphical significance, and archaeological importance of the Jain beds at Vazhuthalangunam. Vazhuthalangunam stands as a significant site of research for understanding the continuity and cultural richness of the Jain heritage of Tamil Nadu.\n\nJournal: Tamiljothi International Journal for Tamil Language and Cultural Studies\nPublisher: Krithick Surya Publication\nVolume 1, Issue 1, pp. 100–106\nPrint ISSN: 2839-5948; E-ISSN: 2839-612X\nDOI: https://doi.org/10.5281/zenodo.24438735\nOfficial full text: https://tamiljothi.in/ta/article/12/full-text\nLicense: CC BY 4.0",
+  "doi": "10.5281/zenodo.24438735",
+  "eissn": "2839-612X",
+  "issn": "2839-5948",
+  "issue": "1",
+  "journal": "Tamiljothi International Journal for Tamil Language and Cultural Studies",
+  "language": "tam",
+  "licenseurl": "https://creativecommons.org/licenses/by/4.0/",
+  "pages": "100–106",
+  "publisher": "Krithick Surya Publication",
   "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+  "source": "https://tamiljothi.in/ta/article/12/full-text",
   "subject": [
-   "Cuddalore",
-   "eGangotri-South",
-   "eGangotri-Cuddalore"
+   "Valuthalangunam",
+   "Jain beds",
+   "Adhinathar",
+   "Jainism",
+   "inscription",
+   "Mentharaioor",
+   "bas-relief sculpture",
+   "archaeological evidence",
+   "வழுதலங்குணம்",
+   "சமணர் படுக்கைகள்",
+   "ஆதிநாதர்",
+   "சமண சமயம்",
+   "கல்வெட்டு",
+   "மெந்தாரையூர்",
+   "புடைப்புச் சிற்பம்",
+   "தொல்லியல் சான்றுகள்"
   ],
-  "title": "Kurma Puja Vidhi Sanskrit in Grantha Script Ritual Paper Manuscript Missing Pages - Unknown",
-  "uploader": "egangotrisouth@zohomail.in",
-  "publicdate": "2026-12-19 18:20:48",
-  "addeddate": "2026-12-19 18:20:48",
-  "curation": "[curator]validator@archive.org[/curator][date]20261219182129[/date][comment]checked for malware[/comment]",
-  "identifier-access": "http://archive.org/details/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
-  "identifier-ark": "ark:/13960/s2ng9dfp0jh",
-  "ocr": "tesseract 5.3.0-6-g76ae",
-  "ocr_parameters": "-l que+ell+lat+urd+fas+Greek+Arabic",
+  "title": "வழுதலங்குணம்  சமணச் சின்னம்: வரலாறும் தொல்லியல் சிறப்பும் - ஓர் ஆய்வு — Valuthalangunam Jain Symbol: A Study on Its History and Archaeological Significance",
+  "volume": "1",
+  "uploader": "editor@tamiljothi.in",
+  "publicdate": "2026-12-20 06:55:15",
+  "addeddate": "2026-12-20 06:55:15",
+  "curation": "[curator]validator@archive.org[/curator][date]20261220070041[/date][comment]checked for malware[/comment]",
+  "identifier-access": "http://archive.org/details/tamiljothi-v1-i1-article-012",
+  "identifier-ark": "ark:/13960/s2s5z2ct20z",
   "ocr_module_version": "0.0.21",
-  "ocr_autonomous": "true",
-  "ocr_detected_script": [
-   "Greek",
-   "Arabic",
-   "Bengali",
-   "Devanagari"
-  ],
-  "ocr_detected_script_conf": [
-   "0.4461",
-   "0.2471",
-   "0.2632",
-   "0.0353"
-  ],
-  "ocr_detected_lang": "fa",
-  "ocr_detected_lang_conf": "1.0000",
-  "page_number_confidence": "10",
-  "page_number_module_version": "1.0.5",
-  "pdf_module_version": "0.0.27"
+  "ocr_converted": "pdf-to-hocr 1.1.37",
+  "page_number_confidence": "84",
+  "page_number_module_version": "1.0.5"
  },
- "server": "ia800804.us.archive.org",
- "uniq": 748023805,
+ "server": "ia800503.us.archive.org",
+ "uniq": 1969225423,
  "workable_servers": [
-  "ia800804.us.archive.org",
-  "ia600804.us.archive.org"
+  "ia800503.us.archive.org",
+  "ia600503.us.archive.org"
  ]
 }

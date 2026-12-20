@@ -1229,6 +1229,37 @@
    "year": 2018
   },
   {
+   "identifier": "tamiljothi-v1-i1-article-012",
+   "collection": [
+    "opensource"
+   ],
+   "creator": "S. Anbarasu",
+   "date": "2026-07-20T00:00:00Z",
+   "description": "The Vazhuthalangunam area, located in entity [\"city\",\"Tiruvannamalai\",\"Tamil Nadu district\"] district, is an important historical site that reflects the ancient Jain heritage of Tamil Nadu. The Jain beds, natural caves, bas-relief sculpture of Adinatha, inscriptions, and natural water springs found in this region illustrate the ascetic lifestyle of Jain monks and the growth of Jainism. In particular, the stone beds carved into the rocks serve as evidence that Jain monks once resided here and practiced meditation and penance. Furthermore, inscriptions reveal that the ancient name of this place was “Mentharaiyur.” This study examines the historical background, artistic features, epigraphical significance, and archaeological importance of the Jain beds at Vazhuthalangunam. Vazhuthalangunam stands as a significant site of research for understanding the continuity and cultural richness of the Jain heritage of Tamil Nadu. Journal: Tamiljothi International Journal for Tamil Language and Cultural Studies Publisher: Krithick Surya Publication Volume 1, Issue 1, pp. 100–106 Print ISSN: 2839-5948; E-ISSN: 2839-612X DOI: https://doi.org/10.5281/zenodo.24438735 Official full text: https://tamiljothi.in/ta/article/12/full-text License: CC BY 4.0",
+   "language": "tam",
+   "publisher": "Krithick Surya Publication",
+   "subject": [
+    "Valuthalangunam",
+    "Jain beds",
+    "Adhinathar",
+    "Jainism",
+    "inscription",
+    "Mentharaioor",
+    "bas-relief sculpture",
+    "archaeological evidence",
+    "வழுதலங்குணம்",
+    "சமணர் படுக்கைகள்",
+    "ஆதிநாதர்",
+    "சமண சமயம்",
+    "கல்வெட்டு",
+    "மெந்தாரையூர்",
+    "புடைப்புச் சிற்பம்",
+    "தொல்லியல் சான்றுகள்"
+   ],
+   "title": "வழுதலங்குணம் சமணச் சின்னம்: வரலாறும் தொல்லியல் சிறப்பும் - ஓர் ஆய்வு — Valuthalangunam Jain Symbol: A Study on Its History and Archaeological Significance",
+   "year": 2026
+  },
+  {
    "identifier": "tdl.000091-airaavtm-mkaateevnnn-neerkaannl",
    "collection": [
     "TamilVirtualAcademy",
@@ -2325,88 +2356,4 @@
    ],
    "description": "Keywords: ஈரோடு, ஊராட்சிக்கோட்டை, தொல்லியல் துறை, அரசு அருங்காட்சியகம், கல்வெட்டுகள், தமிழ்நாடு, சைவம், தமிழ், வைணவம், தமிழ்க் கல்வெட்டு, பலகைக் கல்வெட்டு, கொடை, தானம், கோயில்",
    "language": "tam",
-   "subject": [
-    "ஈரோடு",
-    "ஊராட்சிக்கோட்டை",
-    "தொல்லியல் துறை",
-    "அரசு அருங்காட்சியகம்",
-    "கல்வெட்டுகள்",
-    "தமிழ்நாடு",
-    "சைவம்",
-    "தமிழ்",
-    "வைணவம்",
-    "தமிழ்க் கல்வெட்டு",
-    "பலகைக் கல்வெட்டு",
-    "கொடை",
-    "தானம்",
-    "கோயில்",
-    "Inscription"
-   ],
-   "title": "அரசு அருங்காட்சியகம்"
-  },
-  {
-   "identifier": "tdl.1023-arcu-arungkaattciykm",
-   "collection": [
-    "TamilVirtualAcademy",
-    "JaiGyan"
-   ],
-   "description": "Keywords: ஈரோடு, சிறுவலூர், தொல்லியல் துறை, அரசு அருங்காட்சியகம், கல்வெட்டுகள், தமிழ்நாடு, சைவம், தமிழ், வைணவம், தமிழ்க் கல்வெட்டு, பலகைக் கல்வெட்டு, கொடை, தானம், கோயில்",
-   "language": "tam",
-   "subject": [
-    "ஈரோடு",
-    "சிறுவலூர்",
-    "தொல்லியல் துறை",
-    "அரசு அருங்காட்சியகம்",
-    "கல்வெட்டுகள்",
-    "தமிழ்நாடு",
-    "சைவம்",
-    "தமிழ்",
-    "வைணவம்",
-    "தமிழ்க் கல்வெட்டு",
-    "பலகைக் கல்வெட்டு",
-    "கொடை",
-    "தானம்",
-    "கோயில்",
-    "Inscription"
-   ],
-   "title": "அரசு அருங்காட்சியகம்"
-  },
-  {
-   "identifier": "tdl.1024-arcu-arungkaattciykm",
-   "collection": [
-    "TamilVirtualAcademy",
-    "JaiGyan"
-   ],
-   "description": "Keywords: ஈரோடு, திங்களூர்-பெருமாள்கோயில், தொல்லியல் துறை, அரசு அருங்காட்சியகம், கல்வெட்டுகள், தமிழ்நாடு, சைவம், தமிழ், வைணவம், தமிழ்க் கல்வெட்டு, பலகைக் கல்வெட்டு, கொடை, தானம், கோயில்",
-   "language": "tam",
-   "subject": [
-    "ஈரோடு",
-    "திங்களூர்-பெருமாள்கோயில்",
-    "தொல்லியல் துறை",
-    "அரசு அருங்காட்சியகம்",
-    "கல்வெட்டுகள்",
-    "தமிழ்நாடு",
-    "சைவம்",
-    "தமிழ்",
-    "வைணவம்",
-    "தமிழ்க் கல்வெட்டு",
-    "பலகைக் கல்வெட்டு",
-    "கொடை",
-    "தானம்",
-    "கோயில்",
-    "Inscription"
-   ],
-   "title": "அரசு அருங்காட்சியகம்"
-  },
-  {
-   "identifier": "tdl.1025-arcu-arungkaattciykm",
-   "collection": [
-    "TamilVirtualAcademy",
-    "JaiGyan"
-   ],
-   "description": "Keywords: ஈரோடு, விண்ணப்பள்ளி, தொல்லியல் துறை, அரசு அருங்காட்சியகம், கல்வெட்டுகள், தமிழ்நாடு, சைவம், தமிழ், வைணவம், தமிழ்க் கல்வெட்டு, பலகைக் கல்வெட்டு, கொடை, தானம், கோயில்",
-   "language": "tam",
-   "subject": [
-    "ஈரோடு",
-    "விண்ணப்பள்ளி",
-    "த
+   "subject"
