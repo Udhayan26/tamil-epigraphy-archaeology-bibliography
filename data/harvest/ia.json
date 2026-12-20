@@ -59941,7 +59941,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.10648-nuul-kooymputtuur-maavttttt-tolliyl-kaiyeettu",
 "download_url": "https://archive.org/download/tdl.10648-nuul-kooymputtuur-maavttttt-tolliyl-kaiyeettu/TVA_BOK_0010648_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AF%8A%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%B2%E0%AF%8D_%E0%AE%95%E0%AF%88%E0%AE%AF%E0%AF%87%E0%AE%9F%E0%AF%81.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-tzjckyfo6",
 "description": "Keywords: புவியியல் சுற்றுச்சூழல், தொல்பழங்காலம், யவன வாணிகம், நாட்டுப்பிரிவுகள், சமயங்கள், கொங்கச் செல்வி",
 "enriched": true
 },
@@ -129770,6 +129770,25 @@
 "download_url": "https://archive.org/download/byve_dandaka-asura-samharani-drama-by-punnu-swamy-nadar-1856-manuscript-in-grantha-sc/Dandaka%20Asura%20Samharani%20Drama%20By%20Punnu%20Swamy%20Nadar%201856%20Manuscript%20In%20Grantha%20Script%20-%20Sri%20Aurobindo%20Collection%20Pondicherry.pdf",
 "collection": "opensource",
 "description": "Filename: 'Dandaka Asura Samharani Drama By Punnu Swamy Nadar 1856 Manuscript In Grantha Script - Sri Aurobindo Collection Pondicherry'",
+"enriched": true
+},
+{
+"source": "Internet Archive",
+"source_id": "cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
+"title": "Kurma Puja Vidhi Sanskrit in Grantha Script Ritual Paper Manuscript Missing Pages - Unknown",
+"alt_title": "",
+"authors": "Unknown",
+"publisher": "",
+"place": "",
+"year": "",
+"language": "",
+"subjects": "Cuddalore; eGangotri-South; eGangotri-Cuddalore",
+"url": "https://archive.org/details/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
+"access": "open",
+"read_url": "https://archive.org/details/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual",
+"download_url": "https://archive.org/download/cojl-kurma-puja-vidhi-sanskrit-in-grantha-script-ritual/Kurma%20Puja%20Vidhi%20Sanskrit%20in%20Grantha%20Script%20Ritual%20Paper%20Manuscript%20Missing%20Pages%20-%20Unknown.pdf",
+"collection": "opensource",
+"description": "'Kurma Puja Vidhi Sanskrit in Grantha Script Ritual Paper Manuscript Missing Pages - Unknown', eGangotri-Cuddalore",
 "enriched": true
 },
 {

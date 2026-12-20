@@ -218,7 +218,7 @@
 [ia]     0  (title:("Kongu inscriptions") OR subject:("Kongu inscriptions"))
 [ia]     0  title:(Jain inscriptions Tamil)
 [ia]     0  title:(Buddhist Tamil inscriptions)
-[ia]   117  (title:("Grantha script") OR subject:("Grantha script"))
+[ia]   118  (title:("Grantha script") OR subject:("Grantha script"))
 [ia]     1  title:(Tamil script evolution)
 [ia]     0  title:(Thanjavur Brihadisvara inscriptions)
 [ia]     4  (title:("Chidambaram inscriptions") OR subject:("Chidambaram inscriptions"))
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18732
-[ia] relevant: 7546
-[ia] 7546 reused, enriching 0 new items via metadata API
-[ia] saved 7546 records
-[ia] took 1008s
-total 1008s
+[ia] raw unique hits: 18733
+[ia] relevant: 7547
+[ia] 7546 reused, enriching 1 new items via metadata API
+[ia] saved 7547 records
+[ia] took 815s
+total 815s
