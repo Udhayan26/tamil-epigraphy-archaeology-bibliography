@@ -112,7 +112,7 @@
 [ia]     0  title:(akalvaippakam*)
 [ia]     0  title:("paarai oviyangal")
 [ia]     0  title:("tamil pirami")
-[ia]   115  title:(tamili*)
+[ia]   213  title:(tamili*)
 [ia]     3  title:(vatteluttu*)
 [ia]     0  title:(vattezhuthu*)
 [ia]    11  title:(sasanam*)
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18736
+[ia] raw unique hits: 18834
 [ia] relevant: 7548
 [ia] 7548 reused, enriching 0 new items via metadata API
 [ia] saved 7548 records
-[ia] took 675s
-total 675s
+[ia] took 564s
+total 564s
