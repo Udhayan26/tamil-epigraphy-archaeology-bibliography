@@ -172,6 +172,26 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "Acc.No.23597-ChidambaramSeppedugal...-2015",
+"title": "சிதம்பரம் செப்பேடுகள்",
+"alt_title": "",
+"authors": "ச. கிருஷ்ண்மூர்த்தி",
+"publisher": "மெய்யப்பன் பதிப்பகம், 53, புதுத்தெரு, சிதம்பரம் - 608 001",
+"place": "",
+"year": "2015",
+"language": "தமிழ்",
+"subjects": "கல்வெட்டு",
+"url": "https://archive.org/details/Acc.No.23597-ChidambaramSeppedugal...-2015",
+"access": "open",
+"read_url": "https://archive.org/details/Acc.No.23597-ChidambaramSeppedugal...-2015",
+"download_url": "https://archive.org/download/Acc.No.23597-ChidambaramSeppedugal...-2015/Acc.No.23597-ChidambaramSeppedugal...-2015.pdf",
+"collection": "koviloorandavarlibrary; patron-library-collection",
+"description": "",
+"enriched": true,
+"imagecount": "212"
+},
+{
+"source": "Internet Archive",
 "source_id": "KMM0934-KalvettuVilakkaurai-1955",
 "title": "கல்வெட்டு விளக்க உரை",
 "alt_title": "",
@@ -111052,7 +111072,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.24923-epigraphia-indica-arabic-and-persian-supplement-in-continuation-of-the",
 "download_url": "https://archive.org/download/tdl.24923-epigraphia-indica-arabic-and-persian-supplement-in-continuation-of-the/TVA_BOK_0024923_Epigrahia_Indica_Arabic.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-kaustubh_lawate",
 "description": "Keywords: Antiquities, inscriptions, Bhadra gateway",
 "enriched": true
 },
@@ -111090,7 +111110,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.24928-epigraphia-indica-arabic-and-persian-supplement-1966-in-continuation-o",
 "download_url": "https://archive.org/download/tdl.24928-epigraphia-indica-arabic-and-persian-supplement-1966-in-continuation-o/TVA_BOK_0024928_Epigrahia_Indica_Arabic.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-kaustubh_lawate",
 "description": "Keywords: Antiquities, panchgawhan, Qutb Shahi kings, Jahangir",
 "enriched": true
 },
@@ -111147,7 +111167,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.24952-epigraphia-indica-arabic-and-persian-supplement-1962-in-continuation-o",
 "download_url": "https://archive.org/download/tdl.24952-epigraphia-indica-arabic-and-persian-supplement-1962-in-continuation-o/TVA_BOK_0024952_Epigrahia_Indica_Arabic_1962.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-kaustubh_lawate",
 "description": "Keywords: Antiquities, Bahmani inscriptions, Raichur, Khandesh, Bidar inscription",
 "enriched": true
 },
@@ -111185,7 +111205,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/tdl.28350-epigraphia-indica-arabic-and-persian-supplement-in-continuation-of-the",
 "download_url": "https://archive.org/download/tdl.28350-epigraphia-indica-arabic-and-persian-supplement-in-continuation-of-the/TVA_BOK_0028350_Epigraphia_Indica_arabic_and_persian_supplement.pdf",
-"collection": "TamilVirtualAcademy; JaiGyan",
+"collection": "TamilVirtualAcademy; JaiGyan; fav-kaustubh_lawate",
 "description": "Keywords: Gujarat Sultans, Vidarbha, Adil Shahi inscriptions",
 "enriched": true
 },
@@ -133796,7 +133816,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/hgry-brahmasutra-vritti-mitakshara-by-annam-bhatta-edit",
 "download_url": "https://archive.org/download/hgry-brahmasutra-vritti-mitakshara-by-annam-bhatta-edit/Brahmasutra%20Vritti%20Mitakshara%20By%20Annam%20Bhatta%20Edited%20By%20P%20S%20Rama%20Sastri%20Sanskrit%20Vedanta%20Madras%201950%20-%20Government%20Oriental%20Manuscripts%20Library%20Madras.pdf",
-"collection": "nepal-sanskrit-university; patron-library-collection",
+"collection": "nepal-sanskrit-university; patron-library-collection; fav-brpg",
 "description": "'Brahmasutra Vritti Mitakshara By Annam Bhatta Edited By P S Rama Sastri Sanskrit Vedanta Madras 1950 - Government Oriental Manuscripts Library Madras', Rare Books at Balmeeki-Campus",
 "enriched": true
 },

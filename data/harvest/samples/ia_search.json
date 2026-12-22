@@ -219,6 +219,20 @@
    "year": 2011
   },
   {
+   "identifier": "Acc.No.23597-ChidambaramSeppedugal...-2015",
+   "collection": [
+    "koviloorandavarlibrary",
+    "patron-library-collection"
+   ],
+   "creator": "ச. கிருஷ்ண்மூர்த்தி",
+   "date": "2015-01-01T00:00:00Z",
+   "language": "தமிழ்",
+   "publisher": "மெய்யப்பன் பதிப்பகம், 53, புதுத்தெரு, சிதம்பரம் - 608 001",
+   "subject": "கல்வெட்டு",
+   "title": "சிதம்பரம் செப்பேடுகள்",
+   "year": 2015
+  },
+  {
    "identifier": "KMM0934-KalvettuVilakkaurai-1955",
    "collection": [
     "koviloorandavarlibrary",
@@ -2344,16 +2358,4 @@
     "கொடை",
     "தானம்",
     "கோயில்",
-    "Inscription"
-   ],
-   "title": "அரசு அருங்காட்சியகம்"
-  },
-  {
-   "identifier": "tdl.1022-arcu-arungkaattciykm",
-   "collection": [
-    "TamilVirtualAcademy",
-    "JaiGyan"
-   ],
-   "description": "Keywords: ஈரோடு, ஊராட்சிக்கோட்டை, தொல்லியல் துறை, அரசு அருங்காட்சியகம், கல்வெட்டுகள், தமிழ்நாடு, சைவம், தமிழ், வைணவம், தமிழ்க் கல்வெட்டு, பலகைக் கல்வெட்டு, கொடை, தானம், கோயில்",
-   "language": "tam",
-   "subject"
+   
