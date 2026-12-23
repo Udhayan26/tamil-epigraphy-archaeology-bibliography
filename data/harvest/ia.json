@@ -74267,7 +74267,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/kmm-0224-tamizh-vatteazhuththu-1980",
 "download_url": "https://archive.org/download/kmm-0224-tamizh-vatteazhuththu-1980/KMM0224-Tamizh%20Vatteazhuththu%20-%201980.pdf",
-"collection": "koviloorandavarlibrary; patron-library-collection; fav-ennarr; fav-kalai_mani823; fav-padmavasantha; fav-palani_m140",
+"collection": "koviloorandavarlibrary; patron-library-collection; fav-kalai_mani823; fav-padmavasantha; fav-palani_m140; fav-vahees_s; fav-ennarr",
 "description": "தமிழ் வட்டெழுத்து , ஆக்கியோன்: இரா. கிருஷ்ணமூர்த்தி, வெளியிட்டவர் : இரா. கிருஷ்ணமூர்த்தி 161, அண்ணாசாலை, சென்னை-2",
 "enriched": true
 },
@@ -86427,7 +86427,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/kmm-0789-tamizhaga-varalaru-1959",
 "download_url": "https://archive.org/download/kmm-0789-tamizhaga-varalaru-1959/KMM0789-TamizhagaVaralaru-1959.pdf",
-"collection": "koviloorandavarlibrary; patron-library-collection",
+"collection": "koviloorandavarlibrary; patron-library-collection; fav-vahees_s",
 "description": "தமிழக வரலாறு , டாக்டர். மா. இராசமாணிக்கனார், பாரி நிலையம், 59 பிராட்வே, சென்னை 1",
 "enriched": true
 },
@@ -86864,7 +86864,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/acc.-no.-28801-tamilnadu-varalaru-sangakalam-vazhviyal-1983",
 "download_url": "https://archive.org/download/acc.-no.-28801-tamilnadu-varalaru-sangakalam-vazhviyal-1983/Acc.No.28801-TamilnaduVaralaruSangakalam-Vazhviyal-1983.pdf",
-"collection": "koviloorandavarlibrary; patron-library-collection; fav-bogan_vishal",
+"collection": "koviloorandavarlibrary; patron-library-collection; fav-vahees_s; fav-bogan_vishal",
 "description": "தமிழ்நாட்டு வரலாறு, சங்ககாலம் - வாழ்வியல் , தமிழ்நாட்டு வரலாற்றுக்குழு, தமிழ் வளர்ச்சி இயக்கத்திற்காக வெளியிட்டோர் தமிழ்நாட்டுப் பாடநூல் நிறுவனம், சென்னை - 6",
 "enriched": true
 },
@@ -98036,7 +98036,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/digital.asset.karuuvuur_pachupathiisvarar_kooyil_ena_vazangkum_thiru_aanilaik_kooyil_varalaaRu",
 "download_url": "https://archive.org/download/digital.asset.karuuvuur_pachupathiisvarar_kooyil_ena_vazangkum_thiru_aanilaik_kooyil_varalaaRu/%E0%AE%95%E0%AE%B0%E0%AF%82%E0%AE%B5%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AE%9A%E0%AF%81%E0%AE%AA%E0%AE%A4%E0%AF%80%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0%E0%AE%B0%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%8E%E0%AE%A9_%E0%AE%B5%E0%AE%B4%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%81_%E0%AE%86%E0%AE%A9%E0%AE%BF%E0%AE%B2%E0%AF%88%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%BF%E0%AE%B2%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81.pdf",
-"collection": "booksbylanguage_tamil; booksbylanguage",
+"collection": "booksbylanguage_tamil; booksbylanguage; fav-ramap",
 "description": "",
 "enriched": true
 },
