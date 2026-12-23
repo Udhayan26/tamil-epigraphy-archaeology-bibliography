@@ -546,7 +546,7 @@
 [ol] q=Pudukkottai history first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Kongu country history first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=Polygars Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] q=South Indian history first_publish_year:[2024 TO 2026]: page 1 docs 5
+[ol] q=South Indian history first_publish_year:[2024 TO 2026]: page 1 docs 6
 [ol] q=medieval South India first_publish_year:[2024 TO 2026]: page 1 docs 3
 [ol] q=Tamil country Vijayanagar first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=temple history Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1213 records
-[ol] took 1094s
-total 1094s
+[ol] took 1072s
+total 1072s
