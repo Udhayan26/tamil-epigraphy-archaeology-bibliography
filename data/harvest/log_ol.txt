@@ -419,7 +419,7 @@
 [ol] q=South Indian palaeography first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=hero stones Tamil first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=hero stones Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] ERR memorial stones South India first_publish_year:[2024 TO 2026] HTTP Error 502: Bad Gateway
+[ol] q=memorial stones South India first_publish_year:[2024 TO 2026]: page 1 docs 2
 [ol] q=rock art Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=rock paintings Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=prehistoric rock art South India first_publish_year:[2024 TO 2026]: page 1 docs 1
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1213 records
-[ol] took 997s
-total 997s
+[ol] took 1474s
+total 1474s

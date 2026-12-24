@@ -83539,7 +83539,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/rmrl_13969_1957",
 "download_url": "https://archive.org/download/rmrl_13969_1957/13969-Unknown%20_%20Classical-Thabaal%20Muthiraigal%20Segarikkum%20Kalai--Unknown%20_%20Classical-%E0%AE%A4%E0%AE%AA%E0%AE%BE%E0%AE%B2%E0%AF%8D%20%E0%AE%AE%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%B0%E0%AF%88%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%9A%E0%AF%87%E0%AE%95%E0%AE%B0%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%E0%AE%AE%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%88%20%281957%29-Roja%20Muthiah%20Digital%20Library.pdf",
-"collection": "opensource",
+"collection": "roja-muthiah-research-library; patron-library-collection",
 "description": "Digitized from the Roja Muthiah Research Library (RMRL) digital archive (https://rmrl.in). Catalog ID: 13969. Shelf Mark: 18296. Place: Cuddalore. Publisher: G. Samuel. Publication Year: 1957. Physical Description: 77 p. ; 18 cm.. Scraped from rmrl.in HTML flipbooks to pdf by KalvettuByte",
 "enriched": true
 },
