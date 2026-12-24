@@ -5980,19 +5980,19 @@
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf"
 },
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf"
-},
-{
 "read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf"
 }
 ],
 "other_source_urls": [
 "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
 "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
-"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
-"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf"
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf"
 ],
 "sources": [
 "Wikimedia Commons"
@@ -20493,7 +20493,7 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 37",
 "title_en_note": "",
-"alt_title": "Epigraphia Indica Vol 37",
+"alt_title": "Epigraphia Indica Vol 37 No. 5 January 1968",
 "authors": "",
 "authors_roman": "",
 "publisher": "Manager of Publications [etc",
@@ -20509,18 +20509,18 @@
 "notes": "",
 "subjects": "English Journals; University of Calcutta",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_37.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._5_January_1968.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_37_No._5_January_1968.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._5_January_1968.pdf",
 "copies": [
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._5_January_1968.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_37_No._5_January_1968.pdf"
-},
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._8_October_1968.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_37_No._8_October_1968.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_37.pdf"
 },
 {
 "read": "https://archive.org/details/dli.calcutta.06118",
@@ -20528,8 +20528,8 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._5_January_1968.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37_No._8_October_1968.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_37.pdf",
 "https://catalog.hathitrust.org/Record/000530277",
 "https://archive.org/details/dli.calcutta.06118"
 ],
@@ -21751,14 +21751,6 @@
 "source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39.pdf",
 "copies": [
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._4_October_1971.pdf"
-},
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._1_January_1971.pdf"
-},
-{
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._6_April_1972.pdf"
 },
@@ -21767,8 +21759,16 @@
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._7_January_1973.pdf"
 },
 {
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._4_October_1971.pdf"
+},
+{
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._5_January_1972.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_39_No._1_January_1971.pdf"
 },
 {
 "read": "https://archive.org/details/dli.calcutta.06119",
@@ -21776,11 +21776,11 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._6_April_1972.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._7_January_1973.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf"
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._4_October_1971.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._5_January_1972.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_39_No._1_January_1971.pdf"
 ],
 "sources": [
 "Wikimedia Commons",
@@ -22823,7 +22823,7 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 40",
 "title_en_note": "",
-"alt_title": "Epigraphia Indica Vol 40 No. 1 April 1973",
+"alt_title": "Epigraphia Indica Vol 40 No. 3 October 1973",
 "authors": "",
 "authors_roman": "",
 "publisher": "Manager of Publications [etc",
@@ -22839,26 +22839,26 @@
 "notes": "",
 "subjects": "",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._3_October_1973.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
 "copies": [
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._2_July_1973.pdf"
-},
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._6_July_1974.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._6_July_1974.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._1_April_1973.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._5_April_1974.pdf"
 },
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._3_October_1973.pdf"
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_40_No._2_July_1973.pdf"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._4_January_1974.pdf",
@@ -22866,10 +22866,10 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._6_July_1974.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._1_April_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._5_April_1974.pdf",
-"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._3_October_1973.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._2_July_1973.pdf",
 "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_40_No._4_January_1974.pdf"
 ],
 "sources": [
@@ -112790,13 +112790,13 @@
 "added": "2026-10-29"
 },
 {
-"id": "TB-009056",
+"id": "TB-009055",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
 "category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
-"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
-"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 2 '''",
+"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
+"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
+"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 1 '''",
 "title_en_note": "romanised from Tamil",
 "alt_title": "",
 "authors": "[[:பகுப்பு:திரவெலியன், யோ. ம.",
@@ -112810,22 +112810,22 @@
 "type": "Book",
 "series": "",
 "isbn": "",
-"pages": "554",
+"pages": "556",
 "notes": "",
 "subjects": "வரலாறு",
 "access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
-"download_url": "http://noolaham.net/project/38/3722/3722.pdf",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
+"download_url": "http://noolaham.net/project/38/3721/3721.pdf",
 "buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
 "copies": [
 {
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
-"pdf": "http://noolaham.net/project/38/3721/3721.pdf"
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
+"pdf": "http://noolaham.net/project/38/3722/3722.pdf"
 }
 ],
 "other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1"
+"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2"
 ],
 "sources": [
 "Noolaham"
@@ -113992,19 +113992,19 @@
 "notes": "",
 "subjects": "",
 "access": "open",
-"read_url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
+"read_url": "https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
 "download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/001250613",
 "copies": [
 {
-"read": "https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
+"read": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
 "pdf": ""
 }
 ],
 "other_source_urls": [
-"https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
-"https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf"
+"https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
+"https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D"
 ],
 "sources": [
 "HathiTrust",
@@ -169766,7 +169766,7 @@
 "title_ta": "",
 "title_en": "Indian Antiquary, Vol. 4",
 "title_en_note": "",
-"alt_title": "The Indian Antiquary, Vol. 4-1875",
+"alt_title": "The Indian Antiquary Vol 4 (IGNCA)",
 "authors": "Archaeological Survey of India",
 "authors_roman": "",
 "publisher": "Popular Prakashan [etc",
@@ -169782,14 +169782,14 @@
 "notes": "The Indian Antiquary: a Journal of Oriental Research / ed. by Jas. Burgess. - Vol. 4 (1875). - Bombay 1875. - v, 354 p.",
 "subjects": "Antiquities; India; Archaeology; Epigraphy; genealogy",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary%2C_Vol._4-1875.djvu",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary%2C_Vol._4-1875.djvu",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary%2C_Vol._4-1875.djvu",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf",
 "copies": [
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf"
+"read": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary%2C_Vol._4-1875.djvu",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary%2C_Vol._4-1875.djvu"
 },
 {
 "read": "https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_4_%28IA_indianantiquarya014355mbp%29.pdf",
@@ -169821,7 +169821,7 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_4_%28IGNCA%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary%2C_Vol._4-1875.djvu",
 "https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_4_%28IA_indianantiquarya014355mbp%29.pdf",
 "https://catalog.hathitrust.org/Record/000501150",
 "https://catalog.hathitrust.org/Record/000501154",
@@ -171447,7 +171447,7 @@
 "title_ta": "",
 "title_en": "Indian Antiquary, Vol. 22",
 "title_en_note": "",
-"alt_title": "THE INDIAN ANTIQUARY A JOURNAL OF ORIENTAL RESEARCH VOL 22 (IA indianantiquarya014360mbp)",
+"alt_title": "The Indian Antiquary Vol 22",
 "authors": "Gopalakrishna Naidu,g.t",
 "authors_roman": "",
 "publisher": "Popular Prakashan [etc",
@@ -171463,14 +171463,14 @@
 "notes": "",
 "subjects": "RMSC",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/THE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_22.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary_Vol_22.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_22.pdf",
 "copies": [
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_22.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Indian_Antiquary_Vol_22.pdf"
+"read": "https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/THE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf"
 },
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=coo.31924079325571",
@@ -171502,7 +171502,7 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AThe_Indian_Antiquary_Vol_22.pdf",
+"https://commons.wikimedia.org/wiki/File%3ATHE_INDIAN_ANTIQUARY_A_JOURNAL_OF_ORIENTAL_RESEARCH_VOL_22_%28IA_indianantiquarya014360mbp%29.pdf",
 "https://catalog.hathitrust.org/Record/000501150",
 "https://catalog.hathitrust.org/Record/009790464",
 "https://archive.org/details/in.ernet.dli.2015.367496",

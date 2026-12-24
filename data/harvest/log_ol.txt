@@ -236,31 +236,31 @@
 [ol] q=தொல்பொருள்: page 1 docs 0
 [ol] q=அகழாய்வு: page 1 docs 0
 [ol] q=அகழ்வாய்வு: page 1 docs 0
-[ol] ERR அகழ்வைப்பகம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR பாறை ஓவியம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR பாறை ஓவியங்கள் <urlopen error [Errno 111] Connection refused>
-[ol] ERR குகை ஓவியங்கள் <urlopen error [Errno 111] Connection refused>
-[ol] ERR தமிழ்-பிராமி <urlopen error [Errno 111] Connection refused>
-[ol] ERR தமிழ் பிராமி <urlopen error [Errno 111] Connection refused>
-[ol] ERR தமிழி <urlopen error [Errno 111] Connection refused>
-[ol] ERR வட்டெழுத்து <urlopen error [Errno 111] Connection refused>
-[ol] ERR பட்டயம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR சாசனம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR சாசனங்கள் <urlopen error [Errno 111] Connection refused>
-[ol] ERR நாணயவியல் <urlopen error [Errno 111] Connection refused>
-[ol] ERR பழங்காசுகள் <urlopen error [Errno 111] Connection refused>
-[ol] ERR பெருங்கற்காலம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR முதுமக்கள் தாழி <urlopen error [Errno 111] Connection refused>
-[ol] ERR கீழடி <urlopen error [Errno 111] Connection refused>
-[ol] ERR ஆதிச்சநல்லூர் <urlopen error [Errno 111] Connection refused>
-[ol] ERR கொடுமணல் <urlopen error [Errno 111] Connection refused>
-[ol] ERR சிவகளை <urlopen error [Errno 111] Connection refused>
-[ol] ERR பொருந்தல் <urlopen error [Errno 111] Connection refused>
-[ol] ERR அழகன்குளம் <urlopen error [Errno 111] Connection refused>
-[ol] ERR பூம்புகார் அகழாய்வு <urlopen error [Errno 111] Connection refused>
-[ol] ERR தொல்லெழுத்தியல் <urlopen error [Errno 111] Connection refused>
-[ol] ERR ஓலைச்சுவடி <urlopen error [Errno 111] Connection refused>
-[ol] ERR ஓலைச்சுவடிகள் <urlopen error [Errno 111] Connection refused>
+[ol] q=அகழ்வைப்பகம்: page 1 docs 0
+[ol] q=பாறை ஓவியம்: page 1 docs 0
+[ol] q=பாறை ஓவியங்கள்: page 1 docs 0
+[ol] q=குகை ஓவியங்கள்: page 1 docs 0
+[ol] q=தமிழ்-பிராமி: page 1 docs 0
+[ol] q=தமிழ் பிராமி: page 1 docs 0
+[ol] q=தமிழி: page 1 docs 0
+[ol] q=வட்டெழுத்து: page 1 docs 0
+[ol] q=பட்டயம்: page 1 docs 1
+[ol] q=சாசனம்: page 1 docs 0
+[ol] q=சாசனங்கள்: page 1 docs 0
+[ol] q=நாணயவியல்: page 1 docs 0
+[ol] q=பழங்காசுகள்: page 1 docs 0
+[ol] q=பெருங்கற்காலம்: page 1 docs 0
+[ol] q=முதுமக்கள் தாழி: page 1 docs 0
+[ol] q=கீழடி: page 1 docs 1
+[ol] q=ஆதிச்சநல்லூர்: page 1 docs 1
+[ol] q=கொடுமணல்: page 1 docs 0
+[ol] q=சிவகளை: page 1 docs 0
+[ol] q=பொருந்தல்: page 1 docs 0
+[ol] q=அழகன்குளம்: page 1 docs 0
+[ol] q=பூம்புகார் அகழாய்வு: page 1 docs 0
+[ol] q=தொல்லெழுத்தியல்: page 1 docs 0
+[ol] q=ஓலைச்சுவடி: page 1 docs 0
+[ol] q=ஓலைச்சுவடிகள்: page 1 docs 0
 [ol] q=சுவடியியல்: page 1 docs 0
 [ol] q=ஏட்டுச்சுவடி: page 1 docs 0
 [ol] q=சுவடிகள்: page 1 docs 0
@@ -419,7 +419,7 @@
 [ol] q=South Indian palaeography first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=hero stones Tamil first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=hero stones Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
-[ol] q=memorial stones South India first_publish_year:[2024 TO 2026]: page 1 docs 2
+[ol] ERR memorial stones South India first_publish_year:[2024 TO 2026] HTTP Error 502: Bad Gateway
 [ol] q=rock art Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=rock paintings Tamil Nadu first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=prehistoric rock art South India first_publish_year:[2024 TO 2026]: page 1 docs 1
@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2024 TO 2026]: page 1 docs 0
 [ol] saved 1213 records
-[ol] took 1492s
-total 1492s
+[ol] took 997s
+total 997s
