@@ -1,49 +1,54 @@
 {
- "created": 1797939502,
- "d1": "ia601409.us.archive.org",
- "d2": "ia801409.us.archive.org",
- "dir": "/1/items/Acc.No.23597-ChidambaramSeppedugal...-2015",
- "files_count": 6,
- "item_last_updated": 1797937475,
- "item_size": 133514800,
- "metadata": {
-  "identifier": "Acc.No.23597-ChidambaramSeppedugal...-2015",
-  "collection": [
-   "koviloorandavarlibrary",
-   "patron-library-collection"
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn721905.ca.archive.org",
+    "dir": "/0/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in"
+   }
   ],
-  "contributor": "Koviloor Andavar Library",
-  "creator": "ச. கிருஷ்ண்மூர்த்தி",
-  "date": "2015",
-  "language": "தமிழ்",
-  "mediatype": "texts",
-  "publisher": "மெய்யப்பன் பதிப்பகம், 53, புதுத்தெரு, சிதம்பரம் - 608 001",
-  "subject": "கல்வெட்டு",
-  "title": "சிதம்பரம் செப்பேடுகள்",
-  "uploader": "kaldigitalarchive@outlook.com",
-  "collection_added": "patron-library-collection",
-  "publicdate": "2026-12-22 10:37:27",
-  "addeddate": "2026-12-22 10:37:27",
-  "identifier-access": "http://archive.org/details/Acc.No.23597-ChidambaramSeppedugal...-2015",
-  "identifier-ark": "ark:/13960/s2vhbvg0n8p",
-  "imagecount": "212",
-  "ppi": "400"
+  "workable": [
+   {
+    "server": "dn721905.ca.archive.org",
+    "dir": "/0/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in"
+   }
+  ]
  },
- "pending_tasks": true,
- "server": "ia601409.us.archive.org",
- "servers_unavailable": true,
- "tasks": [
-  {
-   "task_id": 5811540084,
-   "cmd": "derive.php",
-   "priority": -7,
-   "wait_admin": 1,
-   "color": "blue",
-   "status": "running"
-  }
- ],
- "uniq": 1655983445,
+ "created": 1798053448,
+ "d1": "ia601502.us.archive.org",
+ "d2": "ia801502.us.archive.org",
+ "dir": "/25/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
+ "files_count": 16,
+ "item_last_updated": 1798046425,
+ "item_size": 333843843,
+ "metadata": {
+  "identifier": "ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
+  "mediatype": "texts",
+  "collection": "opensource",
+  "creator": "Government Press",
+  "description": "'A Descriptive Catalogue Of Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XX Kavyas S Kuppuswami Sastri English 1918 - Government Press', Arya Samaj Charitable Foundation",
+  "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+  "subject": [
+   "Arya Samaj Charitable Foundation",
+   "Arya-Samaj-Chennai",
+   "LCK-M"
+  ],
+  "title": "A Descriptive Catalogue Of Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XX Kavyas S Kuppuswami Sastri English 1918 - Government Press",
+  "uploader": "Arya_samaj_chennai@zohomail.in",
+  "publicdate": "2026-12-23 16:41:21",
+  "addeddate": "2026-12-23 16:41:21",
+  "curation": "[curator]validator@archive.org[/curator][date]20261223164323[/date][comment]checked for malware[/comment]",
+  "identifier-access": "http://archive.org/details/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
+  "identifier-ark": "ark:/13960/s2hd4pkqdz3",
+  "ocr_module_version": "0.0.21",
+  "ocr_converted": "pdf-to-hocr 1.1.37",
+  "page_number_confidence": "0",
+  "page_number_module_version": "1.0.5"
+ },
+ "server": "ia601502.us.archive.org",
+ "uniq": 907373769,
  "workable_servers": [
-  "ia601409.us.archive.org"
+  "ia601502.us.archive.org",
+  "ia801502.us.archive.org"
  ]
 }
