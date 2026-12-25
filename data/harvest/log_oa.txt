@@ -126,6 +126,7 @@
 [oa] ERR Tamil manuscripts conservation HTTP Error 401: Unauthorized
 [oa] Tamil manuscripts conservation: total so far 658
 [oa] cadjan manuscripts: total so far 658
+[oa] ERR palm leaf records Tamil Nadu HTTP Error 401: Unauthorized
 [oa] palm leaf records Tamil Nadu: total so far 660
 [oa] ERR Chola coins HTTP Error 429: Too Many Requests
 [oa] Chola coins: total so far 660
@@ -259,17 +260,17 @@
 [oa] Madras district gazetteer: total so far 660
 [oa] ERR Tamils eighteen hundred years ago HTTP Error 429: Too Many Requests
 [oa] Tamils eighteen hundred years ago: total so far 660
-[oa] ERR Tamilakam HTTP Error 429: Too Many Requests
+[oa] ERR Tamilakam HTTP Error 503: Service Unavailable
 [oa] Tamilakam: total so far 660
-[oa] ERR kalvettu HTTP Error 429: Too Many Requests
+[oa] ERR kalvettu HTTP Error 503: Service Unavailable
 [oa] kalvettu: total so far 660
-[oa] ERR kalvettukal HTTP Error 429: Too Many Requests
+[oa] ERR kalvettukal HTTP Error 503: Service Unavailable
 [oa] kalvettukal: total so far 660
-[oa] ERR kalvettukkal HTTP Error 429: Too Many Requests
+[oa] ERR kalvettukkal HTTP Error 503: Service Unavailable
 [oa] kalvettukkal: total so far 660
-[oa] ERR kalvettugal HTTP Error 429: Too Many Requests
+[oa] ERR kalvettugal HTTP Error 503: Service Unavailable
 [oa] kalvettugal: total so far 660
-[oa] ERR kalvetukal HTTP Error 429: Too Many Requests
+[oa] ERR kalvetukal HTTP Error 503: Service Unavailable
 [oa] kalvetukal: total so far 660
 [oa] ERR kalvettiyal HTTP Error 429: Too Many Requests
 [oa] kalvettiyal: total so far 660
@@ -283,45 +284,84 @@
 [oa] seppedukal: total so far 660
 [oa] ERR ceppetu HTTP Error 429: Too Many Requests
 [oa] ceppetu: total so far 660
+[oa] ERR ceppetukal HTTP Error 429: Too Many Requests
 [oa] ceppetukal: total so far 660
+[oa] ERR nadukal HTTP Error 429: Too Many Requests
 [oa] nadukal: total so far 660
+[oa] ERR nadukarkal HTTP Error 429: Too Many Requests
 [oa] nadukarkal: total so far 660
+[oa] ERR natukal HTTP Error 429: Too Many Requests
 [oa] natukal: total so far 660
+[oa] ERR natukarkal HTTP Error 429: Too Many Requests
 [oa] natukarkal: total so far 660
+[oa] ERR tholliyal HTTP Error 429: Too Many Requests
 [oa] tholliyal: total so far 660
+[oa] ERR tolliyal HTTP Error 429: Too Many Requests
 [oa] tolliyal: total so far 660
+[oa] ERR tholporul HTTP Error 503: Service Unavailable
 [oa] tholporul: total so far 660
+[oa] ERR agazhaivu HTTP Error 503: Service Unavailable
 [oa] agazhaivu: total so far 660
+[oa] ERR akalayvu HTTP Error 503: Service Unavailable
 [oa] akalayvu: total so far 660
+[oa] ERR akazhaivu HTTP Error 503: Service Unavailable
 [oa] akazhaivu: total so far 660
+[oa] ERR akalvaippakam HTTP Error 503: Service Unavailable
 [oa] akalvaippakam: total so far 660
+[oa] ERR paarai oviyangal HTTP Error 503: Service Unavailable
 [oa] paarai oviyangal: total so far 660
+[oa] ERR tamil pirami HTTP Error 503: Service Unavailable
 [oa] tamil pirami: total so far 660
+[oa] ERR tamili HTTP Error 503: Service Unavailable
 [oa] tamili: total so far 660
+[oa] ERR vatteluttu HTTP Error 503: Service Unavailable
 [oa] vatteluttu: total so far 660
+[oa] ERR vattezhuthu HTTP Error 503: Service Unavailable
 [oa] vattezhuthu: total so far 660
+[oa] ERR sasanam HTTP Error 503: Service Unavailable
 [oa] sasanam: total so far 660
+[oa] ERR pattayam HTTP Error 503: Service Unavailable
 [oa] pattayam: total so far 660
+[oa] ERR olaichuvadi HTTP Error 429: Too Many Requests
 [oa] olaichuvadi: total so far 660
+[oa] ERR olai chuvadi HTTP Error 429: Too Many Requests
 [oa] olai chuvadi: total so far 660
+[oa] ERR olaiccuvati HTTP Error 429: Too Many Requests
 [oa] olaiccuvati: total so far 660
+[oa] ERR cuvatiyiyal HTTP Error 429: Too Many Requests
 [oa] cuvatiyiyal: total so far 660
+[oa] ERR suvadiyiyal HTTP Error 429: Too Many Requests
 [oa] suvadiyiyal: total so far 660
-[oa] suvadi: total so far 661
-[oa] kacukal: total so far 661
-[oa] kasukal: total so far 661
-[oa] nanayangal: total so far 661
-[oa] varalaru: total so far 663
-[oa] varalaaru: total so far 663
-[oa] cholar varalaru: total so far 663
-[oa] pandiyar varalaru: total so far 663
-[oa] pallavar varalaru: total so far 663
-[oa] tamilaka varalaru: total so far 663
-[oa] tamilnattu varalaru: total so far 663
-[oa] talavaralaru: total so far 663
-[oa] tala varalaru: total so far 663
-[oa] meykkirtti: total so far 664
-[oa] meikeerthi: total so far 664
-[oa] saved 197 records
-[oa] took 16649s
-total 16649s
+[oa] ERR suvadi HTTP Error 429: Too Many Requests
+[oa] suvadi: total so far 660
+[oa] ERR kacukal HTTP Error 429: Too Many Requests
+[oa] kacukal: total so far 660
+[oa] ERR kasukal HTTP Error 429: Too Many Requests
+[oa] kasukal: total so far 660
+[oa] ERR nanayangal HTTP Error 429: Too Many Requests
+[oa] nanayangal: total so far 660
+[oa] ERR varalaru HTTP Error 429: Too Many Requests
+[oa] varalaru: total so far 660
+[oa] ERR varalaaru HTTP Error 429: Too Many Requests
+[oa] varalaaru: total so far 660
+[oa] ERR cholar varalaru HTTP Error 429: Too Many Requests
+[oa] cholar varalaru: total so far 660
+[oa] ERR pandiyar varalaru HTTP Error 429: Too Many Requests
+[oa] pandiyar varalaru: total so far 660
+[oa] ERR pallavar varalaru HTTP Error 429: Too Many Requests
+[oa] pallavar varalaru: total so far 660
+[oa] ERR tamilaka varalaru HTTP Error 429: Too Many Requests
+[oa] tamilaka varalaru: total so far 660
+[oa] ERR tamilnattu varalaru HTTP Error 429: Too Many Requests
+[oa] tamilnattu varalaru: total so far 660
+[oa] ERR talavaralaru HTTP Error 429: Too Many Requests
+[oa] talavaralaru: total so far 660
+[oa] ERR tala varalaru HTTP Error 429: Too Many Requests
+[oa] tala varalaru: total so far 660
+[oa] ERR meykkirtti HTTP Error 429: Too Many Requests
+[oa] meykkirtti: total so far 660
+[oa] ERR meikeerthi HTTP Error 429: Too Many Requests
+[oa] meikeerthi: total so far 660
+[oa] saved 196 records
+[oa] took 19725s
+total 19725s
