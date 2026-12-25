@@ -2,53 +2,69 @@
  "alternate_locations": {
   "servers": [
    {
-    "server": "dn721905.ca.archive.org",
-    "dir": "/0/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in"
+    "server": "dn711207.ca.archive.org",
+    "dir": "/0/items/tdl.41201-a-dictionary-tamil-and-english-part-2"
    }
   ],
   "workable": [
    {
-    "server": "dn721905.ca.archive.org",
-    "dir": "/0/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in"
+    "server": "dn711207.ca.archive.org",
+    "dir": "/0/items/tdl.41201-a-dictionary-tamil-and-english-part-2"
    }
   ]
  },
- "created": 1798053448,
- "d1": "ia601502.us.archive.org",
- "d2": "ia801502.us.archive.org",
- "dir": "/25/items/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
- "files_count": 16,
- "item_last_updated": 1798046425,
- "item_size": 333843843,
+ "created": 1798178527,
+ "d1": "ia601605.us.archive.org",
+ "d2": "ia801605.us.archive.org",
+ "dir": "/4/items/tdl.41201-a-dictionary-tamil-and-english-part-2",
+ "files_count": 17,
+ "item_last_updated": 1798148551,
+ "item_size": 872814199,
  "metadata": {
-  "identifier": "ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
-  "mediatype": "texts",
-  "collection": "opensource",
-  "creator": "Government Press",
-  "description": "'A Descriptive Catalogue Of Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XX Kavyas S Kuppuswami Sastri English 1918 - Government Press', Arya Samaj Charitable Foundation",
-  "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "scanner": "Internet Archive HTML5 Uploader 1.7.0",
-  "subject": [
-   "Arya Samaj Charitable Foundation",
-   "Arya-Samaj-Chennai",
-   "LCK-M"
+  "identifier": "tdl.41201-a-dictionary-tamil-and-english-part-2",
+  "collection": [
+   "TamilVirtualAcademy",
+   "JaiGyan"
   ],
-  "title": "A Descriptive Catalogue Of Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XX Kavyas S Kuppuswami Sastri English 1918 - Government Press",
-  "uploader": "Arya_samaj_chennai@zohomail.in",
-  "publicdate": "2026-12-23 16:41:21",
-  "addeddate": "2026-12-23 16:41:21",
-  "curation": "[curator]validator@archive.org[/curator][date]20261223164323[/date][comment]checked for malware[/comment]",
-  "identifier-access": "http://archive.org/details/ncot-a-descriptive-catalogue-of-sanskrit-manuscripts-in",
-  "identifier-ark": "ark:/13960/s2hd4pkqdz3",
+  "description": "Keywords: கஞ்சகம் - the end of the cloth, கபடம்  - fraud, பித்தகாய்ச்சல் - bilious fever, தேன்கூடு - honey comb, சாசனம் - oath",
+  "language": "tam",
+  "mediatype": "texts",
+  "original_url": "https://tamildigitallibrary.in/Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-41201-A%20dictionary%20Tamil%20and%20English",
+  "scanner": "Internet Archive Python library 5.4.0",
+  "subject": [
+   "கஞ்சகம் - the end of the cloth",
+   "கபடம்  - fraud",
+   "பித்தகாய்ச்சல் - bilious fever",
+   "தேன்கூடு - honey comb",
+   "சாசனம் - oath",
+   "Book"
+  ],
+  "title": "நூல் - A dictionary Tamil and English   - Part 2",
+  "uploader": "omshivaprakash@gmail.com",
+  "collection_added": "JaiGyan",
+  "publicdate": "2026-05-28 00:59:27",
+  "addeddate": "2026-05-28 00:59:27",
+  "identifier-access": "http://archive.org/details/tdl.41201-a-dictionary-tamil-and-english-part-2",
+  "identifier-ark": "ark:/13960/s2k1t20wj8w",
+  "ppi": "280",
+  "ocr": "tesseract 5.3.0-6-g76ae",
+  "ocr_parameters": "-l tam",
   "ocr_module_version": "0.0.21",
-  "ocr_converted": "pdf-to-hocr 1.1.37",
-  "page_number_confidence": "0",
-  "page_number_module_version": "1.0.5"
+  "ocr_detected_script": "Latin",
+  "ocr_detected_script_conf": "0.9858",
+  "ocr_detected_lang": "ta",
+  "ocr_detected_lang_conf": "1.0000",
+  "page_number_confidence": "73",
+  "page_number_module_version": "1.0.5",
+  "pdf_degraded": "invalid-jp2-headers",
+  "pdf_module_version": "0.0.25",
+  "noarchivetorrent": "true",
+  "curation": "[curator]jscott@archive.org[/curator][date]20261224214216[/date][state]un-dark[/state][comment]Undarked by Inspection - Jason Scott[/comment]"
  },
- "server": "ia601502.us.archive.org",
- "uniq": 907373769,
+ "server": "ia801605.us.archive.org",
+ "uniq": 2099657555,
  "workable_servers": [
-  "ia601502.us.archive.org",
-  "ia801502.us.archive.org"
+  "ia801605.us.archive.org",
+  "ia601605.us.archive.org"
  ]
 }
