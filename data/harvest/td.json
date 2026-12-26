@@ -2137,19 +2137,6 @@
 },
 {
 "source": "TDL-details",
-"source_id": "tdl.41201-a-dictionary-tamil-and-english-part-2",
-"title": "நூல் - A dictionary Tamil and English - Part 2",
-"url": "",
-"authors": "",
-"publisher": "",
-"place": "",
-"year": "",
-"pages": "",
-"isbn": "",
-"tried": "2026-12-25"
-},
-{
-"source": "TDL-details",
 "source_id": "tdl.50941-nuul-vllipurm-tngkttkttttuc-caacnnnm",
 "title": "நூல் - வல்லிபுரம் தங்கத்தகட்டுச் சாசனம்",
 "url": "https://tamildigitallibrary.in/Marc-Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-50941-%E0%AE%B5%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BF%E0%AE%AA%E0%AF%81%E0%AE%B0%E0%AE%AE%E0%AF%8D%20%E0%AE%A4%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%9A%E0%AF%8D%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D",
@@ -6383,6 +6370,19 @@
 "year": "",
 "pages": "",
 "isbn": ""
+},
+{
+"source": "TDL-details",
+"source_id": "tdl.41201-a-dictionary-tamil-and-english-part-2",
+"title": "நூல் - A dictionary Tamil and English - Part 2",
+"url": "",
+"authors": "",
+"publisher": "",
+"place": "",
+"year": "",
+"pages": "",
+"isbn": "",
+"tried": "2026-12-25"
 },
 {
 "source": "TDL-details",
