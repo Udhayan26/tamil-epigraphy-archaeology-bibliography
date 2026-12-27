@@ -1,14 +1,14 @@
 au.json: previous 2189, this run 2189, kept from before 0, total 2189
-cm.json: previous 281, this run 61, kept from before 220, total 281
+cm.json: previous 281, this run 162, kept from before 119, total 281
 doab.json: previous 0, this run 0, kept from before 0, total 0
 gb.json: previous 0, this run 0, kept from before 0, total 0
 ht.json: previous 5198, this run 5198, kept from before 0, total 5198
 ia.json: previous 7953, this run 7551, kept from before 402, total 7953
 loc.json: previous 42, this run 42, kept from before 0, total 42
-nl.json: previous 315, this run 155, kept from before 160, total 315
+nl.json: previous 315, this run 148, kept from before 167, total 315
 oa.json: previous 518, this run 518, kept from before 0, total 518
 ol.json: previous 2358, this run 1213, kept from before 1145, total 2358
 td.json: previous 2574, this run 2574, kept from before 0, total 2574
 wi.json: previous 65, this run 64, kept from before 1, total 65
-ws.json: previous 611, this run 602, kept from before 9, total 611
+ws.json: previous 611, this run 596, kept from before 15, total 611
 xs.json: previous 0, this run 0, kept from before 0, total 0
