@@ -1,22 +1,22 @@
 {
 "generated": "2026-12-28",
-"count": 4720,
-"with_author": 3198,
+"count": 4728,
+"with_author": 3204,
 "with_publisher": 2937,
 "with_year": 3293,
-"open_access": 2883,
-"with_download": 2409,
+"open_access": 2891,
+"with_download": 2418,
 "heritage_records": 4264,
 "with_buy": 0,
 "access": {
-"open": 2883,
+"open": 2891,
 "catalogue": 1649,
 "": 46,
 "open-us": 100,
 "borrow": 42
 },
 "sources": {
-"Internet Archive": 2352,
+"Internet Archive": 2360,
 "Noolaham": 197,
 "Open Library": 1234,
 "Curated": 206,
@@ -32,7 +32,7 @@
 "EPG": {
 "en": "Epigraphy: Manuals, Palaeography & Studies",
 "ta": "கல்வெட்டியல்: கையேடுகள், எழுத்தியல், ஆய்வுகள்",
-"count": 143
+"count": 145
 },
 "ASI": {
 "en": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
@@ -52,7 +52,7 @@
 "TBR": {
 "en": "Tamil-Brahmi, Vatteluttu & Early Writing",
 "ta": "தமிழ்-பிராமி, வட்டெழுத்து",
-"count": 102
+"count": 107
 },
 "HER": {
 "en": "Hero Stones & Memorial Stones",
@@ -102,7 +102,7 @@
 "PLM": {
 "en": "Palm-leaf Manuscripts & Manuscriptology",
 "ta": "ஓலைச்சுவடிகள், சுவடியியல்",
-"count": 250
+"count": 251
 },
 "SEA": {
 "en": "Seals, Rock-cut Caves & Jain Beds",
@@ -4111,6 +4111,103 @@
 "added": "2026-10-20"
 },
 {
+"id": "TB-011113",
+"category": "EPG",
+"category_name": "Epigraphy: Manuals, Palaeography & Studies",
+"category_name_ta": "கல்வெட்டியல்: கையேடுகள், எழுத்தியல், ஆய்வுகள்",
+"title": "கல்விக்கான மக்கள் சாசனம்",
+"title_ta": "கல்விக்கான மக்கள் சாசனம்",
+"title_en": "Kalvikkāṉa Makkaḷ Cācaṉam",
+"title_en_note": "romanised from Tamil",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-vasanthi-devi; education; Vasanthi Devi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-154",
+"download_url": "https://archive.org/download/rmrl-archive-vasanthi-devi-education-154/rmrl-archive-vasanthi-devi-education-154%20-%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%20%E0%AE%AE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-154",
+"copies": [
+{
+"read": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-155",
+"pdf": "https://archive.org/download/rmrl-archive-vasanthi-devi-education-155/rmrl-archive-vasanthi-devi-education-155%20-%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%BE%E0%AE%A9%20%E0%AE%AE%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AE%B3%E0%AF%8D%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D.pdf"
+}
+],
+"other_source_urls": [
+"https://archive.org/details/rmrl-archive-vasanthi-devi-education-155"
+],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
+"id": "TB-011114",
+"category": "EPG",
+"category_name": "Epigraphy: Manuals, Palaeography & Studies",
+"category_name_ta": "கல்வெட்டியல்: கையேடுகள், எழுத்தியல், ஆய்வுகள்",
+"title": "கல்விக்கு ஒரு சாசனம்",
+"title_ta": "கல்விக்கு ஒரு சாசனம்",
+"title_en": "Kalvikku Oru Cācaṉam",
+"title_en_note": "romanised from Tamil",
+"alt_title": "",
+"authors": "",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-vasanthi-devi; education; Vasanthi Devi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-156",
+"download_url": "https://archive.org/download/rmrl-archive-vasanthi-devi-education-156/rmrl-archive-vasanthi-devi-education-156%20-%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%20%E0%AE%92%E0%AE%B0%E0%AF%81%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-156",
+"copies": [
+{
+"read": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-157",
+"pdf": "https://archive.org/download/rmrl-archive-vasanthi-devi-education-157/rmrl-archive-vasanthi-devi-education-157%20-%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%20%E0%AE%92%E0%AE%B0%E0%AF%81%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D.pdf"
+},
+{
+"read": "https://archive.org/details/rmrl-archive-vasanthi-devi-education-158",
+"pdf": "https://archive.org/download/rmrl-archive-vasanthi-devi-education-158/rmrl-archive-vasanthi-devi-education-158%20-%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%BF%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%81%20%E0%AE%92%E0%AE%B0%E0%AF%81%20%E0%AE%9A%E0%AE%BE%E0%AE%9A%E0%AE%A9%E0%AE%AE%E0%AF%8D.pdf"
+}
+],
+"other_source_urls": [
+"https://archive.org/details/rmrl-archive-vasanthi-devi-education-157",
+"https://archive.org/details/rmrl-archive-vasanthi-devi-education-158"
+],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
 "id": "TB-000299",
 "category": "EPG",
 "category_name": "Epigraphy: Manuals, Palaeography & Studies",
@@ -5942,13 +6039,13 @@
 "added": "2026-10-20"
 },
 {
-"id": "TB-011109",
+"id": "TB-011101",
 "category": "ASI",
 "category_name": "Inscription Corpora: ASI, Epigraphia & Colonial Series",
 "category_name_ta": "கல்வெட்டுத் தொகுதிகள்: இந்தியத் தொல்லியல் துறை",
-"title": "Annual report on Indian epigraphy (IA 31761123498792)",
+"title": "Annual report on Indian epigraphy (IA 31761123499196)",
 "title_ta": "",
-"title_en": "Annual report on Indian epigraphy (IA 31761123498792)",
+"title_en": "Annual report on Indian epigraphy (IA 31761123499196)",
 "title_en_note": "",
 "alt_title": "",
 "authors": "",
@@ -5966,33 +6063,33 @@
 "notes": "",
 "subjects": "",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
 "copies": [
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf"
-},
-{
-"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf"
-},
 {
 "read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf"
 },
 {
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf"
+},
+{
 "read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
 "pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf"
+},
+{
+"read": "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Annual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf"
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
-"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499196%29.pdf",
 "https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499147%29.pdf",
-"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf"
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498677%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123499154%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AAnnual_report_on_Indian_epigraphy_%28IA_31761123498792%29.pdf"
 ],
 "sources": [
 "Wikimedia Commons"
@@ -7793,7 +7890,7 @@
 "title_ta": "",
 "title_en": "Epigraphia Indica, Vol. 5",
 "title_en_note": "",
-"alt_title": "Epigraphia Indica Vol 5",
+"alt_title": "EPIGRAPHIA INDICA VOL V (IA epigraphiaindica014342mbp)",
 "authors": "Hultzsch,e. Ed.",
 "authors_roman": "",
 "publisher": "Office of the Supt. of Govt. Printing, India",
@@ -7809,14 +7906,14 @@
 "notes": "Jangamwadi Math Collection, 'Epigraphia Indica Vol. 5 Ed. by E. Hultzsch 1898-99 - Government of India Press'",
 "subjects": "eGangotri-36; Jangamwadi Math; Jangamwadi Math Library Collection; जंगमवाड़ी मठ; Jangamwadi Math Printed Books Collection",
 "access": "open",
-"read_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_5.pdf",
-"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_5.pdf",
+"read_url": "https://commons.wikimedia.org/wiki/File%3AEPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf",
+"download_url": "https://commons.wikimedia.org/wiki/Special:FilePath/EPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf",
 "buy_url": "",
-"source_url": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_5.pdf",
+"source_url": "https://commons.wikimedia.org/wiki/File%3AEPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf",
 "copies": [
 {
-"read": "https://commons.wikimedia.org/wiki/File%3AEPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf",
-"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/EPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf"
+"read": "https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_5.pdf",
+"pdf": "https://commons.wikimedia.org/wiki/Special:FilePath/Epigraphia_Indica_Vol_5.pdf"
 },
 {
 "read": "https://babel.hathitrust.org/cgi/pt?id=hvd.32044092571819",
@@ -7848,7 +7945,7 @@
 }
 ],
 "other_source_urls": [
-"https://commons.wikimedia.org/wiki/File%3AEPIGRAPHIA_INDICA_VOL_V_%28IA_epigraphiaindica014342mbp%29.pdf",
+"https://commons.wikimedia.org/wiki/File%3AEpigraphia_Indica_Vol_5.pdf",
 "https://catalog.hathitrust.org/Record/006782992",
 "https://catalog.hathitrust.org/Record/008698880",
 "https://archive.org/details/beOT_epigraphia-indica-vol.-5-ed.-by-e.-hultzsch-1898-99-government-of-india-press",
@@ -32638,8 +32735,8 @@
 "other_source_urls": [
 "https://archive.org/details/elementssouthin05burngoog",
 "https://archive.org/details/elementssouthin06burngoog",
-"https://ci.nii.ac.jp/ncid/BA57095689",
-"https://doi.org/10.1017/cbo9781139192187"
+"https://doi.org/10.1017/cbo9781139192187",
+"https://ci.nii.ac.jp/ncid/BA57095689"
 ],
 "sources": [
 "Internet Archive",
@@ -39477,8 +39574,8 @@
 "other_source_urls": [
 "https://archive.org/details/tdl.10761-nuul-tnycaavuur-vttttk-klvettttukll-tokuti-1",
 "https://openlibrary.org/works/OL18670247W",
-"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL",
-"https://catalog.hathitrust.org/Record/005676050"
+"https://catalog.hathitrust.org/Record/005676050",
+"https://archive.org/details/digital.assets.thanjchaavuur_vaddak_kalveddukaL"
 ],
 "sources": [
 "Curated",
@@ -39748,7 +39845,7 @@
 "isbn": "",
 "pages": "",
 "notes": "Coimbatore Mavatta Kalvettugal Thogudi 1",
-"subjects": "Tamil Inscriptions; Sources; History",
+"subjects": "Coimbatore; Kalvettugal",
 "access": "open",
 "read_url": "https://tamildigitallibrary.in/Articles/%E0%AE%A8%E0%AF%82%E0%AE%B2%E0%AF%8D-10643-%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D%20%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D%20%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D-%E0%AE%A4%E0%AF%8A%E0%AE%95%E0%AF%81%E0%AE%A4%E0%AE%BF%20-%201",
 "download_url": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf",
@@ -39764,19 +39861,19 @@
 "pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D_1.pdf"
 },
 {
-"read": "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
-"pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D.pdf"
-},
-{
 "read": "https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
 "pdf": "https://archive.org/download/coimbatore-mavatta-kalvettugal-thogudi-1/Coimbatore%20Mavatta%20Kalvettugal%20-%20Thogudi%201.pdf"
+},
+{
+"read": "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
+"pdf": "https://archive.org/download/digital.assets.kooyampuththuur_maavaddak_kalveddukaL/%E0%AE%95%E0%AF%8B%E0%AE%AF%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AF%81%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AF%82%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AE%BE%E0%AE%B5%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AF%86%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%95%E0%AE%B3%E0%AF%8D.pdf"
 }
 ],
 "other_source_urls": [
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL_1",
+"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1",
 "https://archive.org/details/digital.assets.kooyampuththuur_maavaddak_kalveddukaL",
-"https://openlibrary.org/works/OL18734808W",
-"https://archive.org/details/coimbatore-mavatta-kalvettugal-thogudi-1"
+"https://openlibrary.org/works/OL18734808W"
 ],
 "sources": [
 "Curated",
@@ -50431,14 +50528,14 @@
 "source_url": "https://iberlibro.com/9780674012271/Early-Tamil-Epigraphy-Earlist-Times-0674012275/plp",
 "copies": [],
 "other_source_urls": [
+"https://openlibrary.org/works/OL6791052W",
 "https://catalog.hathitrust.org/Record/003868649",
-"https://openlibrary.org/works/OL6791053W",
-"https://openlibrary.org/works/OL6791052W"
+"https://openlibrary.org/works/OL6791053W"
 ],
 "sources": [
 "Curated",
-"HathiTrust",
-"Open Library"
+"Open Library",
+"HathiTrust"
 ],
 "curated": true,
 "scholar": "Iravatham Mahadevan",
@@ -52732,6 +52829,201 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-20"
+},
+{
+"id": "TB-011115",
+"category": "TBR",
+"category_name": "Tamil-Brahmi, Vatteluttu & Early Writing",
+"category_name_ta": "தமிழ்-பிராமி, வட்டெழுத்து",
+"title": "Iravatham Mahadevan - Notebook No. 1 (Gnanodayam)",
+"title_ta": "",
+"title_en": "Iravatham Mahadevan - Notebook No. 1 (Gnanodayam)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Iravatham Mahadevan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-01",
+"download_url": "https://archive.org/download/rmrl-archive-mahadevan-notebook-01/rmrl-archive-mahadevan-notebook-01%20-%20Iravatham%20Mahadevan%20-%20Notebook%20No.%201.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-01",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
+"id": "TB-011116",
+"category": "TBR",
+"category_name": "Tamil-Brahmi, Vatteluttu & Early Writing",
+"category_name_ta": "தமிழ்-பிராமி, வட்டெழுத்து",
+"title": "Iravatham Mahadevan - Notebook No. 10 (Gnanodayam)",
+"title_ta": "",
+"title_en": "Iravatham Mahadevan - Notebook No. 10 (Gnanodayam)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Iravatham Mahadevan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-10",
+"download_url": "https://archive.org/download/rmrl-archive-mahadevan-notebook-10/rmrl-archive-mahadevan-notebook-10%20-%20Iravatham%20Mahadevan%20-%20Notebook%20No.%2010.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-10",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
+"id": "TB-011117",
+"category": "TBR",
+"category_name": "Tamil-Brahmi, Vatteluttu & Early Writing",
+"category_name_ta": "தமிழ்-பிராமி, வட்டெழுத்து",
+"title": "Iravatham Mahadevan - Notebook No. 2 (Gnanodayam)",
+"title_ta": "",
+"title_en": "Iravatham Mahadevan - Notebook No. 2 (Gnanodayam)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Iravatham Mahadevan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-02",
+"download_url": "https://archive.org/download/rmrl-archive-mahadevan-notebook-02/rmrl-archive-mahadevan-notebook-02%20-%20Iravatham%20Mahadevan%20-%20Notebook%20No.%202.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-02",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
+"id": "TB-011118",
+"category": "TBR",
+"category_name": "Tamil-Brahmi, Vatteluttu & Early Writing",
+"category_name_ta": "தமிழ்-பிராமி, வட்டெழுத்து",
+"title": "Iravatham Mahadevan - Notebook No. 5 (Gnanodayam)",
+"title_ta": "",
+"title_en": "Iravatham Mahadevan - Notebook No. 5 (Gnanodayam)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Iravatham Mahadevan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-05",
+"download_url": "https://archive.org/download/rmrl-archive-mahadevan-notebook-05/rmrl-archive-mahadevan-notebook-05%20-%20Iravatham%20Mahadevan%20-%20Notebook%20No.%205.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-05",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
+},
+{
+"id": "TB-011119",
+"category": "TBR",
+"category_name": "Tamil-Brahmi, Vatteluttu & Early Writing",
+"category_name_ta": "தமிழ்-பிராமி, வட்டெழுத்து",
+"title": "Iravatham Mahadevan - Notebook No. 9 (Gnanodayam)",
+"title_ta": "",
+"title_en": "Iravatham Mahadevan - Notebook No. 9 (Gnanodayam)",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Iravatham Mahadevan",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "",
+"subjects": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+"access": "open",
+"read_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-09",
+"download_url": "https://archive.org/download/rmrl-archive-mahadevan-notebook-09/rmrl-archive-mahadevan-notebook-09%20-%20Iravatham%20Mahadevan%20-%20Notebook%20No.%209.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/rmrl-archive-mahadevan-notebook-09",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
 },
 {
 "id": "TB-011106",
@@ -70557,8 +70849,8 @@
 "notes": "",
 "subjects": "Zoning; Subdivision; Code (set theory); Geography; Cartography; Database; Computer science; Archaeology; Engineering; Programming language",
 "access": "open",
-"read_url": "http://hdl.handle.net/1794/2989",
-"download_url": "",
+"read_url": "https://scholarsbank.uoregon.edu/bitstreams/30710ba2-0478-4953-b038-940d99a38ac3/download",
+"download_url": "https://scholarsbank.uoregon.edu/bitstreams/30710ba2-0478-4953-b038-940d99a38ac3/download",
 "buy_url": "",
 "source_url": "http://hdl.handle.net/1794/2989",
 "copies": [],
@@ -86290,6 +86582,48 @@
 "added": "2026-10-29"
 },
 {
+"id": "TB-008118",
+"category": "DYN",
+"category_name": "Tamil Dynasties & Political History",
+"category_name_ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
+"title": "Chola Navigation Package",
+"title_ta": "",
+"title_en": "Chola Navigation Package",
+"title_en_note": "",
+"alt_title": "",
+"authors": "B. Arunachalam",
+"authors_roman": "",
+"publisher": "Routledge",
+"publisher_roman": "",
+"place": "Mumbai",
+"year": "2004",
+"period": "1991–2010",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "819010005X; 9788190100052",
+"pages": "",
+"notes": "",
+"subjects": "Tamil; Documentation; History; Indian ocean; Resource (disambiguation); Computer science; Global Positioning System; Visual arts; Geography; Navigation system",
+"access": "catalogue",
+"read_url": "",
+"download_url": "",
+"buy_url": "",
+"source_url": "https://doi.org/10.4324/9781003724162",
+"copies": [],
+"other_source_urls": [
+"https://openlibrary.org/works/OL16679367W"
+],
+"sources": [
+"OpenAlex",
+"Open Library"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-29"
+},
+{
 "id": "TB-008121",
 "category": "DYN",
 "category_name": "Tamil Dynasties & Political History",
@@ -88516,48 +88850,6 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-20"
-},
-{
-"id": "TB-008118",
-"category": "DYN",
-"category_name": "Tamil Dynasties & Political History",
-"category_name_ta": "தமிழக அரச மரபுகள், அரசியல் வரலாறு",
-"title": "Chola Navigation Package",
-"title_ta": "",
-"title_en": "Chola Navigation Package",
-"title_en_note": "",
-"alt_title": "",
-"authors": "B. Arunachalam",
-"authors_roman": "",
-"publisher": "Routledge",
-"publisher_roman": "",
-"place": "Mumbai",
-"year": "2025",
-"period": "2011–2026 (Recent)",
-"language": "English",
-"type": "Book",
-"series": "",
-"isbn": "819010005X; 9788190100052",
-"pages": "",
-"notes": "",
-"subjects": "Tamil; Documentation; History; Indian ocean; Resource (disambiguation); Computer science; Global Positioning System; Visual arts; Geography; Navigation system",
-"access": "catalogue",
-"read_url": "",
-"download_url": "",
-"buy_url": "",
-"source_url": "https://doi.org/10.4324/9781003724162",
-"copies": [],
-"other_source_urls": [
-"https://openlibrary.org/works/OL16679367W"
-],
-"sources": [
-"OpenAlex",
-"Open Library"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-29"
 },
 {
 "id": "TB-011039",
@@ -112868,13 +113160,13 @@
 "added": "2026-10-29"
 },
 {
-"id": "TB-009055",
+"id": "TB-009056",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
 "category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
-"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 1 '''",
-"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 1 '''",
+"title": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
+"title_ta": "''' இங்கிலாந்தின் வரலாறு பாகம் - 2 '''",
+"title_en": "''' Iṅkilāntiṉ Varalāṟu Pākam - 2 '''",
 "title_en_note": "romanised from Tamil",
 "alt_title": "",
 "authors": "[[:பகுப்பு:திரவெலியன், யோ. ம.",
@@ -112888,22 +113180,22 @@
 "type": "Book",
 "series": "",
 "isbn": "",
-"pages": "556",
+"pages": "554",
 "notes": "",
 "subjects": "வரலாறு",
 "access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
-"download_url": "http://noolaham.net/project/38/3721/3721.pdf",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
+"download_url": "http://noolaham.net/project/38/3722/3722.pdf",
 "buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
 "copies": [
 {
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2",
-"pdf": "http://noolaham.net/project/38/3722/3722.pdf"
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1",
+"pdf": "http://noolaham.net/project/38/3721/3721.pdf"
 }
 ],
 "other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_2"
+"https://noolaham.org/wiki/index.php/%E0%AE%87%E0%AE%99%E0%AF%8D%E0%AE%95%E0%AE%BF%E0%AE%B2%E0%AE%BE%E0%AE%A8%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%A9%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81_1"
 ],
 "sources": [
 "Noolaham"
@@ -114070,19 +114362,19 @@
 "notes": "",
 "subjects": "",
 "access": "open",
-"read_url": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
+"read_url": "https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
 "download_url": "",
 "buy_url": "",
 "source_url": "https://catalog.hathitrust.org/Record/001250613",
 "copies": [
 {
-"read": "https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
+"read": "https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
 "pdf": ""
 }
 ],
 "other_source_urls": [
-"https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D",
-"https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf"
+"https://ta.wikisource.org/wiki/%E0%AE%85%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B5%E0%AE%A3%E0%AF%88%3A%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D.pdf",
+"https://ta.wikisource.org/wiki/%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81%E0%AE%AE%E0%AF%8D_%E0%AE%AA%E0%AE%A3%E0%AF%8D%E0%AE%AA%E0%AE%BE%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AF%8D"
 ],
 "sources": [
 "HathiTrust",
@@ -114609,54 +114901,6 @@
 ],
 "sources": [
 "Wikimedia Commons",
-"Open Library"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-29"
-},
-{
-"id": "TB-009093",
-"category": "HIS",
-"category_name": "Tamil History: General, Society & Economy",
-"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "'''ஸ்ரீ முன்னேஸ்வர வரலாறு'''",
-"title_ta": "'''ஸ்ரீ முன்னேஸ்வர வரலாறு'''",
-"title_en": "Śrī Munnēsvara varalāru",
-"title_en_note": "",
-"alt_title": "",
-"authors": "[[:பகுப்பு:சிவராமகிருஷ்ண சர்மா, பா.",
-"authors_roman": "[[:Pakuppu:Civarāmakiruṣṇa Carmā, Pā.",
-"publisher": "-",
-"publisher_roman": "",
-"place": "Colombo",
-"year": "1968",
-"period": "1947–1990 (Post-independence)",
-"language": "Tamil",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "x + 74",
-"notes": "",
-"subjects": "இந்து சமயம்",
-"access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"download_url": "http://noolaham.net/project/20/1998/1998.pdf",
-"buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"copies": [
-{
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"pdf": "http://noolaham.net/project/781/78073/78073.pdf"
-}
-],
-"other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"https://openlibrary.org/works/OL6548191W"
-],
-"sources": [
-"Noolaham",
 "Open Library"
 ],
 "curated": false,
@@ -130223,52 +130467,6 @@
 "added": "2026-10-29"
 },
 {
-"id": "TB-010419",
-"category": "HIS",
-"category_name": "Tamil History: General, Society & Economy",
-"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
-"title": "ஈழத்தமிழர் வரலாறு",
-"title_ta": "ஈழத்தமிழர் வரலாறு",
-"title_en": "Īḻattamiḻar Varalāṟu",
-"title_en_note": "romanised from Tamil",
-"alt_title": "",
-"authors": "[[:பகுப்பு:வசந்தா நடராசன்",
-"authors_roman": "[[:Pakuppu:Vacantā Naṭarācaṉ",
-"publisher": "[[:பகுப்பு:வசந்தம் பதிப்பகம்",
-"publisher_roman": "[[:Pakuppu:Vacantam Patippakam",
-"place": "",
-"year": "1999",
-"period": "1991–2010",
-"language": "Tamil",
-"type": "Book",
-"series": "",
-"isbn": "",
-"pages": "326",
-"notes": "",
-"subjects": "இலங்கை வரலாறு",
-"access": "open",
-"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"download_url": "http://noolaham.net/project/925/92433/92433.pdf",
-"buy_url": "",
-"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"copies": [
-{
-"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
-"pdf": ""
-}
-],
-"other_source_urls": [
-"https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81"
-],
-"sources": [
-"Noolaham"
-],
-"curated": false,
-"scholar": "",
-"from_list": false,
-"added": "2026-10-29"
-},
-{
 "id": "TB-001201",
 "category": "HIS",
 "category_name": "Tamil History: General, Society & Economy",
@@ -139358,8 +139556,8 @@
 ],
 "other_source_urls": [
 "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=027614751&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
-"https://openlibrary.org/works/OL21087579W",
-"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201"
+"https://archive.org/details/noboru-karashima-a-concise-history-of-south-india-issues-and-interpretations-201",
+"https://openlibrary.org/works/OL21087579W"
 ],
 "sources": [
 "Curated",
@@ -140835,10 +141033,10 @@
 "notes": "",
 "subjects": "Sri lanka; Geography; History; Ancient history; South asia",
 "access": "open",
-"read_url": "https://doi.org/10.2307/j.ctt1qnw8bs",
+"read_url": "https://doi.org/10.14324/111.9781911307822",
 "download_url": "",
 "buy_url": "",
-"source_url": "https://doi.org/10.2307/j.ctt1qnw8bs",
+"source_url": "https://doi.org/10.14324/111.9781911307822",
 "copies": [],
 "other_source_urls": [],
 "sources": [
@@ -141038,6 +141236,54 @@
 "other_source_urls": [],
 "sources": [
 "Noolaham"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-29"
+},
+{
+"id": "TB-009093",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "ஶ்ரீ முன்னேஸ்வர வரலாறு",
+"title_ta": "ஶ்ரீ முன்னேஸ்வர வரலாறு",
+"title_en": "Śrī Munnēsvara varalāru",
+"title_en_note": "",
+"alt_title": "",
+"authors": "[[:பகுப்பு:பத்மநாபன், ச.",
+"authors_roman": "[[:Pakuppu:Patmanāpaṉ, Ca.",
+"publisher": "[[:பகுப்பு:ஶ்ரீ முன்னேஸ்வரம் தேவஸ்தானம்",
+"publisher_roman": "[[:Pakuppu:Śrī Muṉṉēsvaram Tēvastāṉam",
+"place": "Colombo",
+"year": "2017",
+"period": "2011–2026 (Recent)",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "118",
+"notes": "",
+"subjects": "கோயில் மலர்",
+"access": "open",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"download_url": "http://noolaham.net/project/781/78073/78073.pdf",
+"buy_url": "",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%B6%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"copies": [
+{
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"pdf": "http://noolaham.net/project/20/1998/1998.pdf"
+}
+],
+"other_source_urls": [
+"https://noolaham.org/wiki/index.php/%E0%AE%B8%E0%AF%8D%E0%AE%B0%E0%AF%80_%E0%AE%AE%E0%AF%81%E0%AE%A9%E0%AF%8D%E0%AE%A9%E0%AF%87%E0%AE%B8%E0%AF%8D%E0%AE%B5%E0%AE%B0_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"https://openlibrary.org/works/OL6548191W"
+],
+"sources": [
+"Noolaham",
+"Open Library"
 ],
 "curated": false,
 "scholar": "",
@@ -143407,6 +143653,56 @@
 "source_url": "https://noolaham.org/wiki/index.php/%E0%AE%85%E0%AE%B2%E0%AE%BF%E0%AE%AF%E0%AE%BE%E0%AE%B0%E0%AF%8D_%E0%AE%AA%E0%AF%80%E0%AE%B0%E0%AF%8D_%E0%AE%AE%E0%AF%81%E0%AE%95%E0%AE%AE%E0%AE%A4%E0%AF%81_%E0%AE%B5%E0%AE%BE%E0%AE%AF%E0%AF%8D%E0%AE%AE%E0%AF%8A%E0%AE%B4%E0%AE%BF_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
 "copies": [],
 "other_source_urls": [],
+"sources": [
+"Noolaham"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-10-29"
+},
+{
+"id": "TB-010419",
+"category": "HIS",
+"category_name": "Tamil History: General, Society & Economy",
+"category_name_ta": "தமிழக வரலாறு: பொது, சமூகம், பொருளாதாரம்",
+"title": "ஈழத் தமிழர் வரலாறு",
+"title_ta": "ஈழத் தமிழர் வரலாறு",
+"title_en": "Īḻat Tamiḻar Varalāṟu",
+"title_en_note": "romanised from Tamil",
+"alt_title": "",
+"authors": "[[:பகுப்பு:வன்னியூர் செந்தூரன்",
+"authors_roman": "[[:Pakuppu:Vaṉṉiyūr Centūraṉ",
+"publisher": "[[:பகுப்பு:ஈழத்துக் கலை இலக்கியப் பேரவை",
+"publisher_roman": "[[:Pakuppu:Īḻattuk Kalai Ilakkiyap Pēravai",
+"place": "",
+"year": "2025",
+"period": "2011–2026 (Recent)",
+"language": "Tamil",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "188",
+"notes": "",
+"subjects": "வரலாறு",
+"access": "open",
+"read_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"download_url": "http://noolaham.net/project/925/92433/92433.pdf",
+"buy_url": "",
+"source_url": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"copies": [
+{
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D_%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"pdf": ""
+},
+{
+"read": "https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81",
+"pdf": "http://noolaham.net/project/925/92433/92433.pdf"
+}
+],
+"other_source_urls": [
+"https://noolaham.org/wiki/index.php/%E0%AE%88%E0%AE%B4%E0%AE%A4%E0%AF%8D%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AE%B0%E0%AF%8D_%E0%AE%B5%E0%AE%B0%E0%AE%B2%E0%AE%BE%E0%AE%B1%E0%AF%81"
+],
 "sources": [
 "Noolaham"
 ],
@@ -161444,6 +161740,45 @@
 "scholar": "",
 "from_list": false,
 "added": "2026-10-28"
+},
+{
+"id": "TB-011120",
+"category": "PLM",
+"category_name": "Palm-leaf Manuscripts & Manuscriptology",
+"category_name_ta": "ஓலைச்சுவடிகள், சுவடியியல்",
+"title": "A Descriptive Catalogue Of The Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XXVI S Kuppuswami Sastri English 1927 Government Press",
+"title_ta": "",
+"title_en": "A Descriptive Catalogue Of The Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XXVI S Kuppuswami Sastri English 1927 Government Press",
+"title_en_note": "",
+"alt_title": "",
+"authors": "Arya-Samaj-Chennai",
+"authors_roman": "",
+"publisher": "",
+"publisher_roman": "",
+"place": "",
+"year": "",
+"period": "Undated",
+"language": "English",
+"type": "Book",
+"series": "",
+"isbn": "",
+"pages": "",
+"notes": "'A Descriptive Catalogue of the Sanskrit Manuscripts in the Government Oriental Manuscripts Library Madras Vol XXVI S Kuppuswami Sastri English 1927 - Government Press', Arya Samaj Charitable Foundation",
+"subjects": "Arya Samaj Charitable Foundation; Arya-Samaj-Chennai; LCK-M",
+"access": "open",
+"read_url": "https://archive.org/details/ejfx-a-descriptive-catalogue-of-the-sanskrit-manuscript",
+"download_url": "https://archive.org/download/ejfx-a-descriptive-catalogue-of-the-sanskrit-manuscript/A%20Descriptive%20Catalogue%20of%20the%20Sanskrit%20Manuscripts%20in%20the%20Government%20Oriental%20Manuscripts%20Library%20Madras%20Vol%20XXVI%20S%20Kuppuswami%20Sastri%20English%201927%20-%20Government%20Press.pdf",
+"buy_url": "",
+"source_url": "https://archive.org/details/ejfx-a-descriptive-catalogue-of-the-sanskrit-manuscript",
+"copies": [],
+"other_source_urls": [],
+"sources": [
+"Internet Archive"
+],
+"curated": false,
+"scholar": "",
+"from_list": false,
+"added": "2026-12-28"
 },
 {
 "id": "TB-005902",

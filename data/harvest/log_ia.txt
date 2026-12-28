@@ -20,7 +20,7 @@
 [ia]    19  (title:("தமிழி") OR subject:("தமிழி"))
 [ia]   252  (title:("வட்டெழுத்து") OR subject:("வட்டெழுத்து"))
 [ia]   193  (title:("பட்டயம்") OR subject:("பட்டயம்"))
-[ia]    22  (title:("சாசனம்") OR subject:("சாசனம்"))
+[ia]    27  (title:("சாசனம்") OR subject:("சாசனம்"))
 [ia]    20  (title:("சாசனங்கள்") OR subject:("சாசனங்கள்"))
 [ia]   166  (title:("நாணயவியல்") OR subject:("நாணயவியல்"))
 [ia]     0  (title:("பழங்காசுகள்") OR subject:("பழங்காசுகள்"))
@@ -126,7 +126,7 @@
 [ia]     0  title:(kacukal*)
 [ia]     0  title:(kasukal*)
 [ia]     1  title:(nanayangal*)
-[ia]   128  title:(varalaru*)
+[ia]   129  title:(varalaru*)
 [ia]   150  title:(varalaaru*)
 [ia]     1  title:("cholar varalaru")
 [ia]     0  title:("pandiyar varalaru")
@@ -155,7 +155,7 @@
 [ia]     0  title:(Chola copper plates)
 [ia]     0  title:(Pandya copper plates)
 [ia]     2  title:(copper plates Tamil)
-[ia]    19  (title:("Tamil Brahmi") OR subject:("Tamil Brahmi"))
+[ia]    24  (title:("Tamil Brahmi") OR subject:("Tamil Brahmi"))
 [ia]     5  (title:("Tamil-Brahmi inscriptions") OR subject:("Tamil-Brahmi inscriptions"))
 [ia]     5  (title:("Vatteluttu") OR subject:("Vatteluttu"))
 [ia]    17  title:(South Indian palaeography)
@@ -231,7 +231,7 @@
 [ia]   130  title:(Tamil manuscripts catalogue)
 [ia]    89  title:(descriptive catalogue Tamil manuscripts)
 [ia]     0  (title:("manuscriptology Tamil") OR subject:("manuscriptology Tamil"))
-[ia]   231  title:(Government Oriental Manuscripts Library)
+[ia]   232  title:(Government Oriental Manuscripts Library)
 [ia]    15  title:(Saraswathi Mahal Library manuscripts)
 [ia]    13  (title:("Mackenzie manuscripts") OR subject:("Mackenzie manuscripts"))
 [ia]     0  title:(Tamil manuscripts conservation)
@@ -306,7 +306,7 @@
 [ia]    11  (title:("Tamilakam") OR subject:("Tamilakam"))
 [ia]     3  subject:("Inscriptions, Tamil")
 [ia]   229  subject:("Tamil language")
-[ia]  4890  subject:("Inscriptions")
+[ia]  4892  subject:("Inscriptions")
 [ia]    75  subject:("Tamil Nadu (India)")
 [ia]  3612  subject:("Excavations (Archaeology)")
 [ia]     4  subject:("Hero stones")
@@ -318,7 +318,7 @@
 [ia]     0  subject:("Coins, Tamil")
 [ia]   262  subject:("Megalithic monuments")
 [ia]     0  subject:("Inscriptions, Dravidian")
-[ia]  4890  subject:("Inscriptions")
+[ia]  4892  subject:("Inscriptions")
 [ia]     0  subject:("Paleography, Tamil")
 [ia]     0  collection:(tamildigitallibrary) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia]  1279  collection:(digitallibraryindia) AND (title:(inscriptions OR epigraphy OR archaeology OR e
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18837
-[ia] relevant: 7551
-[ia] 7551 reused, enriching 0 new items via metadata API
-[ia] saved 7551 records
-[ia] took 509s
-total 509s
+[ia] raw unique hits: 18851
+[ia] relevant: 7562
+[ia] 7551 reused, enriching 11 new items via metadata API
+[ia] saved 7562 records
+[ia] took 785s
+total 785s
