@@ -155,7 +155,7 @@
 [ia]     0  title:(Chola copper plates)
 [ia]     0  title:(Pandya copper plates)
 [ia]     2  title:(copper plates Tamil)
-[ia]    24  (title:("Tamil Brahmi") OR subject:("Tamil Brahmi"))
+[ia]    28  (title:("Tamil Brahmi") OR subject:("Tamil Brahmi"))
 [ia]     5  (title:("Tamil-Brahmi inscriptions") OR subject:("Tamil-Brahmi inscriptions"))
 [ia]     5  (title:("Vatteluttu") OR subject:("Vatteluttu"))
 [ia]    17  title:(South Indian palaeography)
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18852
-[ia] relevant: 7563
-[ia] 7562 reused, enriching 1 new items via metadata API
-[ia] saved 7563 records
-[ia] took 479s
-total 479s
+[ia] raw unique hits: 18856
+[ia] relevant: 7567
+[ia] 7563 reused, enriching 4 new items via metadata API
+[ia] saved 7567 records
+[ia] took 504s
+total 504s

@@ -2,53 +2,49 @@
  "alternate_locations": {
   "servers": [
    {
-    "server": "dn721806.ca.archive.org",
-    "dir": "/0/items/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript"
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/rmrl-archive-mahadevan-notebook-03"
    }
   ],
   "workable": [
    {
-    "server": "dn721806.ca.archive.org",
-    "dir": "/0/items/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript"
+    "server": "dn710800.ca.archive.org",
+    "dir": "/0/items/rmrl-archive-mahadevan-notebook-03"
    }
   ]
  },
- "created": 1798511678,
- "d1": "ia600805.us.archive.org",
- "d2": "ia800805.us.archive.org",
- "dir": "/19/items/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
- "files_count": 16,
- "item_last_updated": 1798505464,
- "item_size": 317982345,
+ "created": 1798544249,
+ "d1": "ia601008.us.archive.org",
+ "d2": "ia801008.us.archive.org",
+ "dir": "/13/items/rmrl-archive-mahadevan-notebook-03",
+ "files_count": 5,
+ "item_last_updated": 1798533723,
+ "item_size": 722706202,
  "metadata": {
-  "identifier": "wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
-  "mediatype": "texts",
-  "collection": "opensource",
-  "creator": "Arya-Samaj-Chennai",
-  "description": "'A Descriptive Catalogue of the Sanskrit Manuscripts in the Government Oriental Manuscripts Library Madras Vol XIX Stotras English Catalogue Madras 1915 - Government Press', Arya Samaj Charitable Foundation",
-  "licenseurl": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "scanner": "Internet Archive HTML5 Uploader 1.7.0",
-  "subject": [
-   "Arya Samaj Charitable Foundation",
-   "Arya-Samaj-Chennai",
-   "LCK-M"
+  "identifier": "rmrl-archive-mahadevan-notebook-03",
+  "collection": [
+   "roja-muthiah-research-library",
+   "patron-library-collection"
   ],
-  "title": "A Descriptive Catalogue Of The Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XIX Stotras English Catalogue Madras 1915 Government Press",
-  "uploader": "Arya_samaj_chennai@zohomail.in",
-  "publicdate": "2026-12-28 19:12:56",
-  "addeddate": "2026-12-28 19:12:56",
-  "identifier-access": "http://archive.org/details/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
-  "identifier-ark": "ark:/13960/s28pf81rtwj",
-  "ocr_module_version": "0.0.21",
-  "ocr_converted": "pdf-to-hocr 1.1.37",
-  "page_number_confidence": "0",
-  "page_number_module_version": "1.0.5",
-  "curation": "[curator]validator@archive.org[/curator][date]20261229005059[/date][comment]checked for malware[/comment]"
+  "contributor": "Roja Muthiah Research Library",
+  "creator": "Iravatham Mahadevan",
+  "description": "Working notebook (Notebook No. 3, 'Gnanodayam') of epigraphist Iravatham Mahadevan. Digitized by Roja Muthiah Research Library (https://rmrl.in).",
+  "language": "eng; tam",
+  "mediatype": "texts",
+  "scanner": "RMRL Digitization / Preserved by KalvettuByte",
+  "source": "https://rmrl.in",
+  "sponsor": "KalvettuByte",
+  "subject": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
+  "title": "Iravatham Mahadevan - Notebook No. 3 (Gnanodayam)",
+  "uploader": "kalvettubyte@gmail.com",
+  "collection_added": "patron-library-collection",
+  "publicdate": "2026-12-29 08:40:44",
+  "addeddate": "2026-12-29 08:40:44"
  },
- "server": "ia600805.us.archive.org",
- "uniq": 1921109019,
+ "server": "ia601008.us.archive.org",
+ "uniq": 188170359,
  "workable_servers": [
-  "ia600805.us.archive.org",
-  "ia800805.us.archive.org"
+  "ia601008.us.archive.org",
+  "ia801008.us.archive.org"
  ]
 }
