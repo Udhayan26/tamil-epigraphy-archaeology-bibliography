@@ -1,5 +1,5 @@
 merged near-duplicates: 510
-Excel written: Tamil_Epigraphy_Books.xlsx (4728 books, 24 sheets)
-{"generated": "2026-12-28", "count": 4728, "with_author": 3204, "with_publisher": 2937, "with_year": 3293, "open_access": 2891, "with_download": 2418, "heritage_records": 4264, "with_buy": 0, "access": {"open": 2891, "catalogue": 1649, "": 46, "open-us": 100, "borrow": 42}, "sources": {"Internet Archive": 2360, "Noolaham": 197, "Open Library": 1234, "Curated": 206, "OpenAlex": 381, "HathiTrust": 1222, "Wikimedia Commons": 230, "Tamil Wikisource": 106, "Online text": 43, "English Wikisource": 77, "Library of Congress": 8}}
+Excel written: Tamil_Epigraphy_Books.xlsx (4729 books, 24 sheets)
+{"generated": "2026-12-29", "count": 4729, "with_author": 3205, "with_publisher": 2937, "with_year": 3293, "open_access": 2893, "with_download": 2419, "heritage_records": 4264, "with_buy": 0, "access": {"open": 2893, "catalogue": 1648, "": 46, "open-us": 100, "borrow": 42}, "sources": {"Internet Archive": 2361, "Noolaham": 197, "Open Library": 1234, "Curated": 206, "OpenAlex": 381, "HathiTrust": 1222, "Wikimedia Commons": 230, "Tamil Wikisource": 106, "Online text": 43, "English Wikisource": 77, "Library of Congress": 8}}
 dropped by relevance re-check: 6897
-{'EPG': 145, 'ASI': 579, 'TNS': 317, 'CPP': 87, 'TBR': 107, 'HER': 36, 'ROC': 30, 'EXC': 95, 'PRE': 53, 'ARC': 399, 'DYN': 316, 'LOC': 337, 'HIS': 1109, 'NUM': 104, 'PLM': 251, 'SEA': 17, 'REF': 86, 'JOU': 650, 'ONL': 10}
+{'EPG': 145, 'ASI': 579, 'TNS': 317, 'CPP': 87, 'TBR': 107, 'HER': 36, 'ROC': 30, 'EXC': 95, 'PRE': 53, 'ARC': 399, 'DYN': 316, 'LOC': 337, 'HIS': 1109, 'NUM': 104, 'PLM': 252, 'SEA': 17, 'REF': 86, 'JOU': 650, 'ONL': 10}

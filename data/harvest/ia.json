@@ -136652,6 +136652,25 @@
 },
 {
 "source": "Internet Archive",
+"source_id": "wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
+"title": "A Descriptive Catalogue Of The Sanskrit Manuscripts In The Government Oriental Manuscripts Library Madras Vol XIX Stotras English Catalogue Madras 1915 Government Press",
+"alt_title": "",
+"authors": "Arya-Samaj-Chennai",
+"publisher": "",
+"place": "",
+"year": "",
+"language": "",
+"subjects": "Arya Samaj Charitable Foundation; Arya-Samaj-Chennai; LCK-M",
+"url": "https://archive.org/details/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
+"access": "open",
+"read_url": "https://archive.org/details/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript",
+"download_url": "https://archive.org/download/wboh-a-descriptive-catalogue-of-the-sanskrit-manuscript/A%20Descriptive%20Catalogue%20of%20the%20Sanskrit%20Manuscripts%20in%20the%20Government%20Oriental%20Manuscripts%20Library%20Madras%20Vol%20XIX%20Stotras%20English%20Catalogue%20Madras%201915%20-%20Government%20Press.pdf",
+"collection": "opensource",
+"description": "'A Descriptive Catalogue of the Sanskrit Manuscripts in the Government Oriental Manuscripts Library Madras Vol XIX Stotras English Catalogue Madras 1915 - Government Press', Arya Samaj Charitable Foundation",
+"enriched": true
+},
+{
+"source": "Internet Archive",
 "source_id": "xypR_tattva-sara-with-ratnasara-ed.-venkatachariyar-svami-madras-1951-government-orie",
 "title": "Tattva Sara With Ratnasara Ed. Venkatachariyar Svami Madras 1951 Government Oriental Manuscripts Library",
 "alt_title": "",
@@ -138869,7 +138888,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/in.gov.ignca.35372",
 "download_url": "https://archive.org/download/in.gov.ignca.35372/35372.pdf",
-"collection": "digitallibraryindia; JaiGyan; fav-anshu921; fav-ennarr; fav-its_very_vast_knowledge_resource; fav-jithu5; fav-karbhika_p; fav-mayurdan_gadhavi; fav-medjay; fav-shree19",
+"collection": "digitallibraryindia; JaiGyan; fav-jithu5; fav-karbhika_p; fav-mayurdan_gadhavi; fav-shree19; fav-its_very_vast_knowledge_resource; fav-ennarr; fav-anshu921; fav-medjay; fav-tzjckyfo6",
 "description": "Book from the Archaeological Survey of India Central Archaeological Library, New Delhi Book Number: 35372 Book Title: History of the Pallavas of Kanchi Book Author: Gopalan, R. Book Language: English Number of Pages: 288 Publisher: Madras; 1928 Subject: India, History; India, Social conditions; Pallavas dynasty, India Source URL: http://asi.nic.in/asi_books/35372.pdf Year: 1928",
 "enriched": true
 },
@@ -139458,7 +139477,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/TheBeginingsOfSouthIndianHistory",
 "download_url": "https://archive.org/download/TheBeginingsOfSouthIndianHistory/The-Beginings-of-South-Indian-History.pdf",
-"collection": "opensource; community; fav-laichar; fav-lucke133; fav-saravjez; fav-sivaskr",
+"collection": "opensource; community; fav-laichar; fav-saravjez; fav-lucke133; fav-sivaskr",
 "description": "The Beginings of South Indian History,History",
 "enriched": true
 },
@@ -141076,7 +141095,7 @@
 "access": "open",
 "read_url": "https://archive.org/details/TheSthanikasAndTheirHistoricalImportance_201603",
 "download_url": "https://archive.org/download/TheSthanikasAndTheirHistoricalImportance_201603/The%20Sthanikas%20and%20their%20Historical%20Importance.pdf",
-"collection": "opensource; community; fav-ed_private560; fav-jbkn184x; fav-lucke133; fav-tirumala_reddy",
+"collection": "opensource; community; fav-lucke133; fav-jbkn184x; fav-tirumala_reddy; fav-ed_private560",
 "description": "The history of sthanika tulu brahmins",
 "enriched": true
 },
