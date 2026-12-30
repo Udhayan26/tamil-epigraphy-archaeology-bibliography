@@ -1,3 +1,3 @@
 [ws] saved 602 records
-[ws] took 202s
-total 202s
+[ws] took 206s
+total 206s
