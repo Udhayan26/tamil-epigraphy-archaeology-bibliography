@@ -1,5 +1,4 @@
-[ia] ERR (title:("கல்வெட்டு") OR subject:("கல்வெட்டு")) HTTP Error 503: Service Temporarily Unavailable
-[ia]     0  (title:("கல்வெட்டு") OR subject:("கல்வெட்டு"))
+[ia]  2179  (title:("கல்வெட்டு") OR subject:("கல்வெட்டு"))
 [ia]  2066  (title:("கல்வெட்டுகள்") OR subject:("கல்வெட்டுகள்"))
 [ia]    88  (title:("கல்வெட்டுக்கள்") OR subject:("கல்வெட்டுக்கள்"))
 [ia]    12  (title:("கல்வெட்டியல்") OR subject:("கல்வெட்டியல்"))
@@ -307,9 +306,9 @@
 [ia]    11  (title:("Tamilakam") OR subject:("Tamilakam"))
 [ia]     3  subject:("Inscriptions, Tamil")
 [ia]   231  subject:("Tamil language")
-[ia]  4905  subject:("Inscriptions")
+[ia]  4910  subject:("Inscriptions")
 [ia]    77  subject:("Tamil Nadu (India)")
-[ia]  3612  subject:("Excavations (Archaeology)")
+[ia]  3617  subject:("Excavations (Archaeology)")
 [ia]     4  subject:("Hero stones")
 [ia]     3  subject:("Memorial stones")
 [ia]   173  subject:("Rock paintings")
@@ -319,7 +318,7 @@
 [ia]     0  subject:("Coins, Tamil")
 [ia]   262  subject:("Megalithic monuments")
 [ia]     0  subject:("Inscriptions, Dravidian")
-[ia]  4905  subject:("Inscriptions")
+[ia]  4910  subject:("Inscriptions")
 [ia]     0  subject:("Paleography, Tamil")
 [ia]     0  collection:(tamildigitallibrary) AND (title:(inscriptions OR epigraphy OR archaeology OR e
 [ia]  1279  collection:(digitallibraryindia) AND (title:(inscriptions OR epigraphy OR archaeology OR e
@@ -328,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18689
-[ia] relevant: 7383
-[ia] 7383 reused, enriching 0 new items via metadata API
-[ia] saved 7383 records
-[ia] took 524s
-total 524s
+[ia] raw unique hits: 18883
+[ia] relevant: 7567
+[ia] 7567 reused, enriching 0 new items via metadata API
+[ia] saved 7567 records
+[ia] took 629s
+total 629s
