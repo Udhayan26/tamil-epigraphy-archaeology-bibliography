@@ -2,49 +2,64 @@
  "alternate_locations": {
   "servers": [
    {
-    "server": "dn710800.ca.archive.org",
-    "dir": "/0/items/rmrl-archive-mahadevan-notebook-03"
+    "server": "dn710306.ca.archive.org",
+    "dir": "/0/items/shodhganga-tamil-10603-300226"
    }
   ],
   "workable": [
    {
-    "server": "dn710800.ca.archive.org",
-    "dir": "/0/items/rmrl-archive-mahadevan-notebook-03"
+    "server": "dn710306.ca.archive.org",
+    "dir": "/0/items/shodhganga-tamil-10603-300226"
    }
   ]
  },
- "created": 1798544249,
- "d1": "ia601008.us.archive.org",
- "d2": "ia801008.us.archive.org",
- "dir": "/13/items/rmrl-archive-mahadevan-notebook-03",
- "files_count": 5,
- "item_last_updated": 1798533723,
- "item_size": 722706202,
+ "created": 1798808001,
+ "d1": "ia600506.us.archive.org",
+ "d2": "ia800506.us.archive.org",
+ "dir": "/21/items/shodhganga-tamil-10603-300226",
+ "files_count": 17,
+ "item_last_updated": 1798777616,
+ "item_size": 249056503,
  "metadata": {
-  "identifier": "rmrl-archive-mahadevan-notebook-03",
-  "collection": [
-   "roja-muthiah-research-library",
-   "patron-library-collection"
-  ],
-  "contributor": "Roja Muthiah Research Library",
-  "creator": "Iravatham Mahadevan",
-  "description": "Working notebook (Notebook No. 3, 'Gnanodayam') of epigraphist Iravatham Mahadevan. Digitized by Roja Muthiah Research Library (https://rmrl.in).",
-  "language": "eng; tam",
+  "identifier": "shodhganga-tamil-10603-300226",
+  "collection": "opensource",
+  "creator": "Premkumar",
+  "description": "Thamizh marumalarchi varalaru sanga ilakkiya aaivugal\n \t\t\t\t\t\t\t\t\t\t\t\t\n ",
   "mediatype": "texts",
-  "scanner": "RMRL Digitization / Preserved by KalvettuByte",
-  "source": "https://rmrl.in",
-  "sponsor": "KalvettuByte",
-  "subject": "rmrl-personal-archive; rmrl-mahadevan-notebook; Iravatham Mahadevan; Indus script; Tamil Brahmi; RMRL; Roja Muthiah Research Library",
-  "title": "Iravatham Mahadevan - Notebook No. 3 (Gnanodayam)",
-  "uploader": "kalvettubyte@gmail.com",
-  "collection_added": "patron-library-collection",
-  "publicdate": "2026-12-29 08:40:44",
-  "addeddate": "2026-12-29 08:40:44"
+  "subject": [
+   "Arts and Humanities",
+   "Language",
+   "Language and Linguisticsn"
+  ],
+  "title": "Thamizh marumalarchi varalaru sanga ilakkiya aaivugal",
+  "uploader": "consultingkael@gmail.com",
+  "publicdate": "2027-01-01 03:05:46",
+  "addeddate": "2027-01-01 03:05:46",
+  "curation": "[curator]validator@archive.org[/curator][date]20270101030737[/date][comment]checked for malware[/comment]",
+  "identifier-access": "http://archive.org/details/shodhganga-tamil-10603-300226",
+  "identifier-ark": "ark:/13960/s28q3ndkvx7",
+  "ocr": "tesseract 5.3.0-6-g76ae",
+  "ocr_parameters": "-l tam+Tamil",
+  "ocr_module_version": "0.0.21",
+  "ocr_autonomous": "true",
+  "ocr_detected_script": [
+   "Tamil",
+   "Latin"
+  ],
+  "ocr_detected_script_conf": [
+   "0.9880",
+   "0.0095"
+  ],
+  "ocr_detected_lang": "ta",
+  "ocr_detected_lang_conf": "1.0000",
+  "page_number_confidence": "100",
+  "page_number_module_version": "1.0.5",
+  "pdf_module_version": "0.0.27"
  },
- "server": "ia601008.us.archive.org",
- "uniq": 188170359,
+ "server": "ia600506.us.archive.org",
+ "uniq": 1577123866,
  "workable_servers": [
-  "ia601008.us.archive.org",
-  "ia801008.us.archive.org"
+  "ia600506.us.archive.org",
+  "ia800506.us.archive.org"
  ]
 }

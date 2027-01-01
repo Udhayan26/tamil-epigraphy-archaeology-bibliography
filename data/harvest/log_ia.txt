@@ -122,11 +122,11 @@
 [ia]     0  title:(olaiccuvati*)
 [ia]     0  title:(cuvatiyiyal*)
 [ia]     0  title:(suvadiyiyal*)
-[ia]    48  title:(suvadi*)
+[ia]    49  title:(suvadi*)
 [ia]     0  title:(kacukal*)
 [ia]     0  title:(kasukal*)
 [ia]     1  title:(nanayangal*)
-[ia]   129  title:(varalaru*)
+[ia]   132  title:(varalaru*)
 [ia]   150  title:(varalaaru*)
 [ia]     1  title:("cholar varalaru")
 [ia]     0  title:("pandiyar varalaru")
@@ -327,9 +327,9 @@
 [ia]     0  collection:(tamilheritagefoundation) AND (title:(inscriptions OR epigraphy OR archaeology 
 [ia]     0  collection:(noolaham) AND (title:(inscriptions OR epigraphy OR archaeology OR excavation O
 [ia]  1043  collection:(TamilVirtualAcademy) AND (title:(inscriptions OR epigraphy OR archaeology OR e
-[ia] raw unique hits: 18883
-[ia] relevant: 7567
-[ia] 7567 reused, enriching 0 new items via metadata API
-[ia] saved 7567 records
-[ia] took 454s
-total 454s
+[ia] raw unique hits: 18887
+[ia] relevant: 7570
+[ia] 7567 reused, enriching 3 new items via metadata API
+[ia] saved 7570 records
+[ia] took 552s
+total 552s
