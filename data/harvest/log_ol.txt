@@ -652,5 +652,5 @@
 [ol] q=தமிழகப் பொருளாதார வரலாறு first_publish_year:[2025 TO 2027]: page 1 docs 0
 [ol] q=கடல் வணிகம் first_publish_year:[2025 TO 2027]: page 1 docs 0
 [ol] saved 1213 records
-[ol] took 1960s
-total 1960s
+[ol] took 880s
+total 880s

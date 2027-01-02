@@ -1,5 +1,5 @@
 merged near-duplicates: 511
-Excel written: Tamil_Epigraphy_Books.xlsx (4736 books, 24 sheets)
-{"generated": "2027-01-02", "count": 4736, "with_author": 3212, "with_publisher": 2937, "with_year": 3295, "open_access": 2900, "with_download": 2426, "heritage_records": 4264, "with_buy": 0, "access": {"open": 2900, "catalogue": 1649, "": 46, "open-us": 99, "borrow": 42}, "sources": {"Internet Archive": 2368, "Noolaham": 197, "Open Library": 1234, "Curated": 206, "OpenAlex": 382, "HathiTrust": 1222, "Wikimedia Commons": 230, "Tamil Wikisource": 106, "Online text": 43, "English Wikisource": 78, "Library of Congress": 8}}
-dropped by relevance re-check: 6906
-{'EPG': 145, 'ASI': 579, 'TNS': 317, 'CPP': 87, 'TBR': 111, 'HER': 36, 'ROC': 30, 'EXC': 95, 'PRE': 53, 'ARC': 399, 'DYN': 316, 'LOC': 337, 'HIS': 1113, 'NUM': 104, 'PLM': 251, 'SEA': 17, 'REF': 86, 'JOU': 650, 'ONL': 10}
+Excel written: Tamil_Epigraphy_Books.xlsx (4737 books, 24 sheets)
+{"generated": "2027-01-02", "count": 4737, "with_author": 3213, "with_publisher": 2937, "with_year": 3296, "open_access": 2902, "with_download": 2426, "heritage_records": 4264, "with_buy": 0, "access": {"open": 2902, "catalogue": 1640, "": 46, "open-us": 107, "borrow": 42}, "sources": {"Internet Archive": 2369, "Noolaham": 197, "Open Library": 1234, "Curated": 206, "OpenAlex": 382, "HathiTrust": 1222, "Wikimedia Commons": 230, "Tamil Wikisource": 106, "Online text": 43, "English Wikisource": 78, "Library of Congress": 8}}
+dropped by relevance re-check: 6907
+{'EPG': 145, 'ASI': 579, 'TNS': 317, 'CPP': 87, 'TBR': 111, 'HER': 36, 'ROC': 30, 'EXC': 96, 'PRE': 53, 'ARC': 399, 'DYN': 316, 'LOC': 337, 'HIS': 1113, 'NUM': 104, 'PLM': 251, 'SEA': 17, 'REF': 86, 'JOU': 650, 'ONL': 10}
